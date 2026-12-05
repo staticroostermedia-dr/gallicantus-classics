@@ -140,12 +140,12 @@
       blurb: "Short 3–6 sentence stories — ideal first Greek reading practice.",
     },
     {
-      title: "Enchiridion (Handbook)",
-      author: "Epictetus",
-      lang: "greek",
+      title: "De Imitatione Christi (Book I)",
+      author: "Thomas à Kempis",
+      lang: "latin",
       level: "beginner",
-      era: "Koine Greek · c. 125 AD",
-      blurb: "53 bite-sized Stoic chapters in clear, memorable Koine Greek.",
+      era: "Christian Latin · c. 1418",
+      blurb: "Short, rhythmic, crystal-clear devotional chapters — a beloved gateway to Christian Latin.",
     },
     {
       title: "Iliad (Book I)",
@@ -481,7 +481,7 @@
   }
 
   window.addEventListener("hashchange", route);
-  getJSON("data/catalog.json?v=7").then((cat) => {
+  getJSON("data/catalog.json?v=8").then((cat) => {
     state.catalog = cat;
     renderDrawer();
     route();
