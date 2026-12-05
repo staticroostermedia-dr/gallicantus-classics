@@ -194,7 +194,7 @@
       tabLabel: "Didache · 16",
       shortTitle: "Didache",
       pageTitle: "Reading the Didache",
-      file: "data/didache_unit1.json?v=12",
+      file: "data/didache_unit1.json?v=15",
       lead: "Complete Early Christian Greek · Ch. 1–16",
       blurb: "Lessons I–XVI cover the entire Didache (Chapters 1–16): the Two Ways, Baptism, Fasting, the Lord’s Prayer, Eucharist, Church Order, and the Apocalyptic Finale.",
       doneLead: "Complete Didache finished!",
@@ -202,6 +202,20 @@
       units: [
         { start: 1, title: "Unit 1 · Beginner — The Two Ways & Baptism", sub: "Lessons I–VIII · Didache Ch. 1–9" },
         { start: 9, title: "Unit 2 · Beginner+ — Eucharist, Church Order & Finale", sub: "Lessons IX–XVI · Didache Ch. 10–16" },
+      ],
+    },
+    "old-english": {
+      id: "old-english",
+      tabLabel: "Old English · 5",
+      shortTitle: "Old English",
+      pageTitle: "Reading Old English",
+      file: "data/old_english_unit1.json?v=15",
+      lead: "Henry Sweet (1882) · West Saxon Anglo-Saxon",
+      blurb: "Lessons I–V guide you through the Old English Lord’s Prayer (Fæder ūre) and West Saxon John 1:1–3 — learning æ/þ/ð, cases, and subjunctives.",
+      doneLead: "Old English Gateway complete!",
+      doneBody: "You’ve finished Lessons I–V of Old English (Fæder ūre & West Saxon John 1:1–3).",
+      units: [
+        { start: 1, title: "Unit 1 · Beginner — Fæder ūre & West Saxon John", sub: "Lessons I–V · Old English letters, cases, and the 3-language Rosetta Stone" },
       ],
     },
   };
@@ -766,7 +780,7 @@
       }
       if (!token) return null;
       const info = E.enrich(token, data.glossParse);
-      const tr = data.lang === "latin" ? "" : translitGreek(info.word);
+      const tr = data.lang === "greek" ? translitGreek(info.word) : "";
       const loose = (s) =>
         String(s || "")
           .normalize("NFD")

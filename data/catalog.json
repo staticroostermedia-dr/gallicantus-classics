@@ -427,5 +427,28 @@
     ],
     "genre": "Natural History",
     "collection": "classical"
+  },
+  {
+    "id": "oe-gateway",
+    "title": "Old English Gateway (Cædmon, Fæder ūre & John)",
+    "author": "West Saxon & Northumbrian",
+    "lang": "ang",
+    "era": "Old English · c. 680–1000 AD",
+    "hasEnglish": true,
+    "chapters": [
+      1,
+      2,
+      3
+    ],
+    "blurb": "Cædmon’s Hymn, Fæder ūre (Lord’s Prayer), and West Saxon John 1:1–3 — paired with a 5-lesson Anglo-Saxon Workbook (Henry Sweet, 1882).",
+    "level": "beginner",
+    "levels": [
+      "beginner"
+    ],
+    "genre": "Anglo-Saxon",
+    "collection": "christian",
+    "workbook": "old-english",
+    "workbookLessons": 5,
+    "workbookComplete": true
   }
 ]

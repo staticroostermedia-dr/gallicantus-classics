@@ -6,8 +6,8 @@
     work: null,
     ch: 1,
     mode: "bi", // "orig" | "bi"
-    lex: { latin: null, greek: null },
-    forms: { latin: null, greek: null },
+    lex: { latin: null, greek: null, ang: null },
+    forms: { latin: null, greek: null, ang: null },
     activeWord: null,
     cardTab: "dict",
     filterLang: localStorage.getItem("gc-flt-lang") || "all",
@@ -100,7 +100,7 @@
     const beginners = state.catalog.filter((w) => w.level === "beginner");
     const inter = state.catalog.filter((w) => w.level !== "beginner");
     const itemHtml = (w) =>
-      `<a class="drawer-link" href="#/read/${w.id}/${w.chapters[0]}"><span>${w.title}</span><small>${w.lang === "latin" ? "Lat" : "Gk"}${w.workbookLessons ? ` · ${w.workbookLessons}L` : ""}</small></a>`;
+      `<a class="drawer-link" href="#/read/${w.id}/${w.chapters[0]}"><span>${w.title}</span><small>${w.lang === "latin" ? "Lat" : w.lang === "ang" ? "OE" : "Gk"}${w.workbookLessons ? ` · ${w.workbookLessons}L` : ""}</small></a>`;
     nav.innerHTML = `
       <a class="drawer-link" href="#/">Home &amp; Bookstore</a>
       <div class="drawer-sec">Beginner Shelf</div>
@@ -113,6 +113,7 @@
       <a class="drawer-link" href="workbook/?course=caesar"><span>Reading Caesar</span><small>Lat · 47</small></a>
       <a class="drawer-link" href="workbook/?course=xenophon"><span>Reading Xenophon</span><small>Gk · 20</small></a>
       <a class="drawer-link" href="workbook/?course=didache"><span>Reading the Didache</span><small>Gk · 16</small></a>
+      <a class="drawer-link" href="workbook/?course=old-english"><span>Reading Old English</span><small>OE · 5</small></a>
       <div class="drawer-sec">Info</div>
       <a class="drawer-link" href="#/about">About &amp; Licences</a>
       <a class="drawer-link" href="https://gallicantus.staticroostermedia.com" target="_blank" rel="noopener">Gallicantus Study Bible ↗</a>
@@ -162,7 +163,7 @@
   ];
 
   function renderWorkCard(w, shelfId) {
-    const langLabel = w.lang === "latin" ? "Latin" : "Greek";
+    const langLabel = w.lang === "latin" ? "Latin" : w.lang === "ang" ? "Old English" : "Greek";
     const lvls = w.levels || [w.level];
     const isMulti = lvls.length > 1;
     const lvlLabel = isMulti
@@ -286,6 +287,7 @@
           <button type="button" class="filter-pill ${state.filterLang === "all" ? "on" : ""}" data-lang="all">All</button>
           <button type="button" class="filter-pill ${state.filterLang === "greek" ? "on" : ""}" data-lang="greek">Greek</button>
           <button type="button" class="filter-pill ${state.filterLang === "latin" ? "on" : ""}" data-lang="latin">Latin</button>
+          <button type="button" class="filter-pill ${state.filterLang === "ang" ? "on" : ""}" data-lang="ang">Old English</button>
         </div>
         <div class="filter-group">
           <span class="filter-label">Level</span>
@@ -353,14 +355,14 @@
 
   async function ensureLex(lang) {
     if (!state.lex[lang]) {
-      const f = lang === "latin" ? "data/lex_lat.json" : "data/lex_grc.json";
+      const f = lang === "latin" ? "data/lex_lat.json" : lang === "ang" ? "data/lex_ang.json" : "data/lex_grc.json";
       state.lex[lang] = await getJSON(f);
     }
     return state.lex[lang];
   }
   async function ensureForms(lang) {
     if (!state.forms[lang]) {
-      const f = lang === "latin" ? "data/forms_lat.json" : "data/forms_grc.json";
+      const f = lang === "latin" ? "data/forms_lat.json" : lang === "ang" ? "data/forms_ang.json" : "data/forms_grc.json";
       state.forms[lang] = await getJSON(f);
     }
     return state.forms[lang];
@@ -397,7 +399,7 @@
     if (!aw) return;
     const formsData = await ensureForms(aw.lang);
     const hasForms = !!formsData[String(aw.li)];
-    const tabs = [{ id: "dict", label: aw.lang === "latin" ? "Lewis & Short" : "Dictionary" }];
+    const tabs = [{ id: "dict", label: aw.lang === "latin" ? "Lewis & Short" : aw.lang === "ang" ? "Anglo-Saxon" : "Dictionary" }];
     if (hasForms) tabs.push({ id: "forms", label: "Forms" });
 
     $("#cardTabs").innerHTML = tabs.map((t) => `<button class="${state.cardTab === t.id ? "on" : ""}" data-tab="${t.id}">${t.label}</button>`).join("");
@@ -452,8 +454,8 @@
     // Mode strip
     if (work.hasEnglish) {
       $("#modeStrip").hidden = false;
-      const lblOrig = work.lang === "latin" ? "Latin" : "Greek";
-      const lblBi = work.lang === "latin" ? "Latin + English" : "Greek + English";
+      const lblOrig = work.lang === "latin" ? "Latin" : work.lang === "ang" ? "Old English" : "Greek";
+      const lblBi = work.lang === "latin" ? "Latin + English" : work.lang === "ang" ? "Old English + Modern" : "Greek + English";
       $("#modePills").innerHTML = `
         <button class="${state.mode === "orig" ? "on" : ""}" data-m="orig">${lblOrig}</button>
         <button class="${state.mode === "bi" ? "on" : ""}" data-m="bi">${lblBi}</button>
@@ -521,7 +523,7 @@
   }
 
   window.addEventListener("hashchange", route);
-  getJSON("data/catalog.json?v=13").then((cat) => {
+  getJSON("data/catalog.json?v=15").then((cat) => {
     state.catalog = cat;
     renderDrawer();
     route();
