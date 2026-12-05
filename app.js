@@ -96,9 +96,9 @@
     nav.innerHTML = `
       <a class="drawer-link" href="#/">Home &amp; Library</a>
       <div class="drawer-sec">Inductive Workbooks</div>
-      <a class="drawer-link" href="workbook/?course=caesar"><span>Reading Caesar</span><small>Lat · 15</small></a>
-      <a class="drawer-link" href="workbook/?course=xenophon"><span>Reading Xenophon</span><small>Gk · 10</small></a>
-      <a class="drawer-link" href="workbook/?course=didache"><span>Reading the Didache</span><small>Gk · 8</small></a>
+      <a class="drawer-link" href="workbook/?course=caesar"><span>Reading Caesar</span><small>Lat · 25</small></a>
+      <a class="drawer-link" href="workbook/?course=xenophon"><span>Reading Xenophon</span><small>Gk · 20</small></a>
+      <a class="drawer-link" href="workbook/?course=didache"><span>Reading the Didache</span><small>Gk · 16</small></a>
       <div class="drawer-sec">Classical &amp; Ecclesiastical Texts</div>
       ${state.catalog.map((w) => `<a class="drawer-link" href="#/read/${w.id}/${w.chapters[0]}"><span>${w.title}</span><small>${w.lang === "latin" ? "Lat" : "Gk"}</small></a>`).join("")}
       <div class="drawer-sec">Info</div>
@@ -125,28 +125,28 @@
       <div class="sec-h">Inductive Workbooks</div>
       <div class="shelf-grid">
         <article class="work-card">
-          <div class="work-era">Classical Latin · 15 Lessons</div>
+          <div class="work-era">Classical Latin · 25 Lessons</div>
           <h2 class="work-title">Reading Caesar</h2>
           <p class="work-author">Harper &amp; Burgess (1888)</p>
-          <p class="work-blurb">Learn Classical Latin inductively from <em>De Bello Gallico</em> I.1–3 (Geography of Gaul &amp; Orgetorix’s Conspiracy).</p>
+          <p class="work-blurb">Learn Classical Latin inductively from <em>De Bello Gallico</em> I.1–7 (Gaul, Orgetorix, Burning of Towns, and Caesar at Geneva).</p>
           <div class="work-actions">
             <a class="btn primary" href="workbook/?course=caesar">Open Workbook →</a>
           </div>
         </article>
         <article class="work-card">
-          <div class="work-era">Attic Greek · 10 Lessons</div>
+          <div class="work-era">Attic Greek · 20 Lessons</div>
           <h2 class="work-title">Reading Xenophon</h2>
           <p class="work-author">Harper &amp; Waters (1888)</p>
-          <p class="work-blurb">Learn Classical Attic Greek inductively from <em>Anabasis</em> I.1 (Darius, Artaxerxes, and Cyrus’s secret preparations).</p>
+          <p class="work-blurb">Learn Classical Attic Greek inductively from <em>Anabasis</em> I.1–3 (Cyrus’s Preparations, the March Up-Country, and Mutiny at Tarsus).</p>
           <div class="work-actions">
             <a class="btn primary" href="workbook/?course=xenophon">Open Workbook →</a>
           </div>
         </article>
         <article class="work-card">
-          <div class="work-era">Early Christian Greek · 8 Lessons</div>
+          <div class="work-era">Early Christian Greek · 16 Lessons (Complete)</div>
           <h2 class="work-title">Reading the Didache</h2>
           <p class="work-author">Inductive Koine Method</p>
-          <p class="work-blurb">Bridge from New Testament Greek to the Church Fathers through the Two Ways, Baptism, the Lord’s Prayer, and the Eucharist.</p>
+          <p class="work-blurb">Read the entire <em>Didache</em> (Chapters 1–16): the Two Ways, Baptism, the Lord’s Prayer, Eucharist, Church Order, and Apocalyptic Finale.</p>
           <div class="work-actions">
             <a class="btn primary" href="workbook/?course=didache">Open Workbook →</a>
           </div>

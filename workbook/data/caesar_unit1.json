@@ -4,7 +4,7 @@
   "langLabel": "Latin",
   "storageKey": "gc-wb-caesar-unit1",
   "title": "Reading Caesar · Harper & Burgess (1888)",
-  "summary": "Lessons I–XV covering Chapters 1–3 of Julius Caesar’s De Bello Gallico.",
+  "summary": "25-lesson inductive Classical Latin workbook covering Julius Caesar’s De Bello Gallico I.1–7 (Harper & Burgess, 1888).",
   "lessonSteps": 1,
   "eimiSteps": 0,
   "lessonQuiz": [],
@@ -24,7 +24,17 @@
     "12",
     "13",
     "14",
-    "15"
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25"
   ],
   "unitMap": [
     {
@@ -115,6 +125,66 @@
       "lesson": "XV",
       "verses": "B.G. I.1–3",
       "about": "Review of Chapters 1–3 (Geography of Gaul & Orgetorix’s Conspiracy)",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XVI",
+      "verses": "B.G. I.4.1",
+      "about": "ea res est enuntiata — perf. passive, ex vinculis, oportebat",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XVII",
+      "verses": "B.G. I.4.2",
+      "about": "die constituta · milia decem — feminine dies, partitive genitive",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XVIII",
+      "verses": "B.G. I.4.3–4",
+      "about": "Orgetorix mortuus est — narrative cum, deponents, quin + subj.",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XIX",
+      "verses": "B.G. I.5.1",
+      "about": "post eius mortem nihilo minus — pluperfect, ut + exeant",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XX",
+      "verses": "B.G. I.5.2–3",
+      "about": "oppida sua incendunt — ablative absolute (spe sublata), gerundive",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XXI",
+      "verses": "B.G. I.6.1",
+      "about": "erant omnino itinera duo — iter/itinera, domo without prep.",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XXII",
+      "verses": "B.G. I.6.2–3",
+      "about": "multo facilius · Genava — neuter comparatives, the bridge",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XXIII",
+      "verses": "B.G. I.7.1",
+      "about": "Caesari cum id nuntiatum esset — enter Caesar, quam + superlative",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XXIV",
+      "verses": "B.G. I.7.2",
+      "about": "pontem iubet rescindi — impero vs. iubeo, passive infinitive",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XXV",
+      "verses": "B.G. I.7.3, 5",
+      "about": "certiores facti sunt · ad deliberandum — gerund, si quid, stalling",
       "status": "Ready"
     }
   ],
@@ -5891,6 +5961,2966 @@
               ],
               [
                 "dant"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "16": {
+      "id": "16",
+      "title": "Ea res est Helvetiis enuntiata “The conspiracy betrayed”",
+      "verses": "B.G. I.4.1",
+      "passages": [
+        {
+          "ref": "B.G. I.4.1",
+          "tokens": [
+            {
+              "word": "Ea",
+              "gloss": "this (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "res",
+              "gloss": "matter / plot (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "was / has been",
+              "after": " "
+            },
+            {
+              "word": "Helvetiis",
+              "gloss": "to the Helvetii (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "per",
+              "gloss": "through (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "indicium",
+              "gloss": "informers / disclosure (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "enuntiata",
+              "gloss": "reported (perf. pass. part. fem.)",
+              "after": ". "
+            },
+            {
+              "word": "Moribus",
+              "gloss": "by customs (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "suis",
+              "gloss": "their own",
+              "after": " "
+            },
+            {
+              "word": "Orgetoricem",
+              "gloss": "Orgetorix (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ex",
+              "gloss": "from / in (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "vinculis",
+              "gloss": "chains (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "causam",
+              "gloss": "case / defense (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "dicere",
+              "gloss": "to plead / speak (pres. inf.)",
+              "after": " "
+            },
+            {
+              "word": "coegerunt",
+              "gloss": "they compelled (3rd pl. perf. of cogo)",
+              "after": "; "
+            },
+            {
+              "word": "damnatum",
+              "gloss": "if condemned (perf. pass. part. acc.)",
+              "after": " "
+            },
+            {
+              "word": "poenam",
+              "gloss": "punishment (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "sequi",
+              "gloss": "to follow (pres. dep. inf.)",
+              "after": " "
+            },
+            {
+              "word": "oportebat",
+              "gloss": "it was required (3rd sg. impf.)",
+              "after": ", "
+            },
+            {
+              "word": "ut",
+              "gloss": "namely that",
+              "after": " "
+            },
+            {
+              "word": "igni",
+              "gloss": "by fire (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "cremaretur",
+              "gloss": "he should be burned (3rd sg. impf. pass. subj.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "enuntio, -are",
+          "report, disclose, reveal"
+        ],
+        [
+          "indicium, -i (n.)",
+          "disclosure, information (per indicium = through informers)"
+        ],
+        [
+          "mos, moris (m.)",
+          "custom, manner (moribus suis = according to their custom)"
+        ],
+        [
+          "vinculum, -i (n.)",
+          "chain, bond (ex vinculis = in chains)"
+        ],
+        [
+          "causam dicere",
+          "to plead one’s case (stand trial)"
+        ],
+        [
+          "cogo, cogere, coegi, coactus",
+          "compel, force; collect, gather"
+        ],
+        [
+          "oportet, oportere (impers.)",
+          "it is right, necessary, required"
+        ],
+        [
+          "ignis, -is (m., abl. igni)",
+          "fire"
+        ],
+        [
+          "cremo, -are",
+          "burn (to death)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "perf_pass_c16",
+          "label": "Perfect Passive Indicative (est enuntiata)",
+          "columns": [
+            "Form",
+            "Breakdown & Meaning"
+          ],
+          "rows": [
+            [
+              "est enuntiata",
+              "perf. pass. part. (fem. sg.) + est = “was reported”"
+            ],
+            [
+              "coactus est",
+              "perf. pass. part. (masc. sg.) + est = “was compelled”"
+            ],
+            [
+              "facti sunt",
+              "perf. pass. part. (masc. pl.) + sunt = “were made”"
+            ]
+          ],
+          "note": "In Latin, the perfect passive is a 2-word verb: 4th principal part (agreeing in gender/number with the subject) + sum."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Idiom: ex vinculis causam dicere",
+          "rule": "Literally “to speak his case out of chains” — under Helvetian law, a treason suspect had to stand trial in chains, and if convicted (damnatum) was burned at the stake (ut igni cremaretur)."
+        },
+        {
+          "title": "Impersonal oportebat",
+          "rule": "Oportebat (“it was required by law”) takes an accusative + infinitive: poenam sequi damnatum (“that punishment follow the condemned man”)."
+        }
+      ],
+      "practiceTitle": "B.G. I.4.1",
+      "practice": [
+        {
+          "id": "c16_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ea res est Helvetiis per indicium enuntiata.",
+          "prompt": "Translate into English:",
+          "options": [
+            "This matter was reported to the Helvetii through informers.",
+            "The Helvetii announced this plan to the Romans.",
+            "Orgetorix revealed this matter to the Helvetii.",
+            "This plan was kept secret from the Helvetii."
+          ],
+          "answer": "This matter was reported to the Helvetii through informers.",
+          "yes": "Yes. Ea res est Helvetiis per indicium enuntiata. = This matter was reported to the Helvetii through informers.",
+          "no": "Check the Latin: Ea res est Helvetiis per indicium enuntiata. = This matter was reported to the Helvetii through informers."
+        },
+        {
+          "id": "c16_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Moribus suis Orgetoricem ex vinculis causam dicere coegerunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "According to their custom they compelled Orgetorix to plead his case in chains.",
+            "They freed Orgetorix from chains according to their custom.",
+            "Orgetorix forced the Helvetii to speak in chains.",
+            "By their custom they banished Orgetorix without a trial."
+          ],
+          "answer": "According to their custom they compelled Orgetorix to plead his case in chains.",
+          "yes": "Yes. Moribus suis Orgetoricem ex vinculis causam dicere coegerunt. = According to their custom they compelled Orgetorix to plead his case in chains.",
+          "no": "Check the Latin: Moribus suis Orgetoricem ex vinculis causam dicere coegerunt. = According to their custom they compelled Orgetorix to plead his case in chains."
+        },
+        {
+          "id": "c16_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“This matter was reported to the Helvetii.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "ea",
+            "res",
+            "est",
+            "Helvetiis",
+            "enuntiata"
+          ],
+          "target": [
+            "ea",
+            "res",
+            "est",
+            "Helvetiis",
+            "enuntiata"
+          ],
+          "yes": "Yes. ea res est Helvetiis enuntiata.",
+          "no": "Order: ea res est Helvetiis enuntiata.",
+          "clauses": [
+            [
+              [
+                "ea",
+                "res"
+              ]
+            ],
+            [
+              [
+                "est",
+                "Helvetiis",
+                "enuntiata"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c16_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“To plead his case in chains.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "ex",
+            "vinculis",
+            "causam",
+            "dicere"
+          ],
+          "target": [
+            "ex",
+            "vinculis",
+            "causam",
+            "dicere"
+          ],
+          "yes": "Yes. ex vinculis causam dicere.",
+          "no": "Order: ex vinculis causam dicere.",
+          "clauses": [
+            [
+              [
+                "ex",
+                "vinculis"
+              ]
+            ],
+            [
+              [
+                "causam",
+                "dicere"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "17": {
+      "id": "17",
+      "title": "Die constituta · Ad hominum milia decem “Orgetorix packs the court”",
+      "verses": "B.G. I.4.2",
+      "passages": [
+        {
+          "ref": "B.G. I.4.2",
+          "tokens": [
+            {
+              "word": "Die",
+              "gloss": "on the day (abl. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "constituta",
+              "gloss": "appointed (perf. pass. part. abl. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "causae",
+              "gloss": "of the case (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "dictionis",
+              "gloss": "of pleading (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Orgetorix",
+              "gloss": "Orgetorix",
+              "after": " "
+            },
+            {
+              "word": "ad",
+              "gloss": "to (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "iudicium",
+              "gloss": "the trial (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "omnem",
+              "gloss": "all (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "suam",
+              "gloss": "his own",
+              "after": " "
+            },
+            {
+              "word": "familiam",
+              "gloss": "household / retainers (acc. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ad",
+              "gloss": "about / up to (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "hominum",
+              "gloss": "of men (part. gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "milia",
+              "gloss": "thousands (acc. pl. neut.)",
+              "after": " "
+            },
+            {
+              "word": "decem",
+              "gloss": "ten",
+              "after": ", "
+            },
+            {
+              "word": "undique",
+              "gloss": "from all sides (adv.)",
+              "after": " "
+            },
+            {
+              "word": "coegit",
+              "gloss": "gathered (3rd sg. perf.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "dies, diei (m./f.)",
+          "day (feminine when meaning an appointed date!)"
+        ],
+        [
+          "constituo, -ere, -ui, -utus",
+          "appoint, fix, decide"
+        ],
+        [
+          "iudicium, -i (n.)",
+          "trial, court, judgment"
+        ],
+        [
+          "familia, -ae (f.)",
+          "household, clan, body of retainers"
+        ],
+        [
+          "milia, milium (n. pl.)",
+          "thousands (+ partitive genitive: hominum milia decem)"
+        ],
+        [
+          "undique",
+          "from all sides, from everywhere"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "mille_c17",
+          "label": "mille (“1,000”) vs. milia (“thousands”)",
+          "columns": [
+            "Form",
+            "Grammar & Example"
+          ],
+          "rows": [
+            [
+              "Singular: mille (indecl. adj.)",
+              "mille homines (“a thousand men”)"
+            ],
+            [
+              "Plural: milia, milium (noun + gen.)",
+              "hominum milia decem (“ten thousand [of] men”)"
+            ]
+          ],
+          "note": "In the plural, milia is a neuter noun taking a partitive genitive — literally “ten thousands of men.”"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Feminine dies for an Appointed Date",
+          "rule": "Dies is usually masculine, but in the singular it becomes FEMININE (die constituta) when it refers to a fixed or appointed day (like a trial date)."
+        },
+        {
+          "title": "Two Meanings of cogo",
+          "rule": "In I.4.1, coegerunt meant “they compelled” (+ infinitive). Here in I.4.2, coegit means “he gathered together” (his 10,000 retainers) — both come from co- + ago (“drive together”)."
+        }
+      ],
+      "practiceTitle": "B.G. I.4.2",
+      "practice": [
+        {
+          "id": "c17_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Die constituta causae dictionis Orgetorix ad iudicium omnem suam familiam coegit.",
+          "prompt": "Translate into English:",
+          "options": [
+            "On the appointed day for pleading his case, Orgetorix gathered his entire household to the trial.",
+            "On the appointed day Orgetorix fled from the trial with his family.",
+            "The magistrates appointed a day for Orgetorix’s family to leave.",
+            "Orgetorix dismissed his entire household before the trial."
+          ],
+          "answer": "On the appointed day for pleading his case, Orgetorix gathered his entire household to the trial.",
+          "yes": "Yes. Die constituta causae dictionis Orgetorix ad iudicium omnem suam familiam coegit. = On the appointed day for pleading his case, Orgetorix gathered his entire household to the trial.",
+          "no": "Check the Latin: Die constituta causae dictionis Orgetorix ad iudicium omnem suam familiam coegit. = On the appointed day for pleading his case, Orgetorix gathered his entire household to the trial."
+        },
+        {
+          "id": "c17_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ad hominum milia decem undique coegit.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He gathered about ten thousand men from all sides.",
+            "Ten men came from every side to accuse him.",
+            "He marched ten miles with his men.",
+            "About ten thousand men fled in all directions."
+          ],
+          "answer": "He gathered about ten thousand men from all sides.",
+          "yes": "Yes. Ad hominum milia decem undique coegit. = He gathered about ten thousand men from all sides.",
+          "no": "Check the Latin: Ad hominum milia decem undique coegit. = He gathered about ten thousand men from all sides."
+        },
+        {
+          "id": "c17_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“On the appointed day.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "die",
+            "constituta"
+          ],
+          "target": [
+            "die",
+            "constituta"
+          ],
+          "yes": "Yes. die constituta.",
+          "no": "Order: die constituta.",
+          "clauses": [
+            [
+              [
+                "die",
+                "constituta"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c17_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“He gathered about ten thousand men from all sides.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "ad",
+            "hominum",
+            "milia",
+            "decem",
+            "undique",
+            "coegit"
+          ],
+          "target": [
+            "ad",
+            "hominum",
+            "milia",
+            "decem",
+            "undique",
+            "coegit"
+          ],
+          "yes": "Yes. ad hominum milia decem undique coegit.",
+          "no": "Order: ad hominum milia decem undique coegit.",
+          "clauses": [
+            [
+              [
+                "ad",
+                "hominum",
+                "milia",
+                "decem"
+              ]
+            ],
+            [
+              [
+                "undique",
+                "coegit"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "18": {
+      "id": "18",
+      "title": "Orgetorix mortuus est “Orgetorix’s mysterious death”",
+      "verses": "B.G. I.4.3–4",
+      "passages": [
+        {
+          "ref": "B.G. I.4.3–4",
+          "tokens": [
+            {
+              "word": "Cum",
+              "gloss": "when / while (+ subj.)",
+              "after": " "
+            },
+            {
+              "word": "civitas",
+              "gloss": "the state (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ob",
+              "gloss": "on account of (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "eam",
+              "gloss": "this",
+              "after": " "
+            },
+            {
+              "word": "rem",
+              "gloss": "thing (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "incitata",
+              "gloss": "aroused / angered (perf. pass. part.)",
+              "after": " "
+            },
+            {
+              "word": "armis",
+              "gloss": "by arms (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ius",
+              "gloss": "right / authority (acc. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "suum",
+              "gloss": "its own",
+              "after": " "
+            },
+            {
+              "word": "exequi",
+              "gloss": "to enforce (pres. dep. inf.)",
+              "after": " "
+            },
+            {
+              "word": "conaretur",
+              "gloss": "was trying (3rd sg. impf. dep. subj.)",
+              "after": ", "
+            },
+            {
+              "word": "Orgetorix",
+              "gloss": "Orgetorix",
+              "after": " "
+            },
+            {
+              "word": "mortuus",
+              "gloss": "died (perf. dep. part.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "(aux.)",
+              "after": "; "
+            },
+            {
+              "word": "neque",
+              "gloss": "and not",
+              "after": " "
+            },
+            {
+              "word": "abest",
+              "gloss": "is absent",
+              "after": " "
+            },
+            {
+              "word": "suspicio",
+              "gloss": "suspicion (nom. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ut",
+              "gloss": "as",
+              "after": " "
+            },
+            {
+              "word": "Helvetii",
+              "gloss": "the Helvetii",
+              "after": " "
+            },
+            {
+              "word": "arbitrantur",
+              "gloss": "believe (3rd pl. pres. dep.)",
+              "after": ", "
+            },
+            {
+              "word": "quin",
+              "gloss": "that (+ subj.)",
+              "after": " "
+            },
+            {
+              "word": "ipse",
+              "gloss": "he himself",
+              "after": " "
+            },
+            {
+              "word": "sibi",
+              "gloss": "for himself (dat. refl.)",
+              "after": " "
+            },
+            {
+              "word": "mortem",
+              "gloss": "death (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "consciverit",
+              "gloss": "decreed / inflicted (3rd sg. perf. subj.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "cum (+ impf./plupf. subj.)",
+          "when, since (narrative cum-clause)"
+        ],
+        [
+          "ob (+ acc.)",
+          "on account of, because of"
+        ],
+        [
+          "ius, iuris (n.)",
+          "right, law, authority"
+        ],
+        [
+          "conor, conari, conatus sum",
+          "try, attempt (deponent)"
+        ],
+        [
+          "morior, mori, mortuus sum",
+          "die (deponent)"
+        ],
+        [
+          "arbitror, -ari",
+          "think, judge, believe (deponent)"
+        ],
+        [
+          "quin (+ subj. after neg. doubt)",
+          "that"
+        ],
+        [
+          "mortem sibi consciscere",
+          "to commit suicide (lit. “decree death for oneself”)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "dep_c18",
+          "label": "Deponent Verbs in This Passage",
+          "columns": [
+            "Deponent (Passive Form)",
+            "Active Meaning"
+          ],
+          "rows": [
+            [
+              "exequi (inf.)",
+              "to enforce, carry out"
+            ],
+            [
+              "conaretur (impf. subj.)",
+              "was trying"
+            ],
+            [
+              "mortuus est (perf.)",
+              "died (NOT “was died”)"
+            ],
+            [
+              "arbitrantur (pres.)",
+              "they think / believe"
+            ]
+          ],
+          "note": "Four deponent verbs in one sentence! Deponents look passive in form but translate actively."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Narrative cum + Imperfect Subjunctive",
+          "rule": "Cum civitas … exequi conaretur (“while the state was trying to enforce its authority”) uses cum + imperfect subjunctive to set the dramatic background for Orgetorix’s sudden death."
+        },
+        {
+          "title": "Quin + Subjunctive After Negative Doubt",
+          "rule": "Neque abest suspicio quin ipse sibi mortem consciverit (“nor is suspicion lacking that he took his own life”) uses quin + perfect subjunctive after a negated expression of doubt."
+        }
+      ],
+      "practiceTitle": "B.G. I.4.3–4",
+      "practice": [
+        {
+          "id": "c18_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Cum civitas armis ius suum exequi conaretur, Orgetorix mortuus est.",
+          "prompt": "Translate into English:",
+          "options": [
+            "While the state was trying to enforce its authority by arms, Orgetorix died.",
+            "After Orgetorix died, the state laid down its arms.",
+            "When the state surrendered its rights, Orgetorix fled.",
+            "Orgetorix tried to seize the state by arms and died in battle."
+          ],
+          "answer": "While the state was trying to enforce its authority by arms, Orgetorix died.",
+          "yes": "Yes. Cum civitas armis ius suum exequi conaretur, Orgetorix mortuus est. = While the state was trying to enforce its authority by arms, Orgetorix died.",
+          "no": "Check the Latin: Cum civitas armis ius suum exequi conaretur, Orgetorix mortuus est. = While the state was trying to enforce its authority by arms, Orgetorix died."
+        },
+        {
+          "id": "c18_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Neque abest suspicio, ut Helvetii arbitrantur, quin ipse sibi mortem consciverit.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Nor is suspicion lacking, as the Helvetii think, that he took his own life.",
+            "The Helvetii have no suspicion about how he died.",
+            "The Helvetii believe that his enemies killed him.",
+            "There is suspicion that he escaped from the Helvetii."
+          ],
+          "answer": "Nor is suspicion lacking, as the Helvetii think, that he took his own life.",
+          "yes": "Yes. Neque abest suspicio, ut Helvetii arbitrantur, quin ipse sibi mortem consciverit. = Nor is suspicion lacking, as the Helvetii think, that he took his own life.",
+          "no": "Check the Latin: Neque abest suspicio, ut Helvetii arbitrantur, quin ipse sibi mortem consciverit. = Nor is suspicion lacking, as the Helvetii think, that he took his own life."
+        },
+        {
+          "id": "c18_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Orgetorix died.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Orgetorix",
+            "mortuus",
+            "est"
+          ],
+          "target": [
+            "Orgetorix",
+            "mortuus",
+            "est"
+          ],
+          "yes": "Yes. Orgetorix mortuus est.",
+          "no": "Order: Orgetorix mortuus est.",
+          "clauses": [
+            [
+              [
+                "Orgetorix",
+                "mortuus",
+                "est"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c18_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Nor is suspicion lacking, as the Helvetii think.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "neque",
+            "abest",
+            "suspicio",
+            "ut",
+            "Helvetii",
+            "arbitrantur"
+          ],
+          "target": [
+            "neque",
+            "abest",
+            "suspicio",
+            "ut",
+            "Helvetii",
+            "arbitrantur"
+          ],
+          "yes": "Yes. neque abest suspicio ut Helvetii arbitrantur.",
+          "no": "Order: neque abest suspicio ut Helvetii arbitrantur.",
+          "clauses": [
+            [
+              [
+                "neque",
+                "abest",
+                "suspicio"
+              ]
+            ],
+            [
+              [
+                "ut",
+                "Helvetii",
+                "arbitrantur"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "19": {
+      "id": "19",
+      "title": "Post eius mortem nihilo minus “Nevertheless, the march goes on”",
+      "verses": "B.G. I.5.1",
+      "passages": [
+        {
+          "ref": "B.G. I.5.1",
+          "tokens": [
+            {
+              "word": "Post",
+              "gloss": "after (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "eius",
+              "gloss": "his (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "mortem",
+              "gloss": "death (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "nihilo",
+              "gloss": "by nothing (abl. of degree)",
+              "after": " "
+            },
+            {
+              "word": "minus",
+              "gloss": "less (comp. adv.)",
+              "after": " "
+            },
+            {
+              "word": "Helvetii",
+              "gloss": "the Helvetii",
+              "after": " "
+            },
+            {
+              "word": "id",
+              "gloss": "that [thing] (acc. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "quod",
+              "gloss": "which (acc. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "constituerant",
+              "gloss": "they had decided (3rd pl. plupf.)",
+              "after": " "
+            },
+            {
+              "word": "facere",
+              "gloss": "to do (pres. inf.)",
+              "after": " "
+            },
+            {
+              "word": "conantur",
+              "gloss": "they attempt (3rd pl. pres. dep.)",
+              "after": ", "
+            },
+            {
+              "word": "ut",
+              "gloss": "namely that",
+              "after": " "
+            },
+            {
+              "word": "e",
+              "gloss": "out of (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "finibus",
+              "gloss": "territories (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "suis",
+              "gloss": "their own",
+              "after": " "
+            },
+            {
+              "word": "exeant",
+              "gloss": "they may go forth (3rd pl. pres. subj. of exeo)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "post (+ acc.)",
+          "after"
+        ],
+        [
+          "nihilo minus",
+          "nevertheless, nonetheless (lit. “less by nothing”)"
+        ],
+        [
+          "constituerant",
+          "they had decided / resolved (pluperfect of constituo)"
+        ],
+        [
+          "facio, facere, feci, factus",
+          "do, make"
+        ],
+        [
+          "exeo, exire (pres. subj. exeant)",
+          "go out, depart, migrate"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "plupf_c19",
+          "label": "Pluperfect Active Indicative (“had …”) — constituerant",
+          "columns": [
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "1st constitueram",
+              "constitueramus"
+            ],
+            [
+              "2nd constitueras",
+              "constitueratis"
+            ],
+            [
+              "3rd constituerat",
+              "constituerant (“they had decided”)"
+            ]
+          ],
+          "note": "Perfect stem (constitu-) + imperfect of sum (-eram, -eras, -erat, -eramus, -eratis, -erant) = Pluperfect (“had …”)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Nihilo minus — Ablative of Degree of Difference",
+          "rule": "Nihilo minus literally means “less by nothing” — i.e., “nonetheless / nevertheless.” Even with Orgetorix dead, the Helvetii push ahead with the migration."
+        },
+        {
+          "title": "Substantive Clause Explaining id",
+          "rule": "Ut e finibus suis exeant (“namely, to depart from their territories”) unpacks what id quod constituerant (“that which they had decided”) refers to."
+        }
+      ],
+      "practiceTitle": "B.G. I.5.1",
+      "practice": [
+        {
+          "id": "c19_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Post eius mortem nihilo minus Helvetii id quod constituerant facere conantur.",
+          "prompt": "Translate into English:",
+          "options": [
+            "After his death the Helvetii nevertheless try to do what they had decided.",
+            "After his death the Helvetii abandoned what they had decided.",
+            "Before his death Orgetorix decided to stay in their territory.",
+            "After his death the Helvetii feared to leave their borders."
+          ],
+          "answer": "After his death the Helvetii nevertheless try to do what they had decided.",
+          "yes": "Yes. Post eius mortem nihilo minus Helvetii id quod constituerant facere conantur. = After his death the Helvetii nevertheless try to do what they had decided.",
+          "no": "Check the Latin: Post eius mortem nihilo minus Helvetii id quod constituerant facere conantur. = After his death the Helvetii nevertheless try to do what they had decided."
+        },
+        {
+          "id": "c19_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ut e finibus suis exeant.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Namely, to go forth from their own territories.",
+            "So that they might defend their own borders.",
+            "That they might return to their own territories.",
+            "In order to expand their own borders."
+          ],
+          "answer": "Namely, to go forth from their own territories.",
+          "yes": "Yes. Ut e finibus suis exeant. = Namely, to go forth from their own territories.",
+          "no": "Check the Latin: Ut e finibus suis exeant. = Namely, to go forth from their own territories."
+        },
+        {
+          "id": "c19_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“After his death, nevertheless.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "post",
+            "eius",
+            "mortem",
+            "nihilo",
+            "minus"
+          ],
+          "target": [
+            "post",
+            "eius",
+            "mortem",
+            "nihilo",
+            "minus"
+          ],
+          "yes": "Yes. post eius mortem nihilo minus.",
+          "no": "Order: post eius mortem nihilo minus.",
+          "clauses": [
+            [
+              [
+                "post",
+                "eius",
+                "mortem"
+              ]
+            ],
+            [
+              [
+                "nihilo",
+                "minus"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c19_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“To go forth from their own territories.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "ut",
+            "e",
+            "finibus",
+            "suis",
+            "exeant"
+          ],
+          "target": [
+            "ut",
+            "e",
+            "finibus",
+            "suis",
+            "exeant"
+          ],
+          "yes": "Yes. ut e finibus suis exeant.",
+          "no": "Order: ut e finibus suis exeant.",
+          "clauses": [
+            [
+              [
+                "ut",
+                "e",
+                "finibus",
+                "suis",
+                "exeant"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "20": {
+      "id": "20",
+      "title": "Oppida sua omnia incendunt “Burning their towns & grain”",
+      "verses": "B.G. I.5.2–3",
+      "passages": [
+        {
+          "ref": "B.G. I.5.2–3",
+          "tokens": [
+            {
+              "word": "Oppida",
+              "gloss": "towns (acc. pl. neut.)",
+              "after": " "
+            },
+            {
+              "word": "sua",
+              "gloss": "their own",
+              "after": " "
+            },
+            {
+              "word": "omnia",
+              "gloss": "all",
+              "after": ", "
+            },
+            {
+              "word": "numero",
+              "gloss": "in number (abl. of spec.)",
+              "after": " "
+            },
+            {
+              "word": "ad",
+              "gloss": "about (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "duodecim",
+              "gloss": "twelve",
+              "after": ", "
+            },
+            {
+              "word": "vicos",
+              "gloss": "villages (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ad",
+              "gloss": "about",
+              "after": " "
+            },
+            {
+              "word": "quadringentos",
+              "gloss": "four hundred",
+              "after": " "
+            },
+            {
+              "word": "incendunt",
+              "gloss": "they set fire to (3rd pl. pres.)",
+              "after": "; "
+            },
+            {
+              "word": "frumentum",
+              "gloss": "grain (acc. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "omne",
+              "gloss": "all",
+              "after": ", "
+            },
+            {
+              "word": "praeter",
+              "gloss": "except (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "quod",
+              "gloss": "what",
+              "after": " "
+            },
+            {
+              "word": "secum",
+              "gloss": "with themselves",
+              "after": " "
+            },
+            {
+              "word": "portaturi",
+              "gloss": "about to carry (fut. act. part.)",
+              "after": " "
+            },
+            {
+              "word": "erant",
+              "gloss": "they were",
+              "after": ", "
+            },
+            {
+              "word": "comburunt",
+              "gloss": "they burn up (3rd pl. pres.)",
+              "after": ", "
+            },
+            {
+              "word": "ut",
+              "gloss": "so that (+ subj.)",
+              "after": " "
+            },
+            {
+              "word": "domum",
+              "gloss": "homeward (acc. no prep.)",
+              "after": " "
+            },
+            {
+              "word": "reditionis",
+              "gloss": "of returning (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "spe",
+              "gloss": "hope (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "sublata",
+              "gloss": "having been removed (abl. abs. of tollo)",
+              "after": " "
+            },
+            {
+              "word": "paratiores",
+              "gloss": "more ready (comp. nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ad",
+              "gloss": "for (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "omnia",
+              "gloss": "all",
+              "after": " "
+            },
+            {
+              "word": "pericula",
+              "gloss": "dangers (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "subeunda",
+              "gloss": "to be undergone (gerundive)",
+              "after": " "
+            },
+            {
+              "word": "essent",
+              "gloss": "they might be (3rd pl. impf. subj.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "oppidum, -i (n.)",
+          "fortified town"
+        ],
+        [
+          "vicus, -i (m.)",
+          "village"
+        ],
+        [
+          "incendo, -ere",
+          "set fire to, burn"
+        ],
+        [
+          "frumentum, -i (n.)",
+          "grain, corn"
+        ],
+        [
+          "comburo, -ere",
+          "burn up completely"
+        ],
+        [
+          "spes, spei (f.)",
+          "hope (spe sublata = with hope removed)"
+        ],
+        [
+          "tollo, tollere, sustuli, sublatus",
+          "lift up; remove, take away"
+        ],
+        [
+          "periculum, -i (n.)",
+          "danger, peril"
+        ],
+        [
+          "subeo, subire",
+          "go under, undergo, face"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "abl_abs_c20",
+          "label": "The Ablative Absolute (spe sublata)",
+          "columns": [
+            "Latin",
+            "Literal → Natural English"
+          ],
+          "rows": [
+            [
+              "spe sublata",
+              "“with hope removed” → “once hope was taken away”"
+            ],
+            [
+              "die constituta",
+              "“with the day fixed” → “on the appointed day”"
+            ],
+            [
+              "data facultate",
+              "“with opportunity given” → “if given the chance”"
+            ]
+          ],
+          "note": "A noun + participle in the ABLATIVE case forms an Ablative Absolute — Caesar’s favorite compact way to express time, cause, or condition."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Scorched Earth: Burn the Boats!",
+          "rule": "Burning 12 towns, 400 villages, and all leftover grain removes any hope of returning home (domum reditionis spe sublata) so every Helvetian will fight to the finish."
+        },
+        {
+          "title": "Active Periphrastic: portaturi erant",
+          "rule": "Future active participle (-urus) + sum expresses intention: quod secum portaturi erant = “which they were going to carry with them.”"
+        }
+      ],
+      "practiceTitle": "B.G. I.5.2–3",
+      "practice": [
+        {
+          "id": "c20_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Oppida sua omnia, numero ad duodecim, vicos ad quadringentos incendunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "They set fire to all their towns, about twelve in number, and about four hundred villages.",
+            "They fortified twelve towns and four hundred villages against Caesar.",
+            "The Romans burned twelve Helvetian towns and four hundred villages.",
+            "They marched past twelve towns and four hundred villages."
+          ],
+          "answer": "They set fire to all their towns, about twelve in number, and about four hundred villages.",
+          "yes": "Yes. Oppida sua omnia, numero ad duodecim, vicos ad quadringentos incendunt. = They set fire to all their towns, about twelve in number, and about four hundred villages.",
+          "no": "Check the Latin: Oppida sua omnia, numero ad duodecim, vicos ad quadringentos incendunt. = They set fire to all their towns, about twelve in number, and about four hundred villages."
+        },
+        {
+          "id": "c20_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ut domum reditionis spe sublata paratiores ad omnia pericula subeunda essent.",
+          "prompt": "Translate into English:",
+          "options": [
+            "So that, with the hope of returning home removed, they might be more ready to face all dangers.",
+            "Because they hoped to return home after facing all dangers.",
+            "So that they might avoid all dangers and return home safely.",
+            "Although hope of returning home was gone, they feared the dangers."
+          ],
+          "answer": "So that, with the hope of returning home removed, they might be more ready to face all dangers.",
+          "yes": "Yes. Ut domum reditionis spe sublata paratiores ad omnia pericula subeunda essent. = So that, with the hope of returning home removed, they might be more ready to face all dangers.",
+          "no": "Check the Latin: Ut domum reditionis spe sublata paratiores ad omnia pericula subeunda essent. = So that, with the hope of returning home removed, they might be more ready to face all dangers."
+        },
+        {
+          "id": "c20_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“They set fire to all their towns.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "oppida",
+            "sua",
+            "omnia",
+            "incendunt"
+          ],
+          "target": [
+            "oppida",
+            "sua",
+            "omnia",
+            "incendunt"
+          ],
+          "yes": "Yes. oppida sua omnia incendunt.",
+          "no": "Order: oppida sua omnia incendunt.",
+          "clauses": [
+            [
+              [
+                "oppida",
+                "sua",
+                "omnia"
+              ]
+            ],
+            [
+              [
+                "incendunt"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c20_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“With the hope of returning home removed.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "domum",
+            "reditionis",
+            "spe",
+            "sublata"
+          ],
+          "target": [
+            "domum",
+            "reditionis",
+            "spe",
+            "sublata"
+          ],
+          "yes": "Yes. domum reditionis spe sublata.",
+          "no": "Order: domum reditionis spe sublata.",
+          "clauses": [
+            [
+              [
+                "domum",
+                "reditionis"
+              ]
+            ],
+            [
+              [
+                "spe",
+                "sublata"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "21": {
+      "id": "21",
+      "title": "Erant omnino itinera duo “Two routes out of Switzerland”",
+      "verses": "B.G. I.6.1",
+      "passages": [
+        {
+          "ref": "B.G. I.6.1",
+          "tokens": [
+            {
+              "word": "Erant",
+              "gloss": "there were (3rd pl. impf.)",
+              "after": " "
+            },
+            {
+              "word": "omnino",
+              "gloss": "in all, altogether",
+              "after": " "
+            },
+            {
+              "word": "itinera",
+              "gloss": "routes / roads (nom. pl. neut.)",
+              "after": " "
+            },
+            {
+              "word": "duo",
+              "gloss": "two",
+              "after": ", "
+            },
+            {
+              "word": "quibus",
+              "gloss": "by which (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "itineribus",
+              "gloss": "routes (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "domo",
+              "gloss": "from home (abl. of separation, no prep.)",
+              "after": " "
+            },
+            {
+              "word": "exire",
+              "gloss": "to go out (pres. inf.)",
+              "after": " "
+            },
+            {
+              "word": "possent",
+              "gloss": "they could (3rd pl. impf. subj.)",
+              "after": ": "
+            },
+            {
+              "word": "unum",
+              "gloss": "one (nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "per",
+              "gloss": "through (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "Sequanos",
+              "gloss": "the Sequani (acc. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "angustum",
+              "gloss": "narrow (neut.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "difficile",
+              "gloss": "difficult (neut.)",
+              "after": ", "
+            },
+            {
+              "word": "inter",
+              "gloss": "between (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "montem",
+              "gloss": "Mount (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Iuram",
+              "gloss": "Jura (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "flumen",
+              "gloss": "the river (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Rhodanum",
+              "gloss": "Rhone (acc. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "omnino",
+          "altogether, in all, only"
+        ],
+        [
+          "iter, itineris (n., pl. itinera)",
+          "road, route, march, journey"
+        ],
+        [
+          "domus, -us (f.; domo = from home)",
+          "home, house"
+        ],
+        [
+          "possum, posse, potui",
+          "be able, can"
+        ],
+        [
+          "angustus, -a, -um",
+          "narrow, cramped"
+        ],
+        [
+          "difficilis, -e",
+          "difficult, hard"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "domus_c21",
+          "label": "Special Prepositionless Cases of domus (“home”)",
+          "columns": [
+            "Form",
+            "Meaning (No Preposition!)"
+          ],
+          "rows": [
+            [
+              "domum (acc.)",
+              "homeward / to home (I.5.3)"
+            ],
+            [
+              "domo (abl.)",
+              "from home (I.6.1)"
+            ],
+            [
+              "domi (locative)",
+              "at home"
+            ]
+          ],
+          "note": "Like city names (Romae, Romam, Roma), domus drops prepositions for motion to, from, or rest at home."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Caesar’s Repetition of the Antecedent (itinera … quibus itineribus)",
+          "rule": "Caesar frequently repeats the noun inside the relative clause (itinera duo, quibus itineribus…) for crystal-clear legal/military precision."
+        },
+        {
+          "title": "Irregular Neuter: iter, itineris",
+          "rule": "Watch the stem change: nom./acc. singular iter, but genitive itineris and nominative/accusative plural itinera (source of English “itinerary”)."
+        }
+      ],
+      "practiceTitle": "B.G. I.6.1",
+      "practice": [
+        {
+          "id": "c21_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Erant omnino itinera duo, quibus itineribus domo exire possent.",
+          "prompt": "Translate into English:",
+          "options": [
+            "There were in all two routes by which they could leave home.",
+            "There were two rivers which blocked their way home.",
+            "They built two roads in order to return home.",
+            "Only two tribes could depart from home."
+          ],
+          "answer": "There were in all two routes by which they could leave home.",
+          "yes": "Yes. Erant omnino itinera duo, quibus itineribus domo exire possent. = There were in all two routes by which they could leave home.",
+          "no": "Check the Latin: Erant omnino itinera duo, quibus itineribus domo exire possent. = There were in all two routes by which they could leave home."
+        },
+        {
+          "id": "c21_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Unum per Sequanos, angustum et difficile, inter montem Iuram et flumen Rhodanum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "One through the Sequani, narrow and difficult, between Mount Jura and the Rhone River.",
+            "One through the Sequani, wide and easy, across the Rhone.",
+            "One beyond Mount Jura into the territory of the Belgae.",
+            "The Sequani guarded the narrow bridge over the Rhone."
+          ],
+          "answer": "One through the Sequani, narrow and difficult, between Mount Jura and the Rhone River.",
+          "yes": "Yes. Unum per Sequanos, angustum et difficile, inter montem Iuram et flumen Rhodanum. = One through the Sequani, narrow and difficult, between Mount Jura and the Rhone River.",
+          "no": "Check the Latin: Unum per Sequanos, angustum et difficile, inter montem Iuram et flumen Rhodanum. = One through the Sequani, narrow and difficult, between Mount Jura and the Rhone River."
+        },
+        {
+          "id": "c21_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“There were in all two routes.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "erant",
+            "omnino",
+            "itinera",
+            "duo"
+          ],
+          "target": [
+            "erant",
+            "omnino",
+            "itinera",
+            "duo"
+          ],
+          "yes": "Yes. erant omnino itinera duo.",
+          "no": "Order: erant omnino itinera duo.",
+          "clauses": [
+            [
+              [
+                "erant",
+                "omnino",
+                "itinera",
+                "duo"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c21_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Between Mount Jura and the Rhone River.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "inter",
+            "montem",
+            "Iuram",
+            "et",
+            "flumen",
+            "Rhodanum"
+          ],
+          "target": [
+            "inter",
+            "montem",
+            "Iuram",
+            "et",
+            "flumen",
+            "Rhodanum"
+          ],
+          "yes": "Yes. inter montem Iuram et flumen Rhodanum.",
+          "no": "Order: inter montem Iuram et flumen Rhodanum.",
+          "clauses": [
+            [
+              [
+                "inter",
+                "montem",
+                "Iuram"
+              ]
+            ],
+            [
+              [
+                "et",
+                "flumen",
+                "Rhodanum"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "22": {
+      "id": "22",
+      "title": "Alterum per provinciam nostram · Genava “The easier road & Geneva”",
+      "verses": "B.G. I.6.2–3",
+      "passages": [
+        {
+          "ref": "B.G. I.6.2–3",
+          "tokens": [
+            {
+              "word": "Alterum",
+              "gloss": "the other [route] (nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "per",
+              "gloss": "through (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "provinciam",
+              "gloss": "province (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "nostram",
+              "gloss": "our [Roman]",
+              "after": ", "
+            },
+            {
+              "word": "multo",
+              "gloss": "by much (abl. of degree)",
+              "after": " "
+            },
+            {
+              "word": "facilius",
+              "gloss": "easier (comp. neut.)",
+              "after": " "
+            },
+            {
+              "word": "atque",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "expeditius",
+              "gloss": "more unobstructed (comp. neut.)",
+              "after": ". "
+            },
+            {
+              "word": "Extremum",
+              "gloss": "the farthest (nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "oppidum",
+              "gloss": "town (nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "Allobrogum",
+              "gloss": "of the Allobroges (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "is",
+              "after": " "
+            },
+            {
+              "word": "proximumque",
+              "gloss": "and nearest (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "Helvetiorum",
+              "gloss": "of the Helvetii (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "finibus",
+              "gloss": "to the borders (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "Genava",
+              "gloss": "Geneva (nom. sg.)",
+              "after": ". "
+            },
+            {
+              "word": "Ex",
+              "gloss": "from (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "eo",
+              "gloss": "that",
+              "after": " "
+            },
+            {
+              "word": "oppido",
+              "gloss": "town (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "pons",
+              "gloss": "a bridge (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ad",
+              "gloss": "to (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "Helvetios",
+              "gloss": "the Helvetii (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "pertinet",
+              "gloss": "extends / reaches (3rd sg. pres.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "alter, altera, alterum",
+          "the other (of two)"
+        ],
+        [
+          "multo (+ comparative)",
+          "much (more) — ablative of degree of difference"
+        ],
+        [
+          "facilis, -e (comp. neut. facilius)",
+          "easy"
+        ],
+        [
+          "expeditus, -a, -um (comp. expeditius)",
+          "unencumbered, open, unobstructed"
+        ],
+        [
+          "extremus, -a, -um",
+          "farthest, outermost"
+        ],
+        [
+          "Genava, -ae (f.)",
+          "Geneva"
+        ],
+        [
+          "pons, pontis (m.)",
+          "bridge"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "comp_neut_c22",
+          "label": "Neuter Comparative Adjectives (-ius)",
+          "columns": [
+            "Positive",
+            "Neuter Comparative (with iter)"
+          ],
+          "rows": [
+            [
+              "facilis (easy)",
+              "facilius (“easier”)"
+            ],
+            [
+              "expeditus (open)",
+              "expeditius (“more unobstructed”)"
+            ],
+            [
+              "multo facilius",
+              "“easier by much” → “much easier”"
+            ]
+          ],
+          "note": "Masculine/feminine comparatives end in -ior; NEUTER singular comparatives end in -ius (agreeing with neuter iter)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Unum … Alterum (“The One … The Other”)",
+          "rule": "Latin distinguishes alius (“another of many”) from alter (“the other of two”) — matching itinera duo (“two routes”)."
+        },
+        {
+          "title": "Strategic Geography: The Bridge at Geneva",
+          "rule": "In 11 words (Ex eo oppido pons ad Helvetios pertinet), Caesar sets up the exact chokepoint he is about to destroy in the very next chapter!"
+        }
+      ],
+      "practiceTitle": "B.G. I.6.2–3",
+      "practice": [
+        {
+          "id": "c22_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Alterum per provinciam nostram, multo facilius atque expeditius.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The other route was through our province, much easier and more unobstructed.",
+            "The other route through our province was narrower and harder.",
+            "Both routes ran through our Roman province.",
+            "The Allobroges closed the easier route through our province."
+          ],
+          "answer": "The other route was through our province, much easier and more unobstructed.",
+          "yes": "Yes. Alterum per provinciam nostram, multo facilius atque expeditius. = The other route was through our province, much easier and more unobstructed.",
+          "no": "Check the Latin: Alterum per provinciam nostram, multo facilius atque expeditius. = The other route was through our province, much easier and more unobstructed."
+        },
+        {
+          "id": "c22_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ex eo oppido pons ad Helvetios pertinet.",
+          "prompt": "Translate into English:",
+          "options": [
+            "From that town a bridge extends to the Helvetii.",
+            "The Helvetii built a bridge into that town.",
+            "Outside that town the bridge collapsed.",
+            "A road runs from the bridge to our province."
+          ],
+          "answer": "From that town a bridge extends to the Helvetii.",
+          "yes": "Yes. Ex eo oppido pons ad Helvetios pertinet. = From that town a bridge extends to the Helvetii.",
+          "no": "Check the Latin: Ex eo oppido pons ad Helvetios pertinet. = From that town a bridge extends to the Helvetii."
+        },
+        {
+          "id": "c22_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Much easier and more unobstructed.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "multo",
+            "facilius",
+            "atque",
+            "expeditius"
+          ],
+          "target": [
+            "multo",
+            "facilius",
+            "atque",
+            "expeditius"
+          ],
+          "yes": "Yes. multo facilius atque expeditius.",
+          "no": "Order: multo facilius atque expeditius.",
+          "clauses": [
+            [
+              [
+                "multo",
+                "facilius",
+                "atque",
+                "expeditius"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c22_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“From that town a bridge extends to the Helvetii.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "ex",
+            "eo",
+            "oppido",
+            "pons",
+            "ad",
+            "Helvetios",
+            "pertinet"
+          ],
+          "target": [
+            "ex",
+            "eo",
+            "oppido",
+            "pons",
+            "ad",
+            "Helvetios",
+            "pertinet"
+          ],
+          "yes": "Yes. ex eo oppido pons ad Helvetios pertinet.",
+          "no": "Order: ex eo oppido pons ad Helvetios pertinet.",
+          "clauses": [
+            [
+              [
+                "ex",
+                "eo",
+                "oppido"
+              ]
+            ],
+            [
+              [
+                "pons",
+                "ad",
+                "Helvetios",
+                "pertinet"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "23": {
+      "id": "23",
+      "title": "Caesari cum id nuntiatum esset “Enter Julius Caesar!”",
+      "verses": "B.G. I.7.1",
+      "passages": [
+        {
+          "ref": "B.G. I.7.1",
+          "tokens": [
+            {
+              "word": "Caesari",
+              "gloss": "to Caesar (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "cum",
+              "gloss": "when (+ subj.)",
+              "after": " "
+            },
+            {
+              "word": "id",
+              "gloss": "this (nom. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "nuntiatum",
+              "gloss": "reported (perf. pass. part.)",
+              "after": " "
+            },
+            {
+              "word": "esset",
+              "gloss": "had been (3rd sg. plupf. subj.)",
+              "after": ", "
+            },
+            {
+              "word": "eos",
+              "gloss": "that they (acc. pl. subject of inf.)",
+              "after": " "
+            },
+            {
+              "word": "per",
+              "gloss": "through",
+              "after": " "
+            },
+            {
+              "word": "provinciam",
+              "gloss": "province",
+              "after": " "
+            },
+            {
+              "word": "nostram",
+              "gloss": "our",
+              "after": " "
+            },
+            {
+              "word": "iter",
+              "gloss": "march / journey (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "facere",
+              "gloss": "to make (pres. inf.)",
+              "after": " "
+            },
+            {
+              "word": "conari",
+              "gloss": "were attempting (pres. dep. inf.)",
+              "after": ", "
+            },
+            {
+              "word": "maturat",
+              "gloss": "he hastens (3rd sg. hist. pres.)",
+              "after": " "
+            },
+            {
+              "word": "ab",
+              "gloss": "from (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "urbe",
+              "gloss": "the city [Rome] (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "proficisci",
+              "gloss": "to set out (pres. dep. inf.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "quam",
+              "gloss": "as … as possible",
+              "after": " "
+            },
+            {
+              "word": "maximis",
+              "gloss": "greatest (superl. abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "potest",
+              "gloss": "he can (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "itineribus",
+              "gloss": "by marches (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "into (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "Galliam",
+              "gloss": "Gaul (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ulteriorem",
+              "gloss": "Farther [Transalpine] (comp. acc.)",
+              "after": " "
+            },
+            {
+              "word": "contendit",
+              "gloss": "he hurries / presses on (3rd sg. pres.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "nuntio, -are",
+          "report, announce"
+        ],
+        [
+          "iter facere",
+          "to march, make a journey"
+        ],
+        [
+          "maturo, -are (+ inf.)",
+          "hasten, hurry (to do X)"
+        ],
+        [
+          "urbs, urbis (f.)",
+          "city (ab urbe = from Rome!)"
+        ],
+        [
+          "proficiscor, proficisci, profectus sum",
+          "set out, depart (deponent)"
+        ],
+        [
+          "quam + superlative (+ possum)",
+          "as … as possible (quam maximis potest itineribus)"
+        ],
+        [
+          "ulterior, ulterius",
+          "farther (Gallia ulterior = Transalpine Gaul)"
+        ],
+        [
+          "contendo, -ere",
+          "hurry, press on, strive"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "quam_superl_c23",
+          "label": "quam + Superlative (“As … As Possible”)",
+          "columns": [
+            "Latin",
+            "English"
+          ],
+          "rows": [
+            [
+              "quam maximis potest itineribus",
+              "by the longest marches he can (forced marches)"
+            ],
+            [
+              "quam maximum potest numerum",
+              "as large a number as possible (I.7.2)"
+            ],
+            [
+              "quam celerrime",
+              "as quickly as possible"
+            ]
+          ],
+          "note": "Quam + superlative (with or without a form of possum) is Caesar’s signature idiom for maximum speed or scale."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Caesar Speaks of Himself in the Third Person",
+          "rule": "Here in I.7.1 is the very first mention of Caesar himself in the Gallic War — placed dramatically as the first word of the sentence (Caesari) in the objective 3rd person!"
+        },
+        {
+          "title": "Ab urbe = “From Rome”",
+          "rule": "For a Roman, urbs without a name always means Rome. Plutarch records that Caesar covered ~700 miles from Rome to Geneva in just eight days!"
+        }
+      ],
+      "practiceTitle": "B.G. I.7.1",
+      "practice": [
+        {
+          "id": "c23_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Caesari cum id nuntiatum esset, maturat ab urbe proficisci.",
+          "prompt": "Translate into English:",
+          "options": [
+            "When this had been reported to Caesar, he hastens to set out from Rome.",
+            "When Caesar reported this, the senate set out from the city.",
+            "Before this was reported, Caesar had already reached Rome.",
+            "Caesar delayed setting out from the city when he heard the news."
+          ],
+          "answer": "When this had been reported to Caesar, he hastens to set out from Rome.",
+          "yes": "Yes. Caesari cum id nuntiatum esset, maturat ab urbe proficisci. = When this had been reported to Caesar, he hastens to set out from Rome.",
+          "no": "Check the Latin: Caesari cum id nuntiatum esset, maturat ab urbe proficisci. = When this had been reported to Caesar, he hastens to set out from Rome."
+        },
+        {
+          "id": "c23_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Et quam maximis potest itineribus in Galliam ulteriorem contendit.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And by the longest marches he can, he hurries into Farther Gaul.",
+            "And he marched slowly through Farther Gaul.",
+            "And he sent the largest army possible out of Gaul.",
+            "And he remained in Nearer Gaul for as long as possible."
+          ],
+          "answer": "And by the longest marches he can, he hurries into Farther Gaul.",
+          "yes": "Yes. Et quam maximis potest itineribus in Galliam ulteriorem contendit. = And by the longest marches he can, he hurries into Farther Gaul.",
+          "no": "Check the Latin: Et quam maximis potest itineribus in Galliam ulteriorem contendit. = And by the longest marches he can, he hurries into Farther Gaul."
+        },
+        {
+          "id": "c23_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“He hastens to set out from Rome.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "maturat",
+            "ab",
+            "urbe",
+            "proficisci"
+          ],
+          "target": [
+            "maturat",
+            "ab",
+            "urbe",
+            "proficisci"
+          ],
+          "yes": "Yes. maturat ab urbe proficisci.",
+          "no": "Order: maturat ab urbe proficisci.",
+          "clauses": [
+            [
+              [
+                "maturat"
+              ]
+            ],
+            [
+              [
+                "ab",
+                "urbe",
+                "proficisci"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c23_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“He hurries into Farther Gaul.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "in",
+            "Galliam",
+            "ulteriorem",
+            "contendit"
+          ],
+          "target": [
+            "in",
+            "Galliam",
+            "ulteriorem",
+            "contendit"
+          ],
+          "yes": "Yes. in Galliam ulteriorem contendit.",
+          "no": "Order: in Galliam ulteriorem contendit.",
+          "clauses": [
+            [
+              [
+                "in",
+                "Galliam",
+                "ulteriorem"
+              ]
+            ],
+            [
+              [
+                "contendit"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "24": {
+      "id": "24",
+      "title": "Pontem iubet rescindi “One legion — cut the bridge!”",
+      "verses": "B.G. I.7.2",
+      "passages": [
+        {
+          "ref": "B.G. I.7.2",
+          "tokens": [
+            {
+              "word": "Provinciae",
+              "gloss": "upon the province (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "toti",
+              "gloss": "whole (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "quam",
+              "gloss": "as … as possible",
+              "after": " "
+            },
+            {
+              "word": "maximum",
+              "gloss": "largest (superl. acc.)",
+              "after": " "
+            },
+            {
+              "word": "potest",
+              "gloss": "he can",
+              "after": " "
+            },
+            {
+              "word": "militum",
+              "gloss": "of soldiers (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "numerum",
+              "gloss": "number (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "imperat",
+              "gloss": "he levies / orders (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "(erat",
+              "gloss": "(there was",
+              "after": " "
+            },
+            {
+              "word": "omnino",
+              "gloss": "in all",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "Gallia",
+              "gloss": "Gaul",
+              "after": " "
+            },
+            {
+              "word": "ulteriore",
+              "gloss": "Farther (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "legio",
+              "gloss": "legion (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "una),",
+              "gloss": "one),",
+              "after": " "
+            },
+            {
+              "word": "pontem",
+              "gloss": "the bridge (acc. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "qui",
+              "gloss": "which",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "was",
+              "after": " "
+            },
+            {
+              "word": "ad",
+              "gloss": "at / near (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "Genavam",
+              "gloss": "Geneva (acc. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "iubet",
+              "gloss": "he orders (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "rescindi",
+              "gloss": "to be cut down / destroyed (pres. pass. inf.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "totus, -a, -um (dat. toti)",
+          "whole, entire (irregular -ius/-i declension)"
+        ],
+        [
+          "miles, militis (m.)",
+          "soldier"
+        ],
+        [
+          "impero, -are (+ dat. + acc.)",
+          "order, levy, demand (something from someone)"
+        ],
+        [
+          "legio, legionis (f.)",
+          "legion (~4,000–5,000 Roman infantry)"
+        ],
+        [
+          "iubeo, iubere (+ acc. + inf.)",
+          "order, command"
+        ],
+        [
+          "rescindo, -ere (pass. inf. rescindi)",
+          "cut down, tear down, destroy"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "iubeo_impero_c24",
+          "label": "impero vs. iubeo (“Order”)",
+          "columns": [
+            "Verb",
+            "Construction in I.7.2"
+          ],
+          "rows": [
+            [
+              "impero",
+              "+ DATIVE (provinciae toti) + ACCUSATIVE (numerum)"
+            ],
+            [
+              "iubeo",
+              "+ ACCUSATIVE (pontem) + INFINITIVE (rescindi)"
+            ]
+          ],
+          "note": "Both mean “order,” right next to each other in one sentence — impero takes dative, while iubeo takes accusative + infinitive!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Present Passive Infinitive (-i in 3rd Conjugation)",
+          "rule": "Active rescindere (“to cut down”) becomes passive rescindi (“to be cut down”) — pontem iubet rescindi literally means “he orders the bridge to be cut down.”"
+        },
+        {
+          "title": "Irregular -ius / -i Adjectives (totus)",
+          "rule": "Nine common adjectives (UNUS NAUTA: unus, nullus, ullus, solus, neuter, alius, uter, totus, alter) have genitive -ius and dative -i in all genders — hence provinciae toti."
+        }
+      ],
+      "practiceTitle": "B.G. I.7.2",
+      "practice": [
+        {
+          "id": "c24_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Erat omnino in Gallia ulteriore legio una.",
+          "prompt": "Translate into English:",
+          "options": [
+            "There was in all only one legion in Farther Gaul.",
+            "Every legion in Farther Gaul was stationed at Geneva.",
+            "There was one Helvetian legion in Gaul.",
+            "Caesar brought one legion across the Alps."
+          ],
+          "answer": "There was in all only one legion in Farther Gaul.",
+          "yes": "Yes. Erat omnino in Gallia ulteriore legio una. = There was in all only one legion in Farther Gaul.",
+          "no": "Check the Latin: Erat omnino in Gallia ulteriore legio una. = There was in all only one legion in Farther Gaul."
+        },
+        {
+          "id": "c24_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Pontem, qui erat ad Genavam, iubet rescindi.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He orders the bridge which was at Geneva to be cut down.",
+            "He orders a new bridge to be built at Geneva.",
+            "He crosses the bridge which was at Geneva.",
+            "The Helvetii ordered the bridge at Geneva to be burned."
+          ],
+          "answer": "He orders the bridge which was at Geneva to be cut down.",
+          "yes": "Yes. Pontem, qui erat ad Genavam, iubet rescindi. = He orders the bridge which was at Geneva to be cut down.",
+          "no": "Check the Latin: Pontem, qui erat ad Genavam, iubet rescindi. = He orders the bridge which was at Geneva to be cut down."
+        },
+        {
+          "id": "c24_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“There was in all one legion in Farther Gaul.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "erat",
+            "omnino",
+            "in",
+            "Gallia",
+            "ulteriore",
+            "legio",
+            "una"
+          ],
+          "target": [
+            "erat",
+            "omnino",
+            "in",
+            "Gallia",
+            "ulteriore",
+            "legio",
+            "una"
+          ],
+          "yes": "Yes. erat omnino in Gallia ulteriore legio una.",
+          "no": "Order: erat omnino in Gallia ulteriore legio una.",
+          "clauses": [
+            [
+              [
+                "erat",
+                "omnino"
+              ]
+            ],
+            [
+              [
+                "in",
+                "Gallia",
+                "ulteriore"
+              ]
+            ],
+            [
+              [
+                "legio",
+                "una"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c24_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“He orders the bridge to be cut down.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "pontem",
+            "iubet",
+            "rescindi"
+          ],
+          "target": [
+            "pontem",
+            "iubet",
+            "rescindi"
+          ],
+          "yes": "Yes. pontem iubet rescindi.",
+          "no": "Order: pontem iubet rescindi.",
+          "clauses": [
+            [
+              [
+                "pontem",
+                "iubet",
+                "rescindi"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "25": {
+      "id": "25",
+      "title": "Diem se ad deliberandum sumpturum “Stalling until the Ides of April”",
+      "verses": "B.G. I.7.3, 5",
+      "passages": [
+        {
+          "ref": "B.G. I.7.3, 5",
+          "tokens": [
+            {
+              "word": "Ubi",
+              "gloss": "when",
+              "after": " "
+            },
+            {
+              "word": "de",
+              "gloss": "concerning (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "eius",
+              "gloss": "his",
+              "after": " "
+            },
+            {
+              "word": "adventu",
+              "gloss": "arrival (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Helvetii",
+              "gloss": "the Helvetii",
+              "after": " "
+            },
+            {
+              "word": "certiores",
+              "gloss": "more certain (comp. nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "facti",
+              "gloss": "made (perf. pass. part.)",
+              "after": " "
+            },
+            {
+              "word": "sunt",
+              "gloss": "were",
+              "after": ", "
+            },
+            {
+              "word": "legatos",
+              "gloss": "envoys (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ad",
+              "gloss": "to (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "eum",
+              "gloss": "him",
+              "after": " "
+            },
+            {
+              "word": "mittunt",
+              "gloss": "they send (3rd pl. pres.)",
+              "after": ". "
+            },
+            {
+              "word": "Legatis",
+              "gloss": "to the envoys (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "respondit",
+              "gloss": "he replied (3rd sg. perf.)",
+              "after": " "
+            },
+            {
+              "word": "diem",
+              "gloss": "time / a day (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "se",
+              "gloss": "that he (refl. acc.)",
+              "after": " "
+            },
+            {
+              "word": "ad",
+              "gloss": "for (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "deliberandum",
+              "gloss": "deliberating (gerund acc.)",
+              "after": " "
+            },
+            {
+              "word": "sumpturum",
+              "gloss": "would take (fut. act. inf., esse omitted)",
+              "after": ": "
+            },
+            {
+              "word": "si",
+              "gloss": "if",
+              "after": " "
+            },
+            {
+              "word": "quid",
+              "gloss": "anything (indef. after si)",
+              "after": " "
+            },
+            {
+              "word": "vellent",
+              "gloss": "they wanted (3rd pl. impf. subj. of volo)",
+              "after": ", "
+            },
+            {
+              "word": "ad",
+              "gloss": "by / on (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "Id.",
+              "gloss": "the Ides [13th]",
+              "after": " "
+            },
+            {
+              "word": "April.",
+              "gloss": "of April",
+              "after": " "
+            },
+            {
+              "word": "reverterentur",
+              "gloss": "they should return (3rd pl. impf. dep. subj.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "adventus, -us (m.)",
+          "arrival, approach (4th decl.)"
+        ],
+        [
+          "certiorem facere (pass. certior fieri)",
+          "to inform (pass.: to be informed)"
+        ],
+        [
+          "legatus, -i (m.)",
+          "envoy, ambassador; lieutenant"
+        ],
+        [
+          "respondeo, -ere, respondi",
+          "reply, answer"
+        ],
+        [
+          "delibero, -are (gerund: ad deliberandum)",
+          "deliberate, consider"
+        ],
+        [
+          "sumo, sumere, sumpsi, sumptus",
+          "take (diem sumere = take time)"
+        ],
+        [
+          "revertor, reverti",
+          "return, come back (deponent)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "si_quis_c25",
+          "label": "The “Ali-” Rule: si quid = “if anything”",
+          "columns": [
+            "Phrase",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "si quis / si quid",
+              "if anyone / if anything (aliquis drops ali-!)"
+            ],
+            [
+              "nisi quid",
+              "unless anything"
+            ],
+            [
+              "ne quid",
+              "lest anything"
+            ]
+          ],
+          "note": "Classic Latin mnemonic: “After si, nisi, num, and ne, all the ali-’s go away!” So si quid vellent = “if they wanted anything.”"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Idiom: certiores facti sunt (“Were Informed”)",
+          "rule": "Literally “were made more certain” — Caesar’s most frequent idiom for receiving intelligence (de eius adventu certiores facti sunt = “they were informed of his arrival”)."
+        },
+        {
+          "title": "Caesar Buys Two Weeks of Time",
+          "rule": "With only one legion at Geneva, Caesar tells the envoys he will take time to deliberate (diem se ad deliberandum sumpturum [esse]) and tells them to return on April 13 — using those two weeks to fortify the entire 19-mile Rhone bank!"
+        }
+      ],
+      "practiceTitle": "B.G. I.7.3, 5",
+      "practice": [
+        {
+          "id": "c25_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ubi de eius adventu Helvetii certiores facti sunt, legatos ad eum mittunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "When the Helvetii were informed of his arrival, they send envoys to him.",
+            "When Caesar arrived, he sent envoys to the Helvetii.",
+            "The Helvetii did not know of his arrival until the envoys returned.",
+            "Because they feared his arrival, the Helvetii fled from Geneva."
+          ],
+          "answer": "When the Helvetii were informed of his arrival, they send envoys to him.",
+          "yes": "Yes. Ubi de eius adventu Helvetii certiores facti sunt, legatos ad eum mittunt. = When the Helvetii were informed of his arrival, they send envoys to him.",
+          "no": "Check the Latin: Ubi de eius adventu Helvetii certiores facti sunt, legatos ad eum mittunt. = When the Helvetii were informed of his arrival, they send envoys to him."
+        },
+        {
+          "id": "c25_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Legatis respondit diem se ad deliberandum sumpturum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He replied to the envoys that he would take time to deliberate.",
+            "The envoys replied that they had no time to deliberate.",
+            "He promised the envoys a day of safe passage.",
+            "He refused to reply to the envoys before April."
+          ],
+          "answer": "He replied to the envoys that he would take time to deliberate.",
+          "yes": "Yes. Legatis respondit diem se ad deliberandum sumpturum. = He replied to the envoys that he would take time to deliberate.",
+          "no": "Check the Latin: Legatis respondit diem se ad deliberandum sumpturum. = He replied to the envoys that he would take time to deliberate."
+        },
+        {
+          "id": "c25_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“They send envoys to him.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "legatos",
+            "ad",
+            "eum",
+            "mittunt"
+          ],
+          "target": [
+            "legatos",
+            "ad",
+            "eum",
+            "mittunt"
+          ],
+          "yes": "Yes. legatos ad eum mittunt.",
+          "no": "Order: legatos ad eum mittunt.",
+          "clauses": [
+            [
+              [
+                "legatos",
+                "ad",
+                "eum",
+                "mittunt"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c25_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“He replied that he would take time for deliberating.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "respondit",
+            "diem",
+            "se",
+            "ad",
+            "deliberandum",
+            "sumpturum"
+          ],
+          "target": [
+            "respondit",
+            "diem",
+            "se",
+            "ad",
+            "deliberandum",
+            "sumpturum"
+          ],
+          "yes": "Yes. respondit diem se ad deliberandum sumpturum.",
+          "no": "Order: respondit diem se ad deliberandum sumpturum.",
+          "clauses": [
+            [
+              [
+                "respondit"
+              ]
+            ],
+            [
+              [
+                "diem",
+                "se",
+                "ad",
+                "deliberandum",
+                "sumpturum"
               ]
             ]
           ]

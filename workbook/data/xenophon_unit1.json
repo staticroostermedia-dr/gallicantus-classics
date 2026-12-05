@@ -4,7 +4,7 @@
   "langLabel": "Greek",
   "storageKey": "gc-wb-xenophon-unit1",
   "title": "Reading Xenophon · Harper & Waters (1888)",
-  "summary": "Lessons I–X covering Chapter 1 of Xenophon’s Anabasis (Attic Greek).",
+  "summary": "20-lesson inductive Attic Greek workbook covering Xenophon’s Anabasis I.1–3 (Harper & Waters, 1888).",
   "lessonSteps": 1,
   "eimiSteps": 0,
   "lessonQuiz": [],
@@ -19,7 +19,17 @@
     "7",
     "8",
     "9",
-    "10"
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20"
   ],
   "unitMap": [
     {
@@ -80,6 +90,66 @@
       "lesson": "X",
       "verses": "Anab. I.1.1–11",
       "about": "Review of Anabasis Chapter 1 (Attic vs. Koine Toolkit)",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XI",
+      "verses": "Anab. I.2.1",
+      "about": "πορεύεσθαι ἄνω — impersonal δοκεῖ, pretext ὡς + participle",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XII",
+      "verses": "Anab. I.2.4",
+      "about": "πορεύεται ὡς βασιλέα — ὡς + acc. of person, comparative ἢ ὡς",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XIII",
+      "verses": "Anab. I.2.5",
+      "about": "ὡρμᾶτο ἀπὸ Σάρδεων — ἀκούω + gen./acc., counter-preparations",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XIV",
+      "verses": "Anab. I.2.6",
+      "about": "σταθμὸν ἕνα παρασάγγας ὀκτώ — acc. of extent & Colossae",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XV",
+      "verses": "Anab. I.2.7",
+      "about": "Κύρῳ βασίλεια ἦν καὶ παράδεισος — neut. pl. + sg. verb, dat. of possessor",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XVI",
+      "verses": "Anab. I.3.1",
+      "about": "οὐκ ἔφασαν ἰέναι — mutiny at Tarsus, οὐ φημί, εἰμί vs. εἶμι",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XVII",
+      "verses": "Anab. I.3.2",
+      "about": "συνήγαγεν ἐκκλησίαν — root aorist ἔγνω, future deponent δυνήσεται",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XVIII",
+      "verses": "Anab. I.3.3",
+      "about": "ἄνδρες στρατιῶται — prohibitions, χαλεπῶς φέρω, ξένος",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XIX",
+      "verses": "Anab. I.3.6",
+      "about": "ὑμᾶς ἐμοὶ εἶναι πατρίδα — acc. + inf. after νομίζω, πείθομαι",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XX",
+      "verses": "Anab. I.3.7–8",
+      "about": "ταῦτα εἶπεν · μετεπέμπετο — repeated imperfect, dative of cause",
       "status": "Ready"
     }
   ],
@@ -3170,6 +3240,2755 @@
               [
                 "ὁ",
                 "Κῦρος"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "11": {
+      "id": "11",
+      "title": "Ἐπεὶ δ’ ἐδόκει πορεύεσθαι ἄνω “The march up-country begins”",
+      "verses": "Anabasis I.2.1",
+      "passages": [
+        {
+          "ref": "Anabasis I.2.1",
+          "tokens": [
+            {
+              "word": "Ἐπεὶ",
+              "gloss": "when",
+              "after": " "
+            },
+            {
+              "word": "δ’",
+              "gloss": "and, now",
+              "after": " "
+            },
+            {
+              "word": "ἐδόκει",
+              "gloss": "it seemed good (3rd sg. impf.)",
+              "after": " "
+            },
+            {
+              "word": "ἤδη",
+              "gloss": "now, already",
+              "after": " "
+            },
+            {
+              "word": "πορεύεσθαι",
+              "gloss": "to march (pres. mid. inf.)",
+              "after": " "
+            },
+            {
+              "word": "αὐτῷ",
+              "gloss": "to him (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ἄνω",
+              "gloss": "up-country / inland (adv.)",
+              "after": ", "
+            },
+            {
+              "word": "τὴν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "μὲν",
+              "gloss": "on the one hand",
+              "after": " "
+            },
+            {
+              "word": "πρόφασιν",
+              "gloss": "pretext (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ἐποιεῖτο",
+              "gloss": "he was making (3rd sg. impf. mid.)",
+              "after": " "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "as if / on the ground that",
+              "after": " "
+            },
+            {
+              "word": "Πισίδας",
+              "gloss": "the Pisidians (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "βουλόμενος",
+              "gloss": "wishing (pres. part.)",
+              "after": " "
+            },
+            {
+              "word": "ἐκβαλεῖν",
+              "gloss": "to drive out (2nd aor. inf.)",
+              "after": " "
+            },
+            {
+              "word": "παντάπασιν",
+              "gloss": "altogether, completely",
+              "after": " "
+            },
+            {
+              "word": "ἐκ",
+              "gloss": "out of (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "τῆς",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "χώρας",
+              "gloss": "country / land (gen. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "δοκεῖ (+ dat. + inf.)",
+          "it seems good (to someone, to do X)"
+        ],
+        [
+          "πορεύομαι",
+          "I march, journey (deponent)"
+        ],
+        [
+          "ἄνω",
+          "upward, inland, up-country (hence Ἀνάβασις!)"
+        ],
+        [
+          "πρόφασις, -εως (ἡ)",
+          "pretext, alleged reason"
+        ],
+        [
+          "ὡς (+ participle)",
+          "on the alleged ground that, pretending that"
+        ],
+        [
+          "ἐκβάλλω (2nd aor. inf. ἐκβαλεῖν)",
+          "I cast out, expel, drive out"
+        ],
+        [
+          "παντάπασιν",
+          "altogether, wholly"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "dokei_x11",
+          "label": "Impersonal δοκεῖ (“It seems good”)",
+          "columns": [
+            "Tense",
+            "Form & Example"
+          ],
+          "rows": [
+            [
+              "Present",
+              "δοκεῖ αὐτῷ πορεύεσθαι — “it seems good to him to march”"
+            ],
+            [
+              "Imperfect",
+              "ἐδόκει αὐτῷ πορεύεσθαι — “he decided / it seemed time to march”"
+            ],
+            [
+              "Aorist",
+              "ἔδοξε τῇ βουλῇ — “it was resolved by the council”"
+            ]
+          ],
+          "note": "In Attic prose, δοκεῖ + dative + infinitive is the standard idiom for making a decision."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Why the Book Is Called Ἀνάβασις",
+          "rule": "Πορεύεσθαι ἄνω means “to march up-country” (inland from the Aegean coast into the Persian interior) — literally the ἀνά-βασις (“going up”)."
+        },
+        {
+          "title": "Alleged Cause: ὡς + Participle",
+          "rule": "ὡς Πισίδας βουλόμενος ἐκβαλεῖν (“as if wishing to expel the Pisidians”) marks Cyrus’s stated reason as a pretext, not the real target (the Great King)."
+        }
+      ],
+      "practiceTitle": "Anabasis I.2.1",
+      "practice": [
+        {
+          "id": "x11_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ἐπεὶ δ’ ἐδόκει ἤδη πορεύεσθαι αὐτῷ ἄνω.",
+          "prompt": "Translate into English:",
+          "options": [
+            "When it now seemed time to him to march up-country.",
+            "When he returned down to the sea.",
+            "Because he refused to march up-country.",
+            "When the King decided to march against him."
+          ],
+          "answer": "When it now seemed time to him to march up-country.",
+          "yes": "Yes. Ἐπεὶ δ’ ἐδόκει ἤδη πορεύεσθαι αὐτῷ ἄνω. = When it now seemed time to him to march up-country.",
+          "no": "Check the Greek: Ἐπεὶ δ’ ἐδόκει ἤδη πορεύεσθαι αὐτῷ ἄνω. = When it now seemed time to him to march up-country."
+        },
+        {
+          "id": "x11_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Τὴν μὲν πρόφασιν ἐποιεῖτο ὡς Πισίδας βουλόμενος ἐκβαλεῖν ἐκ τῆς χώρας.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He made the pretext that he wished to drive the Pisidians out of the country.",
+            "He made an alliance with the Pisidians in the country.",
+            "He drove the Pisidians out of the country without a pretext.",
+            "The Pisidians wished to march into his country."
+          ],
+          "answer": "He made the pretext that he wished to drive the Pisidians out of the country.",
+          "yes": "Yes. Τὴν μὲν πρόφασιν ἐποιεῖτο ὡς Πισίδας βουλόμενος ἐκβαλεῖν ἐκ τῆς χώρας. = He made the pretext that he wished to drive the Pisidians out of the country.",
+          "no": "Check the Greek: Τὴν μὲν πρόφασιν ἐποιεῖτο ὡς Πισίδας βουλόμενος ἐκβαλεῖν ἐκ τῆς χώρας. = He made the pretext that he wished to drive the Pisidians out of the country."
+        },
+        {
+          "id": "x11_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“It seemed good to him to march up-country.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐδόκει",
+            "αὐτῷ",
+            "πορεύεσθαι",
+            "ἄνω"
+          ],
+          "target": [
+            "ἐδόκει",
+            "αὐτῷ",
+            "πορεύεσθαι",
+            "ἄνω"
+          ],
+          "yes": "Yes. ἐδόκει αὐτῷ πορεύεσθαι ἄνω.",
+          "no": "Order: ἐδόκει αὐτῷ πορεύεσθαι ἄνω.",
+          "clauses": [
+            [
+              [
+                "ἐδόκει",
+                "αὐτῷ"
+              ]
+            ],
+            [
+              [
+                "πορεύεσθαι",
+                "ἄνω"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x11_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Out of the country.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐκ",
+            "τῆς",
+            "χώρας"
+          ],
+          "target": [
+            "ἐκ",
+            "τῆς",
+            "χώρας"
+          ],
+          "yes": "Yes. ἐκ τῆς χώρας.",
+          "no": "Order: ἐκ τῆς χώρας.",
+          "clauses": [
+            [
+              [
+                "ἐκ",
+                "τῆς",
+                "χώρας"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "12": {
+      "id": "12",
+      "title": "Τισσαφέρνης πορεύεται ὡς βασιλέα “Tissaphernes warns the King”",
+      "verses": "Anabasis I.2.4",
+      "passages": [
+        {
+          "ref": "Anabasis I.2.4",
+          "tokens": [
+            {
+              "word": "Τισσαφέρνης",
+              "gloss": "Tissaphernes (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "but, meanwhile",
+              "after": " "
+            },
+            {
+              "word": "κατανοήσας",
+              "gloss": "having observed / noted (aor. part.)",
+              "after": " "
+            },
+            {
+              "word": "ταῦτα",
+              "gloss": "these things",
+              "after": ", "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "μείζονα",
+              "gloss": "greater / too large (comp. acc. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "ἡγησάμενος",
+              "gloss": "having considered (aor. mid. part.)",
+              "after": " "
+            },
+            {
+              "word": "εἶναι",
+              "gloss": "to be",
+              "after": " "
+            },
+            {
+              "word": "ἢ",
+              "gloss": "than",
+              "after": " "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "as (for)",
+              "after": " "
+            },
+            {
+              "word": "ἐπὶ",
+              "gloss": "against (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "Πισίδας",
+              "gloss": "Pisidians",
+              "after": " "
+            },
+            {
+              "word": "τὴν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "παρασκευήν",
+              "gloss": "preparation / armament (acc. sg. fem.)",
+              "after": ", "
+            },
+            {
+              "word": "πορεύεται",
+              "gloss": "marches / rides (hist. pres.)",
+              "after": " "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "to [a person] (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "βασιλέα",
+              "gloss": "the King (acc. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "κατανοέω (aor. part. κατανοήσας)",
+          "I observe, notice, realize"
+        ],
+        [
+          "μείζων, μεῖζον (acc. fem. μείζονα)",
+          "greater, larger (comp. of μέγας)"
+        ],
+        [
+          "ἡγέομαι (aor. part. ἡγησάμενος)",
+          "I lead; I consider, believe"
+        ],
+        [
+          "παρασκευή, -ῆς (ἡ)",
+          "preparation, armament, force"
+        ],
+        [
+          "ὡς (+ acc. of person)",
+          "to (a person) — Attic preposition!"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "hos_person_x12",
+          "label": "Preposition ὡς + Accusative of Person",
+          "columns": [
+            "Greek",
+            "Usage"
+          ],
+          "rows": [
+            [
+              "πορεύεται ὡς βασιλέα",
+              "he travels TO the King (person)"
+            ],
+            [
+              "παρεγένετο εἰς Σάρδεις",
+              "he arrived AT Sardis (place)"
+            ]
+          ],
+          "note": "Attic Greek uses εἰς for motion to a PLACE, and ὡς (+ accusative) for motion to a PERSON."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Comparative + ἢ ὡς (“Too Great For”)",
+          "rule": "Μείζονα … ἢ ὡς ἐπὶ Πισίδας (“greater than as for Pisidians”) is the crisp Attic way to say “too extensive to be merely against the Pisidians.”"
+        },
+        {
+          "title": "Historic Present (πορεύεται)",
+          "rule": "Just as in I.1.1 (γίγνονται), Xenophon switches into the vivid present tense πορεύεται (“he rides to the King”) at a turning point in the plot."
+        }
+      ],
+      "practiceTitle": "Anabasis I.2.4",
+      "practice": [
+        {
+          "id": "x12_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Τισσαφέρνης δὲ κατανοήσας ταῦτα πορεύεται ὡς βασιλέα.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Meanwhile Tissaphernes, having observed these things, travels to the King.",
+            "Tissaphernes ignored these things and remained in Sardis.",
+            "The King observed Tissaphernes and marched against him.",
+            "Tissaphernes sent a letter to the Pisidians."
+          ],
+          "answer": "Meanwhile Tissaphernes, having observed these things, travels to the King.",
+          "yes": "Yes. Τισσαφέρνης δὲ κατανοήσας ταῦτα πορεύεται ὡς βασιλέα. = Meanwhile Tissaphernes, having observed these things, travels to the King.",
+          "no": "Check the Greek: Τισσαφέρνης δὲ κατανοήσας ταῦτα πορεύεται ὡς βασιλέα. = Meanwhile Tissaphernes, having observed these things, travels to the King."
+        },
+        {
+          "id": "x12_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Μείζονα ἡγησάμενος εἶναι ἢ ὡς ἐπὶ Πισίδας τὴν παρασκευήν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Considering the preparation to be too large to be against the Pisidians.",
+            "Considering the Pisidians to be stronger than Cyrus.",
+            "Believing that his own preparation was sufficient.",
+            "Thinking that the march against the Pisidians would be short."
+          ],
+          "answer": "Considering the preparation to be too large to be against the Pisidians.",
+          "yes": "Yes. Μείζονα ἡγησάμενος εἶναι ἢ ὡς ἐπὶ Πισίδας τὴν παρασκευήν. = Considering the preparation to be too large to be against the Pisidians.",
+          "no": "Check the Greek: Μείζονα ἡγησάμενος εἶναι ἢ ὡς ἐπὶ Πισίδας τὴν παρασκευήν. = Considering the preparation to be too large to be against the Pisidians."
+        },
+        {
+          "id": "x12_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Tissaphernes travels to the King.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "Τισσαφέρνης",
+            "πορεύεται",
+            "ὡς",
+            "βασιλέα"
+          ],
+          "target": [
+            "Τισσαφέρνης",
+            "πορεύεται",
+            "ὡς",
+            "βασιλέα"
+          ],
+          "yes": "Yes. Τισσαφέρνης πορεύεται ὡς βασιλέα.",
+          "no": "Order: Τισσαφέρνης πορεύεται ὡς βασιλέα.",
+          "clauses": [
+            [
+              [
+                "Τισσαφέρνης"
+              ]
+            ],
+            [
+              [
+                "πορεύεται"
+              ]
+            ],
+            [
+              [
+                "ὡς",
+                "βασιλέα"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x12_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Having observed these things.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "κατανοήσας",
+            "ταῦτα"
+          ],
+          "target": [
+            "κατανοήσας",
+            "ταῦτα"
+          ],
+          "yes": "Yes. κατανοήσας ταῦτα.",
+          "no": "Order: κατανοήσας ταῦτα.",
+          "clauses": [
+            [
+              [
+                "κατανοήσας",
+                "ταῦτα"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "13": {
+      "id": "13",
+      "title": "Κῦρος ὡρμᾶτο ἀπὸ Σάρδεων “Counter-preparations & departure”",
+      "verses": "Anabasis I.2.5",
+      "passages": [
+        {
+          "ref": "Anabasis I.2.5",
+          "tokens": [
+            {
+              "word": "Καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "βασιλεὺς",
+              "gloss": "the King",
+              "after": " "
+            },
+            {
+              "word": "μὲν",
+              "gloss": "on the one hand",
+              "after": " "
+            },
+            {
+              "word": "δὴ",
+              "gloss": "indeed, then",
+              "after": " "
+            },
+            {
+              "word": "ἐπεὶ",
+              "gloss": "when",
+              "after": " "
+            },
+            {
+              "word": "ἤκουσε",
+              "gloss": "he heard (3rd sg. aor.)",
+              "after": " "
+            },
+            {
+              "word": "Τισσαφέρνους",
+              "gloss": "from Tissaphernes (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "Κύρου",
+              "gloss": "of Cyrus (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "στόλον",
+              "gloss": "expedition / array (acc. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ἀντιπαρεσκευάζετο",
+              "gloss": "began making counter-preparations (3rd sg. impf. mid.)",
+              "after": ". "
+            },
+            {
+              "word": "Κῦρος",
+              "gloss": "Cyrus",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and, meanwhile",
+              "after": " "
+            },
+            {
+              "word": "ὡρμᾶτο",
+              "gloss": "set out (3rd sg. impf. mid.)",
+              "after": " "
+            },
+            {
+              "word": "ἀπὸ",
+              "gloss": "from (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "Σάρδεων",
+              "gloss": "Sardis (gen. pl.)",
+              "after": "· "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ἐξελαύνει",
+              "gloss": "marches forth (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "διὰ",
+              "gloss": "through (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "τῆς",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "Λυδίας",
+              "gloss": "Lydia (gen. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ἀκούω (+ gen. of person, acc. of thing)",
+          "I hear (something, from someone)"
+        ],
+        [
+          "στόλος, -ου (ὁ)",
+          "expedition, armament, march"
+        ],
+        [
+          "ἀντιπαρασκευάζομαι",
+          "I make counter-preparations"
+        ],
+        [
+          "ὁρμάομαι (impf. ὡρμᾶτο)",
+          "I set out, start (on a march)"
+        ],
+        [
+          "Σάρδεις, -εων (αἱ)",
+          "Sardis (capital of Lydia — plural noun!)"
+        ],
+        [
+          "ἐξελαύνω",
+          "I march forth, advance (lit. drive out)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "akouo_x13",
+          "label": "Case Frame of ἀκούω (“Hear”)",
+          "columns": [
+            "Case",
+            "Role in Sentence"
+          ],
+          "rows": [
+            [
+              "Genitive (Τισσαφέρνους)",
+              "Person heard / source (“from Tissaphernes”)"
+            ],
+            [
+              "Accusative (τὸν Κύρου στόλον)",
+              "Fact or thing heard (“about Cyrus’s expedition”)"
+            ]
+          ],
+          "note": "Attic Greek distinguishes the person you hear from (genitive) from the news you hear (accusative)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Double Compound Verb: ἀντι-παρα-σκευάζετο",
+          "rule": "Notice how Greek stacks prefixes: ἀντι- (“against / in return”) + παρα- (“beside / ready”) + σκευάζομαι (“equip oneself”) = “he began preparing in opposition.”"
+        },
+        {
+          "title": "Plural City Names (Σάρδεις)",
+          "rule": "Many Greek city names are grammatically plural — Σάρδεις (gen. Σάρδεων), Ἀθῆναι (Athens), Θῆβαι (Thebes)."
+        }
+      ],
+      "practiceTitle": "Anabasis I.2.5",
+      "practice": [
+        {
+          "id": "x13_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ἐπεὶ ἤκουσε Τισσαφέρνους τὸν Κύρου στόλον, ἀντιπαρεσκευάζετο.",
+          "prompt": "Translate into English:",
+          "options": [
+            "When he heard from Tissaphernes of Cyrus’s expedition, he began making counter-preparations.",
+            "When Tissaphernes heard Cyrus’s speech, he fled.",
+            "The King dismissed Tissaphernes and marched to Sardis.",
+            "When Cyrus heard of the King’s expedition, he stopped."
+          ],
+          "answer": "When he heard from Tissaphernes of Cyrus’s expedition, he began making counter-preparations.",
+          "yes": "Yes. Ἐπεὶ ἤκουσε Τισσαφέρνους τὸν Κύρου στόλον, ἀντιπαρεσκευάζετο. = When he heard from Tissaphernes of Cyrus’s expedition, he began making counter-preparations.",
+          "no": "Check the Greek: Ἐπεὶ ἤκουσε Τισσαφέρνους τὸν Κύρου στόλον, ἀντιπαρεσκευάζετο. = When he heard from Tissaphernes of Cyrus’s expedition, he began making counter-preparations."
+        },
+        {
+          "id": "x13_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Κῦρος δὲ ὡρμᾶτο ἀπὸ Σάρδεων καὶ ἐξελαύνει διὰ τῆς Λυδίας.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Cyrus set out from Sardis and marches forth through Lydia.",
+            "Cyrus returned to Sardis from Lydia.",
+            "The King marched through Lydia to Sardis.",
+            "Cyrus remained in Sardis with the Lydians."
+          ],
+          "answer": "Cyrus set out from Sardis and marches forth through Lydia.",
+          "yes": "Yes. Κῦρος δὲ ὡρμᾶτο ἀπὸ Σάρδεων καὶ ἐξελαύνει διὰ τῆς Λυδίας. = Cyrus set out from Sardis and marches forth through Lydia.",
+          "no": "Check the Greek: Κῦρος δὲ ὡρμᾶτο ἀπὸ Σάρδεων καὶ ἐξελαύνει διὰ τῆς Λυδίας. = Cyrus set out from Sardis and marches forth through Lydia."
+        },
+        {
+          "id": "x13_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Cyrus set out from Sardis.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "Κῦρος",
+            "ὡρμᾶτο",
+            "ἀπὸ",
+            "Σάρδεων"
+          ],
+          "target": [
+            "Κῦρος",
+            "ὡρμᾶτο",
+            "ἀπὸ",
+            "Σάρδεων"
+          ],
+          "yes": "Yes. Κῦρος ὡρμᾶτο ἀπὸ Σάρδεων.",
+          "no": "Order: Κῦρος ὡρμᾶτο ἀπὸ Σάρδεων.",
+          "clauses": [
+            [
+              [
+                "Κῦρος"
+              ]
+            ],
+            [
+              [
+                "ὡρμᾶτο"
+              ]
+            ],
+            [
+              [
+                "ἀπὸ",
+                "Σάρδεων"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x13_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“He marches forth through Lydia.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐξελαύνει",
+            "διὰ",
+            "τῆς",
+            "Λυδίας"
+          ],
+          "target": [
+            "ἐξελαύνει",
+            "διὰ",
+            "τῆς",
+            "Λυδίας"
+          ],
+          "yes": "Yes. ἐξελαύνει διὰ τῆς Λυδίας.",
+          "no": "Order: ἐξελαύνει διὰ τῆς Λυδίας.",
+          "clauses": [
+            [
+              [
+                "ἐξελαύνει"
+              ]
+            ],
+            [
+              [
+                "διὰ",
+                "τῆς",
+                "Λυδίας"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "14": {
+      "id": "14",
+      "title": "Σταθμὸν ἕνα παρασάγγας ὀκτώ “Stages, parasangs & Colossae”",
+      "verses": "Anabasis I.2.6",
+      "passages": [
+        {
+          "ref": "Anabasis I.2.6",
+          "tokens": [
+            {
+              "word": "Τοῦτον",
+              "gloss": "this [river] (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "διαβὰς",
+              "gloss": "having crossed (2nd aor. part.)",
+              "after": " "
+            },
+            {
+              "word": "ἐξελαύνει",
+              "gloss": "he marches forth",
+              "after": " "
+            },
+            {
+              "word": "διὰ",
+              "gloss": "through (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "Φρυγίας",
+              "gloss": "Phrygia (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "σταθμὸν",
+              "gloss": "stage / day’s march (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ἕνα",
+              "gloss": "one (acc. sg. masc.)",
+              "after": " "
+            },
+            {
+              "word": "παρασάγγας",
+              "gloss": "parasangs (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ὀκτὼ",
+              "gloss": "eight",
+              "after": " "
+            },
+            {
+              "word": "εἰς",
+              "gloss": "to / into (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "Κολοσσάς",
+              "gloss": "Colossae (acc. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "πόλιν",
+              "gloss": "a city (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "οἰκουμένην",
+              "gloss": "inhabited (pres. pass. part.)",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "εὐδαίμονα",
+              "gloss": "prosperous / fortunate (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "μεγάλην",
+              "gloss": "great / large (acc. sg. fem.)",
+              "after": ". "
+            },
+            {
+              "word": "ἐνταῦθα",
+              "gloss": "there",
+              "after": " "
+            },
+            {
+              "word": "ἔμεινεν",
+              "gloss": "he remained (3rd sg. aor.)",
+              "after": " "
+            },
+            {
+              "word": "ἡμέρας",
+              "gloss": "days (acc. pl. of duration)",
+              "after": " "
+            },
+            {
+              "word": "ἑπτά",
+              "gloss": "seven",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "διαβαίνω (2nd aor. part. διαβάς)",
+          "I cross over (a river)"
+        ],
+        [
+          "σταθμός, -οῦ (ὁ)",
+          "stage, day’s march (halting-place)"
+        ],
+        [
+          "παρασάγγης, -ου (ὁ)",
+          "parasang (Persian measure ≈ 3.5 miles / 5.5 km)"
+        ],
+        [
+          "οἰκέω (pres. pass. part. οἰκουμένη)",
+          "I inhabit; pass.: inhabited"
+        ],
+        [
+          "εὐδαίμων, -ον",
+          "prosperous, wealthy, fortunate"
+        ],
+        [
+          "ἐνταῦθα",
+          "there, thereupon"
+        ],
+        [
+          "μένω (aor. ἔμεινε)",
+          "I remain, stay"
+        ],
+        [
+          "ἡμέρα, -ας (ἡ)",
+          "day"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "acc_extent_x14",
+          "label": "Accusative of Extent of Space & Time",
+          "columns": [
+            "Type",
+            "Xenophon’s Formula"
+          ],
+          "rows": [
+            [
+              "Space (distance)",
+              "σταθμὸν ἕνα παρασάγγας ὀκτώ (“one stage, eight parasangs”)"
+            ],
+            [
+              "Time (duration)",
+              "ἔμεινεν ἡμέρας ἑπτά (“he stayed for seven days”)"
+            ]
+          ],
+          "note": "No preposition (“for”) is needed in Greek — the bare accusative expresses how far you marched or how long you stayed."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Xenophon’s Signature Travel Formula",
+          "rule": "Throughout Book I, Xenophon logs the march with military precision: ἐξελαύνει σταθμοὺς X παρασάγγας Y εἰς [πόλιν] οἰκουμένην καὶ εὐδαίμονα καὶ μεγάλην — “he marches X stages, Y parasangs, to an inhabited, prosperous, and large city.”"
+        },
+        {
+          "title": "Colossae in Phrygia",
+          "rule": "The very same Κολοσσαί that Cyrus marches through in 401 BC is the city to which Paul later writes his Epistle to the Colossians!"
+        }
+      ],
+      "practiceTitle": "Anabasis I.2.6",
+      "practice": [
+        {
+          "id": "x14_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ἐξελαύνει διὰ Φρυγίας σταθμὸν ἕνα παρασάγγας ὀκτὼ εἰς Κολοσσάς.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He marches through Phrygia one stage, eight parasangs, to Colossae.",
+            "He stays in Phrygia eight days before reaching Colossae.",
+            "He marches eight stages through Colossae to Phrygia.",
+            "He crosses Phrygia in one day with eight hoplites."
+          ],
+          "answer": "He marches through Phrygia one stage, eight parasangs, to Colossae.",
+          "yes": "Yes. Ἐξελαύνει διὰ Φρυγίας σταθμὸν ἕνα παρασάγγας ὀκτὼ εἰς Κολοσσάς. = He marches through Phrygia one stage, eight parasangs, to Colossae.",
+          "no": "Check the Greek: Ἐξελαύνει διὰ Φρυγίας σταθμὸν ἕνα παρασάγγας ὀκτὼ εἰς Κολοσσάς. = He marches through Phrygia one stage, eight parasangs, to Colossae."
+        },
+        {
+          "id": "x14_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ἐνταῦθα ἔμεινεν ἡμέρας ἑπτά.",
+          "prompt": "Translate into English:",
+          "options": [
+            "There he remained seven days.",
+            "From there he marched seven stages.",
+            "On the seventh day he departed.",
+            "There seven soldiers remained."
+          ],
+          "answer": "There he remained seven days.",
+          "yes": "Yes. Ἐνταῦθα ἔμεινεν ἡμέρας ἑπτά. = There he remained seven days.",
+          "no": "Check the Greek: Ἐνταῦθα ἔμεινεν ἡμέρας ἑπτά. = There he remained seven days."
+        },
+        {
+          "id": "x14_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“There he remained seven days.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐνταῦθα",
+            "ἔμεινεν",
+            "ἡμέρας",
+            "ἑπτά"
+          ],
+          "target": [
+            "ἐνταῦθα",
+            "ἔμεινεν",
+            "ἡμέρας",
+            "ἑπτά"
+          ],
+          "yes": "Yes. ἐνταῦθα ἔμεινεν ἡμέρας ἑπτά.",
+          "no": "Order: ἐνταῦθα ἔμεινεν ἡμέρας ἑπτά.",
+          "clauses": [
+            [
+              [
+                "ἐνταῦθα"
+              ]
+            ],
+            [
+              [
+                "ἔμεινεν"
+              ]
+            ],
+            [
+              [
+                "ἡμέρας",
+                "ἑπτά"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x14_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“An inhabited and prosperous and large city.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "πόλιν",
+            "οἰκουμένην",
+            "καὶ",
+            "εὐδαίμονα",
+            "καὶ",
+            "μεγάλην"
+          ],
+          "target": [
+            "πόλιν",
+            "οἰκουμένην",
+            "καὶ",
+            "εὐδαίμονα",
+            "καὶ",
+            "μεγάλην"
+          ],
+          "yes": "Yes. πόλιν οἰκουμένην καὶ εὐδαίμονα καὶ μεγάλην.",
+          "no": "Order: πόλιν οἰκουμένην καὶ εὐδαίμονα καὶ μεγάλην.",
+          "clauses": [
+            [
+              [
+                "πόλιν"
+              ]
+            ],
+            [
+              [
+                "οἰκουμένην",
+                "καὶ",
+                "εὐδαίμονα",
+                "καὶ",
+                "μεγάλην"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "15": {
+      "id": "15",
+      "title": "Κύρῳ βασίλεια ἦν καὶ παράδεισος “Cyrus’s palace & paradise”",
+      "verses": "Anabasis I.2.7",
+      "passages": [
+        {
+          "ref": "Anabasis I.2.7",
+          "tokens": [
+            {
+              "word": "Ἐντεῦθεν",
+              "gloss": "from there, thence",
+              "after": " "
+            },
+            {
+              "word": "ἐξελαύνει",
+              "gloss": "he marches forth",
+              "after": " "
+            },
+            {
+              "word": "σταθμοὺς",
+              "gloss": "stages (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "τρεῖς",
+              "gloss": "three",
+              "after": " "
+            },
+            {
+              "word": "παρασάγγας",
+              "gloss": "parasangs",
+              "after": " "
+            },
+            {
+              "word": "εἴκοσιν",
+              "gloss": "twenty",
+              "after": " "
+            },
+            {
+              "word": "εἰς",
+              "gloss": "to",
+              "after": " "
+            },
+            {
+              "word": "Κελαινάς",
+              "gloss": "Celaenae (acc. pl.)",
+              "after": ". "
+            },
+            {
+              "word": "ἐνταῦθα",
+              "gloss": "there",
+              "after": " "
+            },
+            {
+              "word": "Κύρῳ",
+              "gloss": "to Cyrus (dat. of possessor)",
+              "after": " "
+            },
+            {
+              "word": "βασίλεια",
+              "gloss": "palace (nom. pl. neut.!)",
+              "after": " "
+            },
+            {
+              "word": "ἦν",
+              "gloss": "was (3rd sg. impf. of εἰμί!)",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "παράδεισος",
+              "gloss": "park / hunting-ground (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "μέγας",
+              "gloss": "large / great (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ἀγρίων",
+              "gloss": "wild (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "θηρίων",
+              "gloss": "beasts (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "πλήρης",
+              "gloss": "full (+ gen.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ἐντεῦθεν",
+          "from there, thence"
+        ],
+        [
+          "εἴκοσι(ν)",
+          "twenty"
+        ],
+        [
+          "βασίλεια, -ων (τά)",
+          "palace, royal residence (neuter plural)"
+        ],
+        [
+          "παράδεισος, -ου (ὁ)",
+          "enclosed park, Persian hunting-park (→ English “paradise”)"
+        ],
+        [
+          "ἄγριος, -α, -ον",
+          "wild, untamed"
+        ],
+        [
+          "θηρίον, -ου (τό)",
+          "wild beast, animal"
+        ],
+        [
+          "πλήρης, -ες (+ gen.)",
+          "full (of)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "neut_pl_sg_x15",
+          "label": "Neuter Plural Subject + Singular Verb (Attic Rule!)",
+          "columns": [
+            "Subject (Neut. Pl.)",
+            "Verb (3rd Sg.)"
+          ],
+          "rows": [
+            [
+              "βασίλεια (a palace / royal halls)",
+              "ἦν (“was”)"
+            ],
+            [
+              "τὰ θηρία (the beasts)",
+              "τρέχει (“run”)"
+            ]
+          ],
+          "note": "In Attic Greek, a NEUTER PLURAL subject regularly takes a SINGULAR verb! Notice βασίλεια ἦν (“there was a palace”)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Dative of the Possessor (Κύρῳ … ἦν)",
+          "rule": "Ἐνταῦθα Κύρῳ βασίλεια ἦν literally means “there was to Cyrus a palace” — i.e., “Cyrus had a palace there.”"
+        },
+        {
+          "title": "Old Persian Loanword: παράδεισος",
+          "rule": "Xenophon introduced the Persian word pairidaēza (“walled garden/park”) into Greek as παράδεισος — later adopted by the Septuagint for the Garden of Eden and by English as “paradise.”"
+        }
+      ],
+      "practiceTitle": "Anabasis I.2.7",
+      "practice": [
+        {
+          "id": "x15_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας εἴκοσιν εἰς Κελαινάς.",
+          "prompt": "Translate into English:",
+          "options": [
+            "From there he marches three stages, twenty parasangs, to Celaenae.",
+            "From Celaenae he marches twenty stages in three days.",
+            "There he stayed three days in Celaenae.",
+            "He sent twenty soldiers three stages ahead to Celaenae."
+          ],
+          "answer": "From there he marches three stages, twenty parasangs, to Celaenae.",
+          "yes": "Yes. Ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας εἴκοσιν εἰς Κελαινάς. = From there he marches three stages, twenty parasangs, to Celaenae.",
+          "no": "Check the Greek: Ἐντεῦθεν ἐξελαύνει σταθμοὺς τρεῖς παρασάγγας εἴκοσιν εἰς Κελαινάς. = From there he marches three stages, twenty parasangs, to Celaenae."
+        },
+        {
+          "id": "x15_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ἐνταῦθα Κύρῳ βασίλεια ἦν καὶ παράδεισος μέγας ἀγρίων θηρίων πλήρης.",
+          "prompt": "Translate into English:",
+          "options": [
+            "There Cyrus had a palace and a large park full of wild beasts.",
+            "There the King built a palace near Cyrus’s park.",
+            "Cyrus hunted wild beasts outside the palace.",
+            "There was a large river full of fish beside the palace."
+          ],
+          "answer": "There Cyrus had a palace and a large park full of wild beasts.",
+          "yes": "Yes. Ἐνταῦθα Κύρῳ βασίλεια ἦν καὶ παράδεισος μέγας ἀγρίων θηρίων πλήρης. = There Cyrus had a palace and a large park full of wild beasts.",
+          "no": "Check the Greek: Ἐνταῦθα Κύρῳ βασίλεια ἦν καὶ παράδεισος μέγας ἀγρίων θηρίων πλήρης. = There Cyrus had a palace and a large park full of wild beasts."
+        },
+        {
+          "id": "x15_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“There Cyrus had a palace.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐνταῦθα",
+            "Κύρῳ",
+            "βασίλεια",
+            "ἦν"
+          ],
+          "target": [
+            "ἐνταῦθα",
+            "Κύρῳ",
+            "βασίλεια",
+            "ἦν"
+          ],
+          "yes": "Yes. ἐνταῦθα Κύρῳ βασίλεια ἦν.",
+          "no": "Order: ἐνταῦθα Κύρῳ βασίλεια ἦν.",
+          "clauses": [
+            [
+              [
+                "ἐνταῦθα"
+              ]
+            ],
+            [
+              [
+                "Κύρῳ",
+                "βασίλεια",
+                "ἦν"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x15_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“A large park full of wild beasts.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "παράδεισος",
+            "μέγας",
+            "ἀγρίων",
+            "θηρίων",
+            "πλήρης"
+          ],
+          "target": [
+            "παράδεισος",
+            "μέγας",
+            "ἀγρίων",
+            "θηρίων",
+            "πλήρης"
+          ],
+          "yes": "Yes. παράδεισος μέγας ἀγρίων θηρίων πλήρης.",
+          "no": "Order: παράδεισος μέγας ἀγρίων θηρίων πλήρης.",
+          "clauses": [
+            [
+              [
+                "παράδεισος",
+                "μέγας"
+              ]
+            ],
+            [
+              [
+                "ἀγρίων",
+                "θηρίων",
+                "πλήρης"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "16": {
+      "id": "16",
+      "title": "Οἱ στρατιῶται οὐκ ἔφασαν ἰέναι “Mutiny at Tarsus!”",
+      "verses": "Anabasis I.3.1",
+      "passages": [
+        {
+          "ref": "Anabasis I.3.1",
+          "tokens": [
+            {
+              "word": "Ἐνταῦθα",
+              "gloss": "there [at Tarsus]",
+              "after": " "
+            },
+            {
+              "word": "ἔμεινεν",
+              "gloss": "remained",
+              "after": " "
+            },
+            {
+              "word": "ὁ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "Κῦρος",
+              "gloss": "Cyrus",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ἡ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "στρατιὰ",
+              "gloss": "army (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ἡμέρας",
+              "gloss": "days (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "εἴκοσιν",
+              "gloss": "twenty",
+              "after": "· "
+            },
+            {
+              "word": "οἱ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "γὰρ",
+              "gloss": "for",
+              "after": " "
+            },
+            {
+              "word": "στρατιῶται",
+              "gloss": "soldiers (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "οὐκ",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "ἔφασαν",
+              "gloss": "said (3rd pl. impf. of φημί)",
+              "after": " "
+            },
+            {
+              "word": "ἰέναι",
+              "gloss": "to go (pres. inf. of εἶμι)",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "πρόσω",
+              "gloss": "forward (adv.)",
+              "after": "· "
+            },
+            {
+              "word": "ὑπώπτευον",
+              "gloss": "they suspected (3rd pl. impf.)",
+              "after": " "
+            },
+            {
+              "word": "γὰρ",
+              "gloss": "for",
+              "after": " "
+            },
+            {
+              "word": "ἤδη",
+              "gloss": "now, already",
+              "after": " "
+            },
+            {
+              "word": "ἐπὶ",
+              "gloss": "against (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "βασιλέα",
+              "gloss": "the King",
+              "after": " "
+            },
+            {
+              "word": "ἰέναι",
+              "gloss": "to be going",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "στρατιά, -ᾶς (ἡ)",
+          "army"
+        ],
+        [
+          "στρατιώτης, -ου (ὁ)",
+          "soldier"
+        ],
+        [
+          "οὐ φημί (impf. οὐκ ἔφασαν)",
+          "I say not, refuse, deny"
+        ],
+        [
+          "εἶμι (inf. ἰέναι)",
+          "I will go / am going (distinct from εἰμί “I am”!)"
+        ],
+        [
+          "τοῦ πρόσω",
+          "farther forward (gen. of place)"
+        ],
+        [
+          "ὑποπτεύω",
+          "I suspect"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "eimi_go_x16",
+          "label": "εἰμί (“be”) vs. εἶμι (“go”)",
+          "columns": [
+            "Form",
+            "εἰμί (“to be”)",
+            "εἶμι (“to go”)"
+          ],
+          "rows": [
+            [
+              "1st sg. pres.",
+              "εἰμί (“I am”)",
+              "εἶμι (“I will go”)"
+            ],
+            [
+              "Infinitive",
+              "εἶναι (“to be”)",
+              "ἰέναι (“to go”)"
+            ],
+            [
+              "Participle",
+              "ὤν (“being”)",
+              "ἰών (“going”)"
+            ]
+          ],
+          "note": "Watch the breathing and stem! εἶναι = “to be”; ἰέναι = “to go.”"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Οὐ φημί = “Refuse / Say That … Not”",
+          "rule": "In Greek, οἱ στρατιῶται οὐκ ἔφασαν ἰέναι does NOT mean “they did not say to go” — it means “they said they would NOT go,” i.e., “they refused to go!”"
+        },
+        {
+          "title": "Indirect Discourse with Infinitive",
+          "rule": "Ὑπώπτευον γὰρ ἤδη ἐπὶ βασιλέα ἰέναι (“for they suspected that they were now marching against the King”) omits the subject pronoun because the subject of ἰέναι is the same as the subject of ὑπώπτευον."
+        }
+      ],
+      "practiceTitle": "Anabasis I.3.1",
+      "practice": [
+        {
+          "id": "x16_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Οἱ γὰρ στρατιῶται οὐκ ἔφασαν ἰέναι τοῦ πρόσω.",
+          "prompt": "Translate into English:",
+          "options": [
+            "For the soldiers refused to go any farther.",
+            "For the soldiers asked to march farther.",
+            "For the soldiers did not speak while marching.",
+            "For Cyrus refused to lead the soldiers forward."
+          ],
+          "answer": "For the soldiers refused to go any farther.",
+          "yes": "Yes. Οἱ γὰρ στρατιῶται οὐκ ἔφασαν ἰέναι τοῦ πρόσω. = For the soldiers refused to go any farther.",
+          "no": "Check the Greek: Οἱ γὰρ στρατιῶται οὐκ ἔφασαν ἰέναι τοῦ πρόσω. = For the soldiers refused to go any farther."
+        },
+        {
+          "id": "x16_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ὑπώπτευον γὰρ ἤδη ἐπὶ βασιλέα ἰέναι.",
+          "prompt": "Translate into English:",
+          "options": [
+            "For they suspected that they were already going against the King.",
+            "For they knew that the King was fleeing.",
+            "For they suspected that Cyrus was returning to Sardis.",
+            "For they wanted to march against the King."
+          ],
+          "answer": "For they suspected that they were already going against the King.",
+          "yes": "Yes. Ὑπώπτευον γὰρ ἤδη ἐπὶ βασιλέα ἰέναι. = For they suspected that they were already going against the King.",
+          "no": "Check the Greek: Ὑπώπτευον γὰρ ἤδη ἐπὶ βασιλέα ἰέναι. = For they suspected that they were already going against the King."
+        },
+        {
+          "id": "x16_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“The soldiers refused to go forward.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "οἱ",
+            "στρατιῶται",
+            "οὐκ",
+            "ἔφασαν",
+            "ἰέναι",
+            "τοῦ",
+            "πρόσω"
+          ],
+          "target": [
+            "οἱ",
+            "στρατιῶται",
+            "οὐκ",
+            "ἔφασαν",
+            "ἰέναι",
+            "τοῦ",
+            "πρόσω"
+          ],
+          "yes": "Yes. οἱ στρατιῶται οὐκ ἔφασαν ἰέναι τοῦ πρόσω.",
+          "no": "Order: οἱ στρατιῶται οὐκ ἔφασαν ἰέναι τοῦ πρόσω.",
+          "clauses": [
+            [
+              [
+                "οἱ",
+                "στρατιῶται"
+              ]
+            ],
+            [
+              [
+                "οὐκ",
+                "ἔφασαν",
+                "ἰέναι",
+                "τοῦ",
+                "πρόσω"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x16_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Against the King.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐπὶ",
+            "βασιλέα"
+          ],
+          "target": [
+            "ἐπὶ",
+            "βασιλέα"
+          ],
+          "yes": "Yes. ἐπὶ βασιλέα.",
+          "no": "Order: ἐπὶ βασιλέα.",
+          "clauses": [
+            [
+              [
+                "ἐπὶ",
+                "βασιλέα"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "17": {
+      "id": "17",
+      "title": "Κλέαρχος συνήγαγεν ἐκκλησίαν “Clearchus calls an assembly”",
+      "verses": "Anabasis I.3.2",
+      "passages": [
+        {
+          "ref": "Anabasis I.3.2",
+          "tokens": [
+            {
+              "word": "Κλέαρχος",
+              "gloss": "Clearchus",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ὕστερον",
+              "gloss": "afterwards",
+              "after": " "
+            },
+            {
+              "word": "ἐπεὶ",
+              "gloss": "when",
+              "after": " "
+            },
+            {
+              "word": "ἔγνω",
+              "gloss": "he realized / knew (3rd sg. 2nd aor.)",
+              "after": " "
+            },
+            {
+              "word": "ὅτι",
+              "gloss": "that",
+              "after": " "
+            },
+            {
+              "word": "οὐ",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "δυνήσεται",
+              "gloss": "he will be able (3rd sg. fut. dep.)",
+              "after": " "
+            },
+            {
+              "word": "βιάσασθαι",
+              "gloss": "to compel / use force (aor. mid. inf.)",
+              "after": ", "
+            },
+            {
+              "word": "συνήγαγεν",
+              "gloss": "he called together (3rd sg. 2nd aor.)",
+              "after": " "
+            },
+            {
+              "word": "ἐκκλησίαν",
+              "gloss": "an assembly (acc. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "τῶν",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "αὑτοῦ",
+              "gloss": "his own (refl. gen.)",
+              "after": " "
+            },
+            {
+              "word": "στρατιωτῶν",
+              "gloss": "soldiers (gen. pl.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ὕστερον",
+          "later, afterwards"
+        ],
+        [
+          "γιγνώσκω (2nd aor. ἔγνω)",
+          "I come to know, realize"
+        ],
+        [
+          "δύναμαι (fut. δυνήσεται)",
+          "I am able, can"
+        ],
+        [
+          "βιάζομαι (aor. inf. βιάσασθαι)",
+          "I force, compel"
+        ],
+        [
+          "συνάγω (2nd aor. συνήγαγε)",
+          "I gather together, convene"
+        ],
+        [
+          "ἐκκλησία, -ας (ἡ)",
+          "assembly (later “church” in NT Greek!)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "egnw_x17",
+          "label": "Root Aorist ἔγνων (γιγνώσκω, “know / realize”)",
+          "columns": [
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "1st ἔγνων",
+              "ἔγνωμεν"
+            ],
+            [
+              "2nd ἔγνως",
+              "ἔγνωτε"
+            ],
+            [
+              "3rd ἔγνω (“he realized”)",
+              "ἔγνωσαν"
+            ]
+          ],
+          "note": "Like ἔβην (βαίνω), ἔγνων is a root aorist with no thematic vowel — long ω throughout the indicative."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Classical vs. Christian ἐκκλησία",
+          "rule": "In Classical Attic, ἐκκλησία is a civic or military assembly called out (ἐκ + καλέω) to vote or hear a speech. Later, the Septuagint and New Testament adopted the exact same word for “church.”"
+        },
+        {
+          "title": "Vivid Retention of Future in Indirect Discourse",
+          "rule": "After past-tense ἔγνω (“he realized”), Greek often retains the original tense of Clearchus’s thought: οὐ δυνήσεται (“I will not be able” → “he would not be able”)."
+        }
+      ],
+      "practiceTitle": "Anabasis I.3.2",
+      "practice": [
+        {
+          "id": "x17_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ἐπεὶ ἔγνω ὅτι οὐ δυνήσεται βιάσασθαι, συνήγαγεν ἐκκλησίαν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "When he realized that he could not force them, he called an assembly.",
+            "When he decided to force them, he dismissed the assembly.",
+            "Because he was able to compel them, he marched forward.",
+            "The soldiers called an assembly without Clearchus."
+          ],
+          "answer": "When he realized that he could not force them, he called an assembly.",
+          "yes": "Yes. Ἐπεὶ ἔγνω ὅτι οὐ δυνήσεται βιάσασθαι, συνήγαγεν ἐκκλησίαν. = When he realized that he could not force them, he called an assembly.",
+          "no": "Check the Greek: Ἐπεὶ ἔγνω ὅτι οὐ δυνήσεται βιάσασθαι, συνήγαγεν ἐκκλησίαν. = When he realized that he could not force them, he called an assembly."
+        },
+        {
+          "id": "x17_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Συνήγαγεν ἐκκλησίαν τῶν αὑτοῦ στρατιωτῶν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He convened an assembly of his own soldiers.",
+            "He led his own soldiers out of the camp.",
+            "He praised the assembly of the Persians.",
+            "His own soldiers left the assembly."
+          ],
+          "answer": "He convened an assembly of his own soldiers.",
+          "yes": "Yes. Συνήγαγεν ἐκκλησίαν τῶν αὑτοῦ στρατιωτῶν. = He convened an assembly of his own soldiers.",
+          "no": "Check the Greek: Συνήγαγεν ἐκκλησίαν τῶν αὑτοῦ στρατιωτῶν. = He convened an assembly of his own soldiers."
+        },
+        {
+          "id": "x17_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“He convened an assembly of his own soldiers.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "συνήγαγεν",
+            "ἐκκλησίαν",
+            "τῶν",
+            "αὑτοῦ",
+            "στρατιωτῶν"
+          ],
+          "target": [
+            "συνήγαγεν",
+            "ἐκκλησίαν",
+            "τῶν",
+            "αὑτοῦ",
+            "στρατιωτῶν"
+          ],
+          "yes": "Yes. συνήγαγεν ἐκκλησίαν τῶν αὑτοῦ στρατιωτῶν.",
+          "no": "Order: συνήγαγεν ἐκκλησίαν τῶν αὑτοῦ στρατιωτῶν.",
+          "clauses": [
+            [
+              [
+                "συνήγαγεν"
+              ]
+            ],
+            [
+              [
+                "ἐκκλησίαν",
+                "τῶν",
+                "αὑτοῦ",
+                "στρατιωτῶν"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x17_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“He realized that he would not be able to use force.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἔγνω",
+            "ὅτι",
+            "οὐ",
+            "δυνήσεται",
+            "βιάσασθαι"
+          ],
+          "target": [
+            "ἔγνω",
+            "ὅτι",
+            "οὐ",
+            "δυνήσεται",
+            "βιάσασθαι"
+          ],
+          "yes": "Yes. ἔγνω ὅτι οὐ δυνήσεται βιάσασθαι.",
+          "no": "Order: ἔγνω ὅτι οὐ δυνήσεται βιάσασθαι.",
+          "clauses": [
+            [
+              [
+                "ἔγνω"
+              ]
+            ],
+            [
+              [
+                "ὅτι",
+                "οὐ",
+                "δυνήσεται",
+                "βιάσασθαι"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "18": {
+      "id": "18",
+      "title": "Ἄνδρες στρατιῶται “Fellow-soldiers, do not wonder!”",
+      "verses": "Anabasis I.3.3",
+      "passages": [
+        {
+          "ref": "Anabasis I.3.3",
+          "tokens": [
+            {
+              "word": "Ἄνδρες",
+              "gloss": "men / fellow- (voc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "στρατιῶται",
+              "gloss": "soldiers (voc. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "μὴ",
+              "gloss": "do not",
+              "after": " "
+            },
+            {
+              "word": "θαυμάζετε",
+              "gloss": "wonder! (2nd pl. pres. impv.)",
+              "after": " "
+            },
+            {
+              "word": "ὅτι",
+              "gloss": "that",
+              "after": " "
+            },
+            {
+              "word": "χαλεπῶς",
+              "gloss": "hardly / with distress (adv.)",
+              "after": " "
+            },
+            {
+              "word": "φέρω",
+              "gloss": "I bear (1st sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "τοῖς",
+              "gloss": "at the",
+              "after": " "
+            },
+            {
+              "word": "παροῦσι",
+              "gloss": "present (dat. pl. part. of πάρειμι)",
+              "after": " "
+            },
+            {
+              "word": "πράγμασιν",
+              "gloss": "affairs / situation (dat. pl.)",
+              "after": ". "
+            },
+            {
+              "word": "ἐμοὶ",
+              "gloss": "to me (emphatic dat.)",
+              "after": " "
+            },
+            {
+              "word": "γὰρ",
+              "gloss": "for",
+              "after": " "
+            },
+            {
+              "word": "ξένος",
+              "gloss": "guest-friend (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Κῦρος",
+              "gloss": "Cyrus",
+              "after": " "
+            },
+            {
+              "word": "ἐγένετο",
+              "gloss": "became (3rd sg. 2nd aor.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ἄνδρες στρατιῶται",
+          "fellow-soldiers! (standard Attic speech opening)"
+        ],
+        [
+          "θαυμάζω",
+          "I wonder, am surprised"
+        ],
+        [
+          "χαλεπῶς φέρω (+ dat.)",
+          "I take it hard, am distressed at"
+        ],
+        [
+          "πάρειμι (dat. pl. part. παροῦσι)",
+          "I am present (τὰ παρόντα = present circumstances)"
+        ],
+        [
+          "πρᾶγμα, -ατος (τό)",
+          "deed, affair, circumstance"
+        ],
+        [
+          "ξένος, -ου (ὁ)",
+          "guest-friend, host, stranger"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "prohib_x18",
+          "label": "Prohibitions in Attic Greek",
+          "columns": [
+            "Form",
+            "Nuance & Example"
+          ],
+          "rows": [
+            [
+              "μή + Present Imperative",
+              "Stop doing / don’t keep doing (μὴ θαυμάζετε = “do not wonder”)"
+            ],
+            [
+              "μή + Aorist Subjunctive",
+              "Don’t start / don’t do (single act)"
+            ]
+          ],
+          "note": "Greek uses μή (not οὐ) with imperatives and subjunctives."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Idiom: χαλεπῶς φέρω (“Take It Hard”)",
+          "rule": "Literally “I bear hardly / heavily” — Clearchus opens his masterclass in rhetoric by weeping first and then asking his men not to be surprised at his distress."
+        },
+        {
+          "title": "Xenia (ξένος): Sacred Guest-Friendship",
+          "rule": "Calling Cyrus his ξένος (“guest-friend”) invokes a sacred Greek bond of reciprocal loyalty and hospitality — explaining why Clearchus feels torn between Cyrus and his men."
+        }
+      ],
+      "practiceTitle": "Anabasis I.3.3",
+      "practice": [
+        {
+          "id": "x18_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ἄνδρες στρατιῶται, μὴ θαυμάζετε ὅτι χαλεπῶς φέρω τοῖς παροῦσι πράγμασιν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Fellow-soldiers, do not wonder that I am distressed at the present situation.",
+            "Fellow-soldiers, rejoice at the present circumstances.",
+            "Soldiers, do not fear the coming battle.",
+            "Men, I wonder why you are distressed at these affairs."
+          ],
+          "answer": "Fellow-soldiers, do not wonder that I am distressed at the present situation.",
+          "yes": "Yes. Ἄνδρες στρατιῶται, μὴ θαυμάζετε ὅτι χαλεπῶς φέρω τοῖς παροῦσι πράγμασιν. = Fellow-soldiers, do not wonder that I am distressed at the present situation.",
+          "no": "Check the Greek: Ἄνδρες στρατιῶται, μὴ θαυμάζετε ὅτι χαλεπῶς φέρω τοῖς παροῦσι πράγμασιν. = Fellow-soldiers, do not wonder that I am distressed at the present situation."
+        },
+        {
+          "id": "x18_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ἐμοὶ γὰρ ξένος Κῦρος ἐγένετο.",
+          "prompt": "Translate into English:",
+          "options": [
+            "For Cyrus became a guest-friend to me.",
+            "For Cyrus was a stranger to me.",
+            "For I became a general for Cyrus.",
+            "For Cyrus sent guest-friends to me."
+          ],
+          "answer": "For Cyrus became a guest-friend to me.",
+          "yes": "Yes. Ἐμοὶ γὰρ ξένος Κῦρος ἐγένετο. = For Cyrus became a guest-friend to me.",
+          "no": "Check the Greek: Ἐμοὶ γὰρ ξένος Κῦρος ἐγένετο. = For Cyrus became a guest-friend to me."
+        },
+        {
+          "id": "x18_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Fellow-soldiers, do not wonder.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἄνδρες",
+            "στρατιῶται",
+            "μὴ",
+            "θαυμάζετε"
+          ],
+          "target": [
+            "ἄνδρες",
+            "στρατιῶται",
+            "μὴ",
+            "θαυμάζετε"
+          ],
+          "yes": "Yes. ἄνδρες στρατιῶται μὴ θαυμάζετε.",
+          "no": "Order: ἄνδρες στρατιῶται μὴ θαυμάζετε.",
+          "clauses": [
+            [
+              [
+                "ἄνδρες",
+                "στρατιῶται"
+              ]
+            ],
+            [
+              [
+                "μὴ",
+                "θαυμάζετε"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x18_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“For Cyrus became a guest-friend to me.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐμοὶ",
+            "γὰρ",
+            "ξένος",
+            "Κῦρος",
+            "ἐγένετο"
+          ],
+          "target": [
+            "ἐμοὶ",
+            "γὰρ",
+            "ξένος",
+            "Κῦρος",
+            "ἐγένετο"
+          ],
+          "yes": "Yes. ἐμοὶ γὰρ ξένος Κῦρος ἐγένετο.",
+          "no": "Order: ἐμοὶ γὰρ ξένος Κῦρος ἐγένετο.",
+          "clauses": [
+            [
+              [
+                "ἐμοὶ",
+                "γὰρ"
+              ]
+            ],
+            [
+              [
+                "ξένος",
+                "Κῦρος",
+                "ἐγένετο"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "19": {
+      "id": "19",
+      "title": "Ὑμᾶς ἐμοὶ εἶναι πατρίδα καὶ φίλους “You are my fatherland”",
+      "verses": "Anabasis I.3.6",
+      "passages": [
+        {
+          "ref": "Anabasis I.3.6",
+          "tokens": [
+            {
+              "word": "Ἀλλ’",
+              "gloss": "but",
+              "after": " "
+            },
+            {
+              "word": "ἐπεὶ",
+              "gloss": "since",
+              "after": " "
+            },
+            {
+              "word": "ὑμεῖς",
+              "gloss": "you (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ἐμοὶ",
+              "gloss": "me (dat. sg. with πείθομαι)",
+              "after": " "
+            },
+            {
+              "word": "οὐ",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "θέλετε",
+              "gloss": "you wish (2nd pl. pres.)",
+              "after": " "
+            },
+            {
+              "word": "πείθεσθαι",
+              "gloss": "to obey (pres. mid. inf.)",
+              "after": ", "
+            },
+            {
+              "word": "ἐγὼ",
+              "gloss": "I",
+              "after": " "
+            },
+            {
+              "word": "σὺν",
+              "gloss": "with (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "ὑμῖν",
+              "gloss": "you (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ἕψομαι",
+              "gloss": "I will follow (1st sg. fut. dep.)",
+              "after": ". "
+            },
+            {
+              "word": "νομίζω",
+              "gloss": "I consider (1st sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "γὰρ",
+              "gloss": "for",
+              "after": " "
+            },
+            {
+              "word": "ὑμᾶς",
+              "gloss": "you (acc. pl. subject of inf.)",
+              "after": " "
+            },
+            {
+              "word": "ἐμοὶ",
+              "gloss": "to me",
+              "after": " "
+            },
+            {
+              "word": "εἶναι",
+              "gloss": "to be",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "both",
+              "after": " "
+            },
+            {
+              "word": "πατρίδα",
+              "gloss": "fatherland (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "φίλους",
+              "gloss": "friends (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "συμμάχους",
+              "gloss": "allies (acc. pl.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "πείθομαι (+ dat.)",
+          "I obey, trust (middle of πείθω “persuade”)"
+        ],
+        [
+          "ἕπομαι (fut. ἕψομαι, + σὺν / dat.)",
+          "I follow"
+        ],
+        [
+          "νομίζω (+ acc. + inf.)",
+          "I consider, think, believe"
+        ],
+        [
+          "πατρίς, -ίδος (ἡ)",
+          "fatherland, native country"
+        ],
+        [
+          "φίλος, -ου (ὁ)",
+          "friend"
+        ],
+        [
+          "σύμμαχος, -ου (ὁ)",
+          "ally (lit. “fighting-with”)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "acc_inf_x19",
+          "label": "Accusative + Infinitive after νομίζω (“Think / Consider”)",
+          "columns": [
+            "Element",
+            "Greek"
+          ],
+          "rows": [
+            [
+              "Verb of thinking",
+              "νομίζω (“I consider”)"
+            ],
+            [
+              "Accusative subject",
+              "ὑμᾶς (“that you”)"
+            ],
+            [
+              "Infinitive",
+              "εἶναι (“are”)"
+            ],
+            [
+              "Predicate accusatives",
+              "πατρίδα καὶ φίλους καὶ συμμάχους"
+            ]
+          ],
+          "note": "In Greek indirect statement after νομίζω, both the subject (ὑμᾶς) and the predicate nouns (πατρίδα, φίλους, συμμάχους) go into the ACCUSATIVE."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Active πείθω vs. Middle πείθομαι",
+          "rule": "Active πείθω (+ acc.) means “I persuade someone.” Middle πείθομαι (+ dat.) means “I persuade myself → I obey someone” (ἐμοὶ πείθεσθαι = “to obey me”)."
+        },
+        {
+          "title": "Polysyndeton: καὶ … καὶ … καὶ",
+          "rule": "Repeating καί (“both fatherland and friends and allies”) gives Clearchus’s climax emotional weight — winning the mutinous soldiers completely back to his side."
+        }
+      ],
+      "practiceTitle": "Anabasis I.3.6",
+      "practice": [
+        {
+          "id": "x19_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ἐπεὶ ὑμεῖς ἐμοὶ οὐ θέλετε πείθεσθαι, ἐγὼ σὺν ὑμῖν ἕψομαι.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Since you do not wish to obey me, I will follow along with you.",
+            "Because you obeyed me, I will lead you home.",
+            "If you do not follow me, I will return to Cyrus.",
+            "Since I cannot obey you, follow me."
+          ],
+          "answer": "Since you do not wish to obey me, I will follow along with you.",
+          "yes": "Yes. Ἐπεὶ ὑμεῖς ἐμοὶ οὐ θέλετε πείθεσθαι, ἐγὼ σὺν ὑμῖν ἕψομαι. = Since you do not wish to obey me, I will follow along with you.",
+          "no": "Check the Greek: Ἐπεὶ ὑμεῖς ἐμοὶ οὐ θέλετε πείθεσθαι, ἐγὼ σὺν ὑμῖν ἕψομαι. = Since you do not wish to obey me, I will follow along with you."
+        },
+        {
+          "id": "x19_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Νομίζω γὰρ ὑμᾶς ἐμοὶ εἶναι καὶ πατρίδα καὶ φίλους καὶ συμμάχους.",
+          "prompt": "Translate into English:",
+          "options": [
+            "For I consider you to be to me both fatherland and friends and allies.",
+            "For you consider me to be your fatherland and friend.",
+            "For I left behind my fatherland, friends, and allies.",
+            "For our allies are friends of our fatherland."
+          ],
+          "answer": "For I consider you to be to me both fatherland and friends and allies.",
+          "yes": "Yes. Νομίζω γὰρ ὑμᾶς ἐμοὶ εἶναι καὶ πατρίδα καὶ φίλους καὶ συμμάχους. = For I consider you to be to me both fatherland and friends and allies.",
+          "no": "Check the Greek: Νομίζω γὰρ ὑμᾶς ἐμοὶ εἶναι καὶ πατρίδα καὶ φίλους καὶ συμμάχους. = For I consider you to be to me both fatherland and friends and allies."
+        },
+        {
+          "id": "x19_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“I will follow with you.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐγὼ",
+            "σὺν",
+            "ὑμῖν",
+            "ἕψομαι"
+          ],
+          "target": [
+            "ἐγὼ",
+            "σὺν",
+            "ὑμῖν",
+            "ἕψομαι"
+          ],
+          "yes": "Yes. ἐγὼ σὺν ὑμῖν ἕψομαι.",
+          "no": "Order: ἐγὼ σὺν ὑμῖν ἕψομαι.",
+          "clauses": [
+            [
+              [
+                "ἐγὼ"
+              ]
+            ],
+            [
+              [
+                "σὺν",
+                "ὑμῖν"
+              ]
+            ],
+            [
+              [
+                "ἕψομαι"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x19_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Both fatherland and friends and allies.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "καὶ",
+            "πατρίδα",
+            "καὶ",
+            "φίλους",
+            "καὶ",
+            "συμμάχους"
+          ],
+          "target": [
+            "καὶ",
+            "πατρίδα",
+            "καὶ",
+            "φίλους",
+            "καὶ",
+            "συμμάχους"
+          ],
+          "yes": "Yes. καὶ πατρίδα καὶ φίλους καὶ συμμάχους.",
+          "no": "Order: καὶ πατρίδα καὶ φίλους καὶ συμμάχους.",
+          "clauses": [
+            [
+              [
+                "καὶ",
+                "πατρίδα"
+              ]
+            ],
+            [
+              [
+                "καὶ",
+                "φίλους"
+              ]
+            ],
+            [
+              [
+                "καὶ",
+                "συμμάχους"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "20": {
+      "id": "20",
+      "title": "Οἱ στρατιῶται ἐπῄνεσαν · Κῦρος ἠπόρει “Applause & secret diplomacy”",
+      "verses": "Anabasis I.3.7–8",
+      "passages": [
+        {
+          "ref": "Anabasis I.3.7–8",
+          "tokens": [
+            {
+              "word": "Ταῦτα",
+              "gloss": "these things",
+              "after": " "
+            },
+            {
+              "word": "εἶπεν",
+              "gloss": "he said (3rd sg. 2nd aor.)",
+              "after": "· "
+            },
+            {
+              "word": "οἱ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "στρατιῶται",
+              "gloss": "soldiers",
+              "after": " "
+            },
+            {
+              "word": "ταῦτα",
+              "gloss": "these things",
+              "after": " "
+            },
+            {
+              "word": "ἀκούσαντες",
+              "gloss": "having heard (aor. part.)",
+              "after": " "
+            },
+            {
+              "word": "ἐπῄνεσαν",
+              "gloss": "applauded / praised (3rd pl. aor.)",
+              "after": ". "
+            },
+            {
+              "word": "Κῦρος",
+              "gloss": "Cyrus",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "but",
+              "after": " "
+            },
+            {
+              "word": "τούτοις",
+              "gloss": "at these things (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ἀπορῶν",
+              "gloss": "being perplexed (pres. part.)",
+              "after": " "
+            },
+            {
+              "word": "τε",
+              "gloss": "both",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "λυπούμενος",
+              "gloss": "grieving / distressed (pres. pass. part.)",
+              "after": " "
+            },
+            {
+              "word": "μετεπέμπετο",
+              "gloss": "kept sending for (3rd sg. impf. mid.)",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "Κλέαρχον",
+              "gloss": "Clearchus (acc. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "εἶπον (3rd sg. εἶπεν)",
+          "I said (2nd aorist of λέγω)"
+        ],
+        [
+          "ἐπαινέω (aor. ἐπῄνεσαν)",
+          "I praise, applaud, approve"
+        ],
+        [
+          "ἀπορέω (part. ἀπορῶν)",
+          "I am at a loss, perplexed (cf. English “aporia”)"
+        ],
+        [
+          "λυπέομαι (part. λυπούμενος)",
+          "I am grieved, distressed"
+        ],
+        [
+          "μεταπέμπομαι (impf. μετεπέμπετο)",
+          "I send for, summon"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "impf_conative_x20",
+          "label": "Repeated / Conative Imperfect (μετεπέμπετο)",
+          "columns": [
+            "Tense",
+            "Meaning in Context"
+          ],
+          "rows": [
+            [
+              "Aorist (μετεπέμψατο)",
+              "He sent for him (once, completed)"
+            ],
+            [
+              "Imperfect (μετεπέμπετο)",
+              "He kept sending for him / tried to summon him repeatedly"
+            ]
+          ],
+          "note": "Xenophon chooses the imperfect μετεπέμπετο because Clearchus kept refusing to come in public while secretly sending Cyrus reassuring messages!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Ταῦτα εἶπεν — Classic Attic Speech-Closer",
+          "rule": "After a direct speech, Xenophon closes with ταῦτα εἶπεν (“he spoke these things”) and immediately shows the audience’s reaction with a circumstantial participle (ταῦτα ἀκούσαντες ἐπῄνεσαν)."
+        },
+        {
+          "title": "Dative of Cause with Emotion Verbs",
+          "rule": "Τούτοις ἀπορῶν τε καὶ λυπούμενος (“perplexed and distressed at these events”) uses the bare dative τούτοις to show the cause of Cyrus’s emotion."
+        }
+      ],
+      "practiceTitle": "Anabasis I.3.7–8",
+      "practice": [
+        {
+          "id": "x20_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ταῦτα εἶπεν· οἱ δὲ στρατιῶται ταῦτα ἀκούσαντες ἐπῄνεσαν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He said these things; and the soldiers, having heard these things, applauded.",
+            "He said these things, and the soldiers grew angry.",
+            "The soldiers spoke these things and Clearchus applauded.",
+            "Having heard these things, Cyrus praised the soldiers."
+          ],
+          "answer": "He said these things; and the soldiers, having heard these things, applauded.",
+          "yes": "Yes. Ταῦτα εἶπεν· οἱ δὲ στρατιῶται ταῦτα ἀκούσαντες ἐπῄνεσαν. = He said these things; and the soldiers, having heard these things, applauded.",
+          "no": "Check the Greek: Ταῦτα εἶπεν· οἱ δὲ στρατιῶται ταῦτα ἀκούσαντες ἐπῄνεσαν. = He said these things; and the soldiers, having heard these things, applauded."
+        },
+        {
+          "id": "x20_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Κῦρος δὲ τούτοις ἀπορῶν τε καὶ λυπούμενος μετεπέμπετο τὸν Κλέαρχον.",
+          "prompt": "Translate into English:",
+          "options": [
+            "But Cyrus, perplexed and distressed at these things, kept sending for Clearchus.",
+            "Cyrus rejoiced at these things and rewarded Clearchus.",
+            "Clearchus, being perplexed, sent for Cyrus.",
+            "Cyrus dismissed Clearchus in anger."
+          ],
+          "answer": "But Cyrus, perplexed and distressed at these things, kept sending for Clearchus.",
+          "yes": "Yes. Κῦρος δὲ τούτοις ἀπορῶν τε καὶ λυπούμενος μετεπέμπετο τὸν Κλέαρχον. = But Cyrus, perplexed and distressed at these things, kept sending for Clearchus.",
+          "no": "Check the Greek: Κῦρος δὲ τούτοις ἀπορῶν τε καὶ λυπούμενος μετεπέμπετο τὸν Κλέαρχον. = But Cyrus, perplexed and distressed at these things, kept sending for Clearchus."
+        },
+        {
+          "id": "x20_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“The soldiers, having heard these things, applauded.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "οἱ",
+            "στρατιῶται",
+            "ταῦτα",
+            "ἀκούσαντες",
+            "ἐπῄνεσαν"
+          ],
+          "target": [
+            "οἱ",
+            "στρατιῶται",
+            "ταῦτα",
+            "ἀκούσαντες",
+            "ἐπῄνεσαν"
+          ],
+          "yes": "Yes. οἱ στρατιῶται ταῦτα ἀκούσαντες ἐπῄνεσαν.",
+          "no": "Order: οἱ στρατιῶται ταῦτα ἀκούσαντες ἐπῄνεσαν.",
+          "clauses": [
+            [
+              [
+                "οἱ",
+                "στρατιῶται"
+              ]
+            ],
+            [
+              [
+                "ταῦτα",
+                "ἀκούσαντες"
+              ]
+            ],
+            [
+              [
+                "ἐπῄνεσαν"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x20_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Cyrus kept sending for Clearchus.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "Κῦρος",
+            "μετεπέμπετο",
+            "τὸν",
+            "Κλέαρχον"
+          ],
+          "target": [
+            "Κῦρος",
+            "μετεπέμπετο",
+            "τὸν",
+            "Κλέαρχον"
+          ],
+          "yes": "Yes. Κῦρος μετεπέμπετο τὸν Κλέαρχον.",
+          "no": "Order: Κῦρος μετεπέμπετο τὸν Κλέαρχον.",
+          "clauses": [
+            [
+              [
+                "Κῦρος"
+              ]
+            ],
+            [
+              [
+                "μετεπέμπετο"
+              ]
+            ],
+            [
+              [
+                "τὸν",
+                "Κλέαρχον"
               ]
             ]
           ]
