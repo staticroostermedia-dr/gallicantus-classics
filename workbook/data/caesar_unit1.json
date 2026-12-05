@@ -1,0 +1,1634 @@
+{
+  "version": 1,
+  "lang": "latin",
+  "langLabel": "Latin",
+  "storageKey": "gc-wb-caesar-unit1",
+  "title": "Reading Caesar · Harper & Burgess (1888)",
+  "summary": "Prototype Lessons I–V covering Chapter 1 of Caesar’s De Bello Gallico.",
+  "lessonSteps": 1,
+  "eimiSteps": 0,
+  "lessonQuiz": [],
+  "eimiQuiz": [],
+  "johnLessons": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "unitMap": [
+    {
+      "lesson": "I",
+      "verses": "B.G. I.1.1",
+      "about": "Gallia est omnis divisa in partes tres — 1st declension, no article, in + acc.",
+      "status": "Ready"
+    },
+    {
+      "lesson": "II",
+      "verses": "B.G. I.1.1b",
+      "about": "quarum unam incolunt Belgae — active (-nt) vs. passive (-ntur), ablative lingua",
+      "status": "Ready"
+    },
+    {
+      "lesson": "III",
+      "verses": "B.G. I.1.2",
+      "about": "inter se differunt — ablative of specification (-ā, -īs, -ibus), rivers dividing Gaul",
+      "status": "Ready"
+    },
+    {
+      "lesson": "IV",
+      "verses": "B.G. I.1.3",
+      "about": "fortissimi sunt Belgae — superlatives (-issimus), partitive genitive, absum",
+      "status": "Ready"
+    },
+    {
+      "lesson": "V",
+      "verses": "B.G. I.1.3b",
+      "about": "quibuscum bellum gerunt — dative with proximus, enclitics -que & -cum, bellum gerere",
+      "status": "Ready"
+    }
+  ],
+  "standingCharts": [],
+  "standingChartTables": {},
+  "glossParse": {},
+  "lessons": {
+    "1": {
+      "id": "1",
+      "title": "Gallia est omnis divisa",
+      "verses": "B.G. I.1.1",
+      "passages": [
+        {
+          "ref": "B.G. I.1.1",
+          "tokens": [
+            {
+              "word": "Gallia",
+              "gloss": "Gaul (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "is (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "omnis",
+              "gloss": "as a whole, all (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "divisa",
+              "gloss": "divided (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "into (+ accusative)",
+              "after": " "
+            },
+            {
+              "word": "partes",
+              "gloss": "parts (acc. pl. fem.)",
+              "after": " "
+            },
+            {
+              "word": "tres",
+              "gloss": "three (acc. pl. fem.)",
+              "after": ","
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "Gallia, -ae (f.)",
+          "Gaul"
+        ],
+        [
+          "sum, esse, fuī",
+          "to be (est = is)"
+        ],
+        [
+          "omnis, omne",
+          "all, as a whole, every"
+        ],
+        [
+          "dīvīsus, -a, -um",
+          "divided"
+        ],
+        [
+          "in (+ acc.)",
+          "into, onto"
+        ],
+        [
+          "pars, partis (f.)",
+          "part, region"
+        ],
+        [
+          "trēs, tria",
+          "three"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "decl1_gallia",
+          "label": "First Declension (Gallia, “Gaul”)",
+          "columns": [
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Nom. Galli-a — Gaul (subj.)",
+              "Galli-ae — Gauls"
+            ],
+            [
+              "Gen. Galli-ae — of Gaul",
+              "Galli-ārum — of Gauls"
+            ],
+            [
+              "Dat. Galli-ae — to/for Gaul",
+              "Galli-īs — to/for Gauls"
+            ],
+            [
+              "Acc. Galli-am — Gaul (obj.)",
+              "Galli-ās — Gauls (obj.)"
+            ],
+            [
+              "Abl. Galli-ā — in/by/from Gaul",
+              "Galli-īs — in/by/from Gauls"
+            ]
+          ],
+          "note": "Harper & Burgess Lesson I. First-declension nouns are almost all feminine, with nominative singular in -a."
+        }
+      ],
+      "rules": [
+        {
+          "title": "No Article & Adjective Agreement",
+          "rule": "Latin has no “the” or “a.” Both omnis (“as a whole”) and divisa (“divided”) are feminine nominative singular to agree with Gallia."
+        },
+        {
+          "title": "in + Accusative (Motion or Division)",
+          "rule": "in followed by the accusative means “into”: in partes tres (“into three parts”). Both partes and tres are feminine accusative plural."
+        },
+        {
+          "title": "Predicate Adjective with est",
+          "rule": "est (“is”) links the subject Gallia to its predicate adjective divisa (“Gaul as a whole is divided”)."
+        }
+      ],
+      "practiceTitle": "B.G. I.1.1",
+      "practice": [
+        {
+          "id": "c1_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Gallia est omnis divisa in partes tres.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Gaul as a whole is divided into three parts.",
+            "Gaul has three rivers.",
+            "All the Gauls live in three parts.",
+            "Three parts of Gaul are united."
+          ],
+          "answer": "Gaul as a whole is divided into three parts.",
+          "yes": "Yes. Gallia est omnis divisa in partes tres. = Gaul as a whole is divided into three parts.",
+          "no": "Check the Latin: Gallia est omnis divisa in partes tres. = Gaul as a whole is divided into three parts."
+        },
+        {
+          "id": "c1_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "In partes tres.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Into three parts.",
+            "In three parts.",
+            "From three parts.",
+            "Of three parts."
+          ],
+          "answer": "Into three parts.",
+          "yes": "Yes. In partes tres. = Into three parts.",
+          "no": "Check the Latin: In partes tres. = Into three parts."
+        },
+        {
+          "id": "c1_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Gallia est divisa.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Gaul is divided.",
+            "Gaul was divided.",
+            "Gaul divides.",
+            "The parts are divided."
+          ],
+          "answer": "Gaul is divided.",
+          "yes": "Yes. Gallia est divisa. = Gaul is divided.",
+          "no": "Check the Latin: Gallia est divisa. = Gaul is divided."
+        },
+        {
+          "id": "c1_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Omnis Gallia.",
+          "prompt": "Translate into English:",
+          "options": [
+            "All Gaul / Gaul as a whole.",
+            "Three Gauls.",
+            "Part of Gaul.",
+            "In Gaul."
+          ],
+          "answer": "All Gaul / Gaul as a whole.",
+          "yes": "Yes. Omnis Gallia. = All Gaul / Gaul as a whole.",
+          "no": "Check the Latin: Omnis Gallia. = All Gaul / Gaul as a whole."
+        },
+        {
+          "id": "c1_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Gaul as a whole is divided into three parts.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Gallia",
+            "est",
+            "omnis",
+            "divisa",
+            "in",
+            "partes",
+            "tres"
+          ],
+          "target": [
+            "Gallia",
+            "est",
+            "omnis",
+            "divisa",
+            "in",
+            "partes",
+            "tres"
+          ],
+          "yes": "Yes. Gallia est omnis divisa in partes tres.",
+          "no": "Order: Gallia est omnis divisa in partes tres.",
+          "clauses": [
+            [
+              [
+                "Gallia"
+              ],
+              [
+                "est"
+              ],
+              [
+                "omnis"
+              ],
+              [
+                "divisa"
+              ],
+              [
+                "in",
+                "partes",
+                "tres"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c1_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Gaul is divided.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Gallia",
+            "est",
+            "divisa"
+          ],
+          "target": [
+            "Gallia",
+            "est",
+            "divisa"
+          ],
+          "yes": "Yes. Gallia est divisa.",
+          "no": "Order: Gallia est divisa.",
+          "clauses": [
+            [
+              [
+                "Gallia"
+              ],
+              [
+                "est"
+              ],
+              [
+                "divisa"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c1_7",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“Into three parts.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "in",
+            "partes",
+            "tres"
+          ],
+          "target": [
+            "in",
+            "partes",
+            "tres"
+          ],
+          "yes": "Yes. in partes tres.",
+          "no": "Order: in partes tres.",
+          "clauses": [
+            [
+              [
+                "in",
+                "partes",
+                "tres"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "2": {
+      "id": "2",
+      "title": "quarum unam incolunt Belgae",
+      "verses": "B.G. I.1.1b",
+      "passages": [
+        {
+          "ref": "B.G. I.1.1b",
+          "tokens": [
+            {
+              "word": "quarum",
+              "gloss": "of which (gen. pl. fem.)",
+              "after": " "
+            },
+            {
+              "word": "unam",
+              "gloss": "one [part] (acc. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "incolunt",
+              "gloss": "inhabit (3rd pl. pres.)",
+              "after": " "
+            },
+            {
+              "word": "Belgae",
+              "gloss": "the Belgae (nom. pl. masc.)",
+              "after": ", "
+            },
+            {
+              "word": "aliam",
+              "gloss": "another [part] (acc. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "Aquitani",
+              "gloss": "the Aquitani (nom. pl. masc.)",
+              "after": ", "
+            },
+            {
+              "word": "tertiam",
+              "gloss": "the third [part] (acc. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "qui",
+              "gloss": "those who (nom. pl. masc.)",
+              "after": " "
+            },
+            {
+              "word": "ipsorum",
+              "gloss": "of themselves, their own (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "lingua",
+              "gloss": "in language (abl. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "Celtae",
+              "gloss": "Celts (nom. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "nostra",
+              "gloss": "in our [language] (abl. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "Galli",
+              "gloss": "Gauls (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "appellantur",
+              "gloss": "are called (3rd pl. pres. pass.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "quī, quae, quod",
+          "who, which (quarum = of which, fem. pl.)"
+        ],
+        [
+          "ūnus, -a, -um",
+          "one"
+        ],
+        [
+          "incolō, -ere, -uī",
+          "to inhabit, dwell in"
+        ],
+        [
+          "Belgae, -ārum (m. pl.)",
+          "the Belgae"
+        ],
+        [
+          "alius, -a, -ud",
+          "another, other"
+        ],
+        [
+          "Aquītānī, -ōrum (m. pl.)",
+          "the Aquitani"
+        ],
+        [
+          "tertius, -a, -um",
+          "third"
+        ],
+        [
+          "lingua, -ae (f.)",
+          "tongue, language"
+        ],
+        [
+          "noster, nostra, nostrum",
+          "our, ours"
+        ],
+        [
+          "appellō, -āre",
+          "to call, name (appellantur = are called)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "pres_act_pass_3",
+          "label": "Active (-t / -nt) vs. Passive (-tur / -ntur)",
+          "columns": [
+            "Active",
+            "Passive"
+          ],
+          "rows": [
+            [
+              "incoli-t — he inhabits",
+              "incoli-tur — it is inhabited"
+            ],
+            [
+              "incolu-nt — they inhabit",
+              "incolu-ntur — they are inhabited"
+            ],
+            [
+              "appella-t — he calls",
+              "appella-tur — he is called"
+            ],
+            [
+              "appella-nt — they call",
+              "appella-ntur — they are called"
+            ]
+          ],
+          "note": "Harper & Burgess Lesson II. Spot the passive instantly: -r / -tur / -ntur marks passive voice!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Object First, Subject Later (unam incolunt Belgae)",
+          "rule": "unam (“one”, acc. sg.) is the direct object, even though it comes first; Belgae (nom. pl.) is the subject: “the Belgae inhabit one [of them].”"
+        },
+        {
+          "title": "Passive Voice in -ntur (appellantur)",
+          "rule": "-nt marks 3rd pl. active (incolunt, “they inhabit”); -ntur marks 3rd pl. passive (appellantur, “they are called”)."
+        },
+        {
+          "title": "Ablative of Means / Respect (lingua, nostra)",
+          "rule": "ipsorum lingua (“in their own language”) and nostra [lingua] (“in our language”) use the bare ablative without a preposition."
+        }
+      ],
+      "practiceTitle": "B.G. I.1.1b",
+      "practice": [
+        {
+          "id": "c2_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Quarum unam incolunt Belgae.",
+          "prompt": "Translate into English:",
+          "options": [
+            "One of which the Belgae inhabit.",
+            "The Belgae are divided into three parts.",
+            "The Belgae are called Gauls.",
+            "Another part the Aquitani inhabit."
+          ],
+          "answer": "One of which the Belgae inhabit.",
+          "yes": "Yes. Quarum unam incolunt Belgae. = One of which the Belgae inhabit.",
+          "no": "Check the Latin: Quarum unam incolunt Belgae. = One of which the Belgae inhabit."
+        },
+        {
+          "id": "c2_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Aliam Aquitani incolunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The Aquitani inhabit another.",
+            "The Aquitani are called Celts.",
+            "The Belgae inhabit the third.",
+            "All inhabit Gaul."
+          ],
+          "answer": "The Aquitani inhabit another.",
+          "yes": "Yes. Aliam Aquitani incolunt. = The Aquitani inhabit another.",
+          "no": "Check the Latin: Aliam Aquitani incolunt. = The Aquitani inhabit another."
+        },
+        {
+          "id": "c2_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Qui ipsorum lingua Celtae, nostra Galli appellantur.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Who in their own language are called Celts, in ours Gauls.",
+            "Who inhabit the third part of Gaul.",
+            "Whose language differs from ours.",
+            "Who are the bravest of all Gauls."
+          ],
+          "answer": "Who in their own language are called Celts, in ours Gauls.",
+          "yes": "Yes. Qui ipsorum lingua Celtae, nostra Galli appellantur. = Who in their own language are called Celts, in ours Gauls.",
+          "no": "Check the Latin: Qui ipsorum lingua Celtae, nostra Galli appellantur. = Who in their own language are called Celts, in ours Gauls."
+        },
+        {
+          "id": "c2_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Nostra lingua Galli appellantur.",
+          "prompt": "Translate into English:",
+          "options": [
+            "In our language they are called Gauls.",
+            "In their own language they are called Celts.",
+            "Our Gauls inhabit the third part.",
+            "They call our language Gallic."
+          ],
+          "answer": "In our language they are called Gauls.",
+          "yes": "Yes. Nostra lingua Galli appellantur. = In our language they are called Gauls.",
+          "no": "Check the Latin: Nostra lingua Galli appellantur. = In our language they are called Gauls."
+        },
+        {
+          "id": "c2_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“One of which the Belgae inhabit.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "quarum",
+            "unam",
+            "incolunt",
+            "Belgae"
+          ],
+          "target": [
+            "quarum",
+            "unam",
+            "incolunt",
+            "Belgae"
+          ],
+          "yes": "Yes. quarum unam incolunt Belgae.",
+          "no": "Order: quarum unam incolunt Belgae.",
+          "clauses": [
+            [
+              [
+                "quarum",
+                "unam"
+              ],
+              [
+                "incolunt"
+              ],
+              [
+                "Belgae"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c2_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“In our language they are called Gauls.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "nostra",
+            "lingua",
+            "Galli",
+            "appellantur"
+          ],
+          "target": [
+            "nostra",
+            "lingua",
+            "Galli",
+            "appellantur"
+          ],
+          "yes": "Yes. nostra lingua Galli appellantur.",
+          "no": "Order: nostra lingua Galli appellantur.",
+          "clauses": [
+            [
+              [
+                "nostra",
+                "lingua"
+              ],
+              [
+                "Galli"
+              ],
+              [
+                "appellantur"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c2_7",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“The Aquitani inhabit another.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "aliam",
+            "Aquitani",
+            "incolunt"
+          ],
+          "target": [
+            "aliam",
+            "Aquitani",
+            "incolunt"
+          ],
+          "yes": "Yes. aliam Aquitani incolunt.",
+          "no": "Order: aliam Aquitani incolunt.",
+          "clauses": [
+            [
+              [
+                "aliam"
+              ],
+              [
+                "Aquitani"
+              ],
+              [
+                "incolunt"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "3": {
+      "id": "3",
+      "title": "inter se differunt",
+      "verses": "B.G. I.1.2",
+      "passages": [
+        {
+          "ref": "B.G. I.1.2",
+          "tokens": [
+            {
+              "word": "Hi",
+              "gloss": "these (nom. pl. masc.)",
+              "after": " "
+            },
+            {
+              "word": "omnes",
+              "gloss": "all (nom. pl. masc.)",
+              "after": " "
+            },
+            {
+              "word": "lingua",
+              "gloss": "in language (abl. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "institutis",
+              "gloss": "in customs / institutions (abl. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "legibus",
+              "gloss": "in laws (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "inter",
+              "gloss": "between, among (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "se",
+              "gloss": "themselves (acc. refl.)",
+              "after": " "
+            },
+            {
+              "word": "differunt",
+              "gloss": "differ (3rd pl. pres.)",
+              "after": ". "
+            },
+            {
+              "word": "Gallos",
+              "gloss": "the Gauls (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ab",
+              "gloss": "from (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "Aquitanis",
+              "gloss": "the Aquitani (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "Garumna",
+              "gloss": "the Garonne (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "flumen",
+              "gloss": "river (nom. sg. neut.)",
+              "after": ", "
+            },
+            {
+              "word": "a",
+              "gloss": "from (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "Belgis",
+              "gloss": "the Belgae (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "Matrona",
+              "gloss": "the Marne (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Sequana",
+              "gloss": "the Seine (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "dividit",
+              "gloss": "divides (3rd sg. pres.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "hī (nom. pl. of hic)",
+          "these"
+        ],
+        [
+          "īnstitūtum, -ī (n.)",
+          "custom, institution, practice"
+        ],
+        [
+          "lēx, lēgis (f.)",
+          "law"
+        ],
+        [
+          "inter sē",
+          "from one another, among themselves"
+        ],
+        [
+          "differō, differre",
+          "to differ"
+        ],
+        [
+          "ā / ab (+ abl.)",
+          "from, away from"
+        ],
+        [
+          "flūmen, flūminis (n.)",
+          "river"
+        ],
+        [
+          "dīvidō, -ere, dīvīsī",
+          "to divide, separate"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "abl_respect_3decl",
+          "label": "Ablative of Specification (1st, 2nd & 3rd Decl.)",
+          "columns": [
+            "Form in Caesar",
+            "Declension & Number",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "linguā",
+              "1st decl. abl. sg.",
+              "in language"
+            ],
+            [
+              "īnstitūtīs",
+              "2nd decl. abl. pl.",
+              "in institutions / customs"
+            ],
+            [
+              "lēgibus",
+              "3rd decl. abl. pl.",
+              "in laws"
+            ]
+          ],
+          "note": "One single Caesar sentence displays the ablative endings of all three major Latin declensions (-ā, -īs, -ibus)!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Three Ablatives of Specification (lingua, institutis, legibus)",
+          "rule": "Latin uses the bare ablative to specify “in respect to what”: these all differ “in language, in customs, in laws” (Allen & Greenough §418)."
+        },
+        {
+          "title": "Reciprocal Idiom: inter se",
+          "rule": "inter sē (literally “between themselves”) is standard Latin for “from one another / with each other.”"
+        },
+        {
+          "title": "Compound Subject with Singular Verb (Matrona et Sequana dividit)",
+          "rule": "Caesar treats the Marne and Seine together as one geographic boundary, so he uses the singular verb dīvidit (“divides”)."
+        }
+      ],
+      "practiceTitle": "B.G. I.1.2",
+      "practice": [
+        {
+          "id": "c3_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Hi omnes lingua, institutis, legibus inter se differunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "All these differ from one another in language, customs, and laws.",
+            "All these inhabit the same region of Gaul.",
+            "The rivers divide these peoples from one another.",
+            "These are the bravest of all the Gauls."
+          ],
+          "answer": "All these differ from one another in language, customs, and laws.",
+          "yes": "Yes. Hi omnes lingua, institutis, legibus inter se differunt. = All these differ from one another in language, customs, and laws.",
+          "no": "Check the Latin: Hi omnes lingua, institutis, legibus inter se differunt. = All these differ from one another in language, customs, and laws."
+        },
+        {
+          "id": "c3_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Gallos ab Aquitanis Garumna flumen dividit.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The river Garonne separates the Gauls from the Aquitani.",
+            "The Gauls dwell near the river Garonne.",
+            "The Aquitani differ from the Gauls in laws.",
+            "The Marne and Seine separate the Gauls from the Belgae."
+          ],
+          "answer": "The river Garonne separates the Gauls from the Aquitani.",
+          "yes": "Yes. Gallos ab Aquitanis Garumna flumen dividit. = The river Garonne separates the Gauls from the Aquitani.",
+          "no": "Check the Latin: Gallos ab Aquitanis Garumna flumen dividit. = The river Garonne separates the Gauls from the Aquitani."
+        },
+        {
+          "id": "c3_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "A Belgis Matrona et Sequana dividit.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The Marne and the Seine separate them from the Belgae.",
+            "The Belgae inhabit the Marne and the Seine.",
+            "The Belgae differ from the Gauls in language.",
+            "The Garonne separates the Belgae from the Aquitani."
+          ],
+          "answer": "The Marne and the Seine separate them from the Belgae.",
+          "yes": "Yes. A Belgis Matrona et Sequana dividit. = The Marne and the Seine separate them from the Belgae.",
+          "no": "Check the Latin: A Belgis Matrona et Sequana dividit. = The Marne and the Seine separate them from the Belgae."
+        },
+        {
+          "id": "c3_4",
+          "kind": "choose",
+          "ref": "Exercise 1.4",
+          "greek": "Inter se differunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "They differ from one another.",
+            "They divide themselves.",
+            "They wage war with one another.",
+            "They inhabit among themselves."
+          ],
+          "answer": "They differ from one another.",
+          "yes": "Yes. Inter se differunt. = They differ from one another.",
+          "no": "Check the Latin: Inter se differunt. = They differ from one another."
+        },
+        {
+          "id": "c3_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“All these differ from one another in language.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "hi",
+            "omnes",
+            "lingua",
+            "inter",
+            "se",
+            "differunt"
+          ],
+          "target": [
+            "hi",
+            "omnes",
+            "lingua",
+            "inter",
+            "se",
+            "differunt"
+          ],
+          "yes": "Yes. Hi omnes lingua inter se differunt.",
+          "no": "Order: Hi omnes lingua inter se differunt.",
+          "clauses": [
+            [
+              [
+                "hi",
+                "omnes"
+              ],
+              [
+                "lingua"
+              ],
+              [
+                "inter",
+                "se"
+              ],
+              [
+                "differunt"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c3_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“The river Garonne separates the Gauls from the Aquitani.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "gallos",
+            "ab",
+            "aquitanis",
+            "Garumna",
+            "flumen",
+            "dividit"
+          ],
+          "target": [
+            "gallos",
+            "ab",
+            "aquitanis",
+            "Garumna",
+            "flumen",
+            "dividit"
+          ],
+          "yes": "Yes. Gallos ab Aquitanis Garumna flumen dividit.",
+          "no": "Order: Gallos ab Aquitanis Garumna flumen dividit.",
+          "clauses": [
+            [
+              [
+                "gallos"
+              ],
+              [
+                "ab",
+                "aquitanis"
+              ],
+              [
+                "Garumna",
+                "flumen"
+              ],
+              [
+                "dividit"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "4": {
+      "id": "4",
+      "title": "fortissimi sunt Belgae",
+      "verses": "B.G. I.1.3",
+      "passages": [
+        {
+          "ref": "B.G. I.1.3",
+          "tokens": [
+            {
+              "word": "Horum",
+              "gloss": "of these (gen. pl. masc.)",
+              "after": " "
+            },
+            {
+              "word": "omnium",
+              "gloss": "of all (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "fortissimi",
+              "gloss": "the bravest (superlative nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "sunt",
+              "gloss": "are (3rd pl. pres.)",
+              "after": " "
+            },
+            {
+              "word": "Belgae",
+              "gloss": "the Belgae (nom. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "propterea",
+              "gloss": "for this reason",
+              "after": " "
+            },
+            {
+              "word": "quod",
+              "gloss": "because",
+              "after": " "
+            },
+            {
+              "word": "a",
+              "gloss": "from (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "cultu",
+              "gloss": "the civilization (abl. sg. 4th decl.)",
+              "after": " "
+            },
+            {
+              "word": "atque",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "humanitate",
+              "gloss": "refinement (abl. sg. 3rd decl.)",
+              "after": " "
+            },
+            {
+              "word": "provinciae",
+              "gloss": "of the Province (gen. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "longissime",
+              "gloss": "farthest (superlative adv.)",
+              "after": " "
+            },
+            {
+              "word": "absunt",
+              "gloss": "they are distant (3rd pl. pres.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "hōrum (gen. pl. of hic)",
+          "of these"
+        ],
+        [
+          "fortis, forte",
+          "brave, strong (fortissimus = bravest)"
+        ],
+        [
+          "proptereā quod",
+          "because, for the reason that"
+        ],
+        [
+          "cultus, -ūs (m., 4th decl.)",
+          "civilization, way of life"
+        ],
+        [
+          "atque",
+          "and, and also"
+        ],
+        [
+          "hūmānitās, -tātis (f.)",
+          "refinement, culture"
+        ],
+        [
+          "prōvincia, -ae (f.)",
+          "the Province (Roman Southern Gaul)"
+        ],
+        [
+          "longissimē",
+          "farthest, most distantly"
+        ],
+        [
+          "absum, abesse",
+          "to be away, be distant"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "superlatives",
+          "label": "Superlative Adjectives & Adverbs (-issimus / -issimē)",
+          "columns": [
+            "Positive",
+            "Superlative",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "fortis (brave)",
+              "fort-issimus, -a, -um",
+              "bravest, very brave"
+            ],
+            [
+              "longus (far, long)",
+              "long-issimē (adv.)",
+              "farthest, most distantly"
+            ],
+            [
+              "proximus (nearest)",
+              "proximus, -a, -um",
+              "nearest, closest"
+            ]
+          ],
+          "note": "Add -issimus to the adjective stem for “-est / very”, and -issimē for the superlative adverb!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Partitive Genitive with Superlative (Horum omnium fortissimi)",
+          "rule": "Superlatives take the genitive of the whole group: hōrum omnium fortissimī = “the bravest of all these” (Allen & Greenough §346)."
+        },
+        {
+          "title": "Compound Verb absum (ab + sum)",
+          "rule": "absunt = ab (“away”) + sunt (“they are”) → “they are distant.” Notice how Latin prefixes attach cleanly to sum."
+        },
+        {
+          "title": "Fourth Declension Ablative in -u (a cultu)",
+          "rule": "cultus, -ūs (“civilization”) is 4th declension, so its ablative singular ends in -ū (ā cultū atque hūmānitāte)."
+        }
+      ],
+      "practiceTitle": "B.G. I.1.3",
+      "practice": [
+        {
+          "id": "c4_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Horum omnium fortissimi sunt Belgae.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Of all these, the Belgae are the bravest.",
+            "All these differ from the Belgae.",
+            "The Belgae are nearest to the Province.",
+            "The Belgae inhabit one part of Gaul."
+          ],
+          "answer": "Of all these, the Belgae are the bravest.",
+          "yes": "Yes. Horum omnium fortissimi sunt Belgae. = Of all these, the Belgae are the bravest.",
+          "no": "Check the Latin: Horum omnium fortissimi sunt Belgae. = Of all these, the Belgae are the bravest."
+        },
+        {
+          "id": "c4_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Propterea quod a cultu atque humanitate provinciae longissime absunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Because they are farthest from the civilization and refinement of the Province.",
+            "Because they are nearest to the Germans across the Rhine.",
+            "Because they wage war continually with the Province.",
+            "Because they differ from the Province in language."
+          ],
+          "answer": "Because they are farthest from the civilization and refinement of the Province.",
+          "yes": "Yes. Propterea quod a cultu atque humanitate provinciae longissime absunt. = Because they are farthest from the civilization and refinement of the Province.",
+          "no": "Check the Latin: Propterea quod a cultu atque humanitate provinciae longissime absunt. = Because they are farthest from the civilization and refinement of the Province."
+        },
+        {
+          "id": "c4_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "A provincia longissime absunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "They are farthest distant from the Province.",
+            "They are nearest to the Province.",
+            "They come from the Province.",
+            "The Province is divided from them."
+          ],
+          "answer": "They are farthest distant from the Province.",
+          "yes": "Yes. A provincia longissime absunt. = They are farthest distant from the Province.",
+          "no": "Check the Latin: A provincia longissime absunt. = They are farthest distant from the Province."
+        },
+        {
+          "id": "c4_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Of all these, the Belgae are the bravest.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "horum",
+            "omnium",
+            "fortissimi",
+            "sunt",
+            "Belgae"
+          ],
+          "target": [
+            "horum",
+            "omnium",
+            "fortissimi",
+            "sunt",
+            "Belgae"
+          ],
+          "yes": "Yes. Horum omnium fortissimi sunt Belgae.",
+          "no": "Order: Horum omnium fortissimi sunt Belgae.",
+          "clauses": [
+            [
+              [
+                "horum",
+                "omnium"
+              ],
+              [
+                "fortissimi"
+              ],
+              [
+                "sunt"
+              ],
+              [
+                "Belgae"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c4_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“They are farthest distant from the Province.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "a",
+            "provincia",
+            "longissime",
+            "absunt"
+          ],
+          "target": [
+            "a",
+            "provincia",
+            "longissime",
+            "absunt"
+          ],
+          "yes": "Yes. a provincia longissime absunt.",
+          "no": "Order: a provincia longissime absunt.",
+          "clauses": [
+            [
+              [
+                "a",
+                "provincia"
+              ],
+              [
+                "longissime"
+              ],
+              [
+                "absunt"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "5": {
+      "id": "5",
+      "title": "cum quibus continenter bellum gerunt",
+      "verses": "B.G. I.1.3b",
+      "passages": [
+        {
+          "ref": "B.G. I.1.3b",
+          "tokens": [
+            {
+              "word": "proximique",
+              "gloss": "and nearest (-que = and)",
+              "after": " "
+            },
+            {
+              "word": "sunt",
+              "gloss": "they are",
+              "after": " "
+            },
+            {
+              "word": "Germanis",
+              "gloss": "to the Germans (dat. pl.)",
+              "after": ", "
+            },
+            {
+              "word": "qui",
+              "gloss": "who (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "trans",
+              "gloss": "across (+ accusative)",
+              "after": " "
+            },
+            {
+              "word": "Rhenum",
+              "gloss": "the Rhine (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "incolunt",
+              "gloss": "dwell (3rd pl. pres.)",
+              "after": ", "
+            },
+            {
+              "word": "quibuscum",
+              "gloss": "with whom (quibus + cum)",
+              "after": " "
+            },
+            {
+              "word": "continenter",
+              "gloss": "continually (adv.)",
+              "after": " "
+            },
+            {
+              "word": "bellum",
+              "gloss": "war (acc. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "gerunt",
+              "gloss": "they wage (3rd pl. pres.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "proximus, -a, -um (+ dat.)",
+          "nearest, closest to"
+        ],
+        [
+          "-que (enclitic)",
+          "and (attached to the end of a word)"
+        ],
+        [
+          "Germānī, -ōrum (m. pl.)",
+          "the Germans"
+        ],
+        [
+          "trāns (+ acc.)",
+          "across, beyond"
+        ],
+        [
+          "Rhēnus, -ī (m.)",
+          "the Rhine"
+        ],
+        [
+          "quibuscum",
+          "with whom (abl. pl. + enclitic cum)"
+        ],
+        [
+          "continenter",
+          "continually, without interruption"
+        ],
+        [
+          "bellum, -ī (n.)",
+          "war"
+        ],
+        [
+          "gerō, gerere, gessī",
+          "to wage, carry on (bellum gerere = wage war)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "enclitics_caesar",
+          "label": "Enclitics in Caesar (-que & -cum)",
+          "columns": [
+            "Form",
+            "Breakdown",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "proximīque",
+              "proximī + -que",
+              "and nearest"
+            ],
+            [
+              "quibuscum",
+              "quibus + cum",
+              "with whom"
+            ],
+            [
+              "mēcum / tēcum / sēcum",
+              "mē/tē/sē + cum",
+              "with me / thee / himself"
+            ]
+          ],
+          "note": "In Latin, -que (“and”) attaches to the word it joins, and cum (“with”) attaches to the end of personal & relative pronouns!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Dative with proximus (proximique sunt Germanis)",
+          "rule": "Adjectives of nearness take the dative: proximī Germānīs = “nearest to the Germans.”"
+        },
+        {
+          "title": "Enclitics -que (“and”) and -cum (“with”)",
+          "rule": "proximīque = et proximī (“and nearest”). With relative and personal pronouns, cum attaches to the end: quibuscum = cum quibus (“with whom”)."
+        },
+        {
+          "title": "Idiom: bellum gerere (“to wage war”)",
+          "rule": "Caesar’s single most frequent military phrase: bellum (acc. sg. neut.) + gerō (“carry on, wage”)."
+        }
+      ],
+      "practiceTitle": "B.G. I.1.3b",
+      "practice": [
+        {
+          "id": "c5_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Proximique sunt Germanis, qui trans Rhenum incolunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And they are nearest to the Germans, who dwell across the Rhine.",
+            "And the Germans dwell in one part of Gaul.",
+            "And the Rhine separates the Belgae from the Province.",
+            "And the Germans are the bravest of all."
+          ],
+          "answer": "And they are nearest to the Germans, who dwell across the Rhine.",
+          "yes": "Yes. Proximique sunt Germanis, qui trans Rhenum incolunt. = And they are nearest to the Germans, who dwell across the Rhine.",
+          "no": "Check the Latin: Proximique sunt Germanis, qui trans Rhenum incolunt. = And they are nearest to the Germans, who dwell across the Rhine."
+        },
+        {
+          "id": "c5_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Quibuscum continenter bellum gerunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "With whom they continually wage war.",
+            "With whom they differ in language and laws.",
+            "Across the Rhine they dwell continually.",
+            "Who are nearest to the Germans."
+          ],
+          "answer": "With whom they continually wage war.",
+          "yes": "Yes. Quibuscum continenter bellum gerunt. = With whom they continually wage war.",
+          "no": "Check the Latin: Quibuscum continenter bellum gerunt. = With whom they continually wage war."
+        },
+        {
+          "id": "c5_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Qui trans Rhenum incolunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Who dwell across the Rhine.",
+            "Who wage war across the Rhine.",
+            "Who are separated by the Rhine.",
+            "Who are called Germans."
+          ],
+          "answer": "Who dwell across the Rhine.",
+          "yes": "Yes. Qui trans Rhenum incolunt. = Who dwell across the Rhine.",
+          "no": "Check the Latin: Qui trans Rhenum incolunt. = Who dwell across the Rhine."
+        },
+        {
+          "id": "c5_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“And they are nearest to the Germans.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "proximique",
+            "sunt",
+            "germanis"
+          ],
+          "target": [
+            "proximique",
+            "sunt",
+            "germanis"
+          ],
+          "yes": "Yes. proximique sunt Germanis.",
+          "no": "Order: proximique sunt Germanis.",
+          "clauses": [
+            [
+              [
+                "proximique"
+              ],
+              [
+                "sunt"
+              ],
+              [
+                "germanis"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c5_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Who dwell across the Rhine.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "qui",
+            "trans",
+            "Rhenum",
+            "incolunt"
+          ],
+          "target": [
+            "qui",
+            "trans",
+            "Rhenum",
+            "incolunt"
+          ],
+          "yes": "Yes. qui trans Rhenum incolunt.",
+          "no": "Order: qui trans Rhenum incolunt.",
+          "clauses": [
+            [
+              [
+                "qui"
+              ],
+              [
+                "trans",
+                "Rhenum"
+              ],
+              [
+                "incolunt"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c5_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“With whom they continually wage war.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "quibuscum",
+            "continenter",
+            "bellum",
+            "gerunt"
+          ],
+          "target": [
+            "quibuscum",
+            "continenter",
+            "bellum",
+            "gerunt"
+          ],
+          "yes": "Yes. quibuscum continenter bellum gerunt.",
+          "no": "Order: quibuscum continenter bellum gerunt.",
+          "clauses": [
+            [
+              [
+                "quibuscum"
+              ],
+              [
+                "continenter"
+              ],
+              [
+                "bellum",
+                "gerunt"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "eimi": null,
+  "sources": {
+    "text": "Modeled on William Rainey Harper & Isaac Bronson Burgess, An Inductive Latin Method (1888, public domain). Latin text from Perseus Digital Library (CC BY-SA 4.0).",
+    "links": [
+      {
+        "title": "Harper & Burgess — An Inductive Latin Method (1888)",
+        "href": "https://archive.org/details/aninductivelati01burggoog",
+        "site": "Internet Archive"
+      },
+      {
+        "title": "Perseus Digital Library — Caesar, De Bello Gallico",
+        "href": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.02.0002",
+        "site": "Perseus"
+      }
+    ]
+  }
+}

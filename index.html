@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallicantus Classics — Greek &amp; Latin Reader</title>
+  <meta name="description" content="Tap-to-parse Classical and Ecclesiastical Greek & Latin reader with Harper inductive workbooks. Caesar, Xenophon, and the Didache.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="bar-left">
+      <button id="menuBtn" class="icon-btn" aria-label="Open library menu">☰</button>
+      <a href="#/" class="brand" id="brandLink">
+        <span class="brand-mark">α</span>
+        <span class="brand-text">Gallicantus <em>Classics</em></span>
+      </a>
+    </div>
+    <div class="bar-center" id="navCenter" hidden>
+      <button id="prevCh" class="nav-arrow" aria-label="Previous chapter">‹</button>
+      <button id="chPicker" class="ch-pill">—</button>
+      <button id="nextCh" class="nav-arrow" aria-label="Next chapter">›</button>
+    </div>
+    <div class="bar-right">
+      <button id="themeBtn" class="icon-btn" aria-label="Toggle dark mode" title="Dark / Light mode">◐</button>
+      <button id="sizeBtn" class="icon-btn" aria-label="Adjust text size" title="Text size" hidden>Aa</button>
+    </div>
+  </header>
+
+  <div class="mode-strip" id="modeStrip" hidden>
+    <div class="mode-pills" id="modePills"></div>
+  </div>
+
+  <div class="size-pop" id="sizePop" hidden>
+    <button data-sz="sm">A−</button>
+    <button data-sz="md" class="on">A</button>
+    <button data-sz="lg">A+</button>
+    <button data-sz="xl">A++</button>
+  </div>
+
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <div>
+        <div class="drawer-title">Gallicantus Classics</div>
+        <div class="drawer-sub">Classical &amp; Ecclesiastical Library</div>
+      </div>
+      <button id="closeDrawer" class="icon-btn" aria-label="Close menu">×</button>
+    </div>
+    <nav class="drawer-nav" id="drawerNav"></nav>
+    <footer class="drawer-foot">
+      <span class="proto-pill">PROTOTYPE</span>
+      <span>Static Rooster Media · <a href="mailto:gallicantus.app@gmail.com?subject=Gallicantus%20Classics%20Feedback">Feedback →</a></span>
+    </footer>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+
+  <main class="stage" id="stage">
+    <div class="reader-col" id="mainCol"></div>
+    <aside class="card-pane" id="cardPane" hidden>
+      <div class="card-head">
+        <div>
+          <div class="card-lem-row">
+            <span class="card-lem" id="cardLem"></span>
+            <span class="card-tr" id="cardTr"></span>
+          </div>
+          <div class="card-gloss" id="cardGloss"></div>
+          <div class="card-parse" id="cardParse"></div>
+        </div>
+        <button id="closeCard" class="icon-btn" aria-label="Close word card">×</button>
+      </div>
+      <div class="card-tabs" id="cardTabs"></div>
+      <div class="card-body" id="cardBody"></div>
+    </aside>
+  </main>
+
+  <div class="modal" id="chModal" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="chModalTitle">Chapters</h3>
+        <button id="closeChModal" class="icon-btn">×</button>
+      </div>
+      <div class="ch-grid" id="chGrid"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
