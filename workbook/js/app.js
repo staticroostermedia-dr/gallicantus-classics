@@ -231,6 +231,64 @@
 
   loadCourse();
 
+  const GRAMMAR_GLOSSARY = [
+    ["ablative absolute", "Ablative Absolute", "A noun + participle in the ablative case that sets the background time, cause, or condition of a sentence.", "English parallel: “With the bridge cut, the enemy halted.”"],
+    ["partitive genitive", "Partitive Genitive", "A genitive noun naming the whole group out of which a part is taken.", "Example: “the bravest OF all these” (hōrum omnium fortissimī)."],
+    ["articular infinitive", "Articular Infinitive", "A Greek infinitive with a neuter article (τό, τοῦ, τῷ) in front, turning a verb action into a noun.", "Example: μετὰ τὸ ἐμπλησθῆναι = “after being filled.”"],
+    ["historical infinitive", "Historical Infinitive", "A bare Latin infinitive used as a vivid past-tense main verb to show rapid or repeated action.", "Example: Caesar frumentum flagitare = “Caesar kept demanding grain.”"],
+    ["historic present", "Historic Present", "Using a present-tense verb to narrate a past event so the scene feels immediate and vivid.", "English parallel: “So he walks in and says…”"],
+    ["indirect discourse", "Indirect Discourse", "Reporting what someone said or thought without quotation marks (in Latin/Greek, often using accusative + infinitive).", "Example: “He said that the mountain was held.”"],
+    ["indirect statement", "Indirect Statement", "Reporting a statement without direct quotes — Latin and Greek put the subject in the accusative and the verb in the infinitive.", "Example: “He says that they are coming.”"],
+    ["indirect question", "Indirect Question", "A question embedded inside a statement — Latin puts its verb in the subjunctive.", "Example: “He asks in which direction the river flows.”"],
+    ["purpose clause", "Purpose Clause", "A clause explaining WHY an action is done (“in order that / so that”), usually taking the subjunctive.", "Latin: ut / ne + subjunctive; Greek: ἵνα / ὅπως + subjunctive."],
+    ["result clause", "Result Clause", "A clause showing the OUTCOME of an action (“so … that”), taking ut + subjunctive in Latin.", "Example: “It flows so slowly that you cannot tell which way.”"],
+    ["relative pronoun", "Relative Pronoun", "A connecting pronoun (“who, which, that”) that links a descriptive clause back to a noun.", "Latin: quī, quae, quod; Greek: ὅς, ἥ, ὅ."],
+    ["superlative", "Superlative", "The highest degree of an adjective or adverb (“most …” or “-est”).", "English: “bravest, largest, most quickly.” Latin often ends in -issimus."],
+    ["comparative", "Comparative", "The “more …” or “-er” degree of an adjective or adverb, comparing two things.", "English: “braver, easier, more boldly.” Latin: -ior / -ius."],
+    ["declension", "Declension", "One of the noun families (1st–5th in Latin; 1st–3rd in Greek) that share the same set of case endings.", "Example: 1st declension Latin nouns mostly end in -a (Gallia, lingua)."],
+    ["conjugation", "Conjugation", "One of the verb families (1st–4th in Latin; -ω / -μι in Greek) that share the same pattern of personal endings.", "Example: 1st conjugation Latin verbs have -āre (amāre)."],
+    ["nominative", "Nominative Case", "The subject case — marks who or what is doing the action of the verb (or linked by “is”).", "Example: “GALLIA is divided…”"],
+    ["genitive", "Genitive Case", "The “of” case — shows possession, origin, or the whole group something belongs to.", "Example: “the territory OF the Helvetii” (Helvetiorum)."],
+    ["dative", "Dative Case", "The “to / for” case — marks the indirect object or the person affected by an action.", "Example: “reported TO Caesar” (Caesari)."],
+    ["accusative", "Accusative Case", "The direct-object case — marks who or what receives the verb’s action, or motion toward/into.", "Example: “into three PARTS” (in partes tres)."],
+    ["ablative", "Ablative Case", "Latin’s “by, with, from, in” case — expresses means, manner, separation, time, or place.", "Example: “in language” (lingua), “by fire” (igni)."],
+    ["vocative", "Vocative Case", "The case of direct address — used when calling out to someone by name or title.", "Example: “O holy Father” (πάτερ ἅγιε), “Fellow-soldiers!”"],
+    ["locative", "Locative Case", "A special “at / in” case preserved for city names and domus (“home”).", "Example: domī = “at home”, Rōmae = “in Rome.”"],
+    ["aorist", "Aorist Tense", "Greek’s simple past tense viewing an action as a single, whole event (without stressing duration).", "English parallel: “he came, he saw, he spoke.”"],
+    ["imperfect", "Imperfect Tense", "A past tense showing ongoing, repeated, or background action (“was doing / used to do”).", "Example: “they were ravaging the fields” (populabantur)."],
+    ["pluperfect", "Pluperfect Tense", "The “past-before-the-past” tense, translated with “had …”", "Example: “what they HAD decided” (constituerant)."],
+    ["subjunctive", "Subjunctive Mood", "The mood of possibility, purpose, wish, doubt, or indirect speech — rather than bare fact.", "Example: “so that he MIGHT stop them” (prohibere possit)."],
+    ["imperative", "Imperative Mood", "The command mood — used for orders, requests, or liturgical cries.", "Example: “Watch!” (γρηγορεῖτε), “Let grace come!” (ἐλθέτω)."],
+    ["optative", "Optative Mood", "Greek’s mood of wish (“may it be!”) and polite/secondary possibility.", "Example: μὴ γένοιτο = “May it never be!”"],
+    ["indicative", "Indicative Mood", "The mood of straightforward statements of fact and direct questions.", "Example: “Gaul is divided into three parts.”"],
+    ["infinitive", "Infinitive", "The basic “to …” form of a verb (e.g., “to go, to speak”), often completing another verb.", "Example: “they try TO go out” (exire conantur)."],
+    ["participle", "Participle", "A verbal adjective (“-ing” or “having been -ed”) that describes a noun while still carrying verb action.", "Example: “having heard these things” (ταῦτα ἀκούσαντες)."],
+    ["deponent", "Deponent Verb", "A verb that looks passive/middle in form, but translates ACTIVELY.", "Example: Latin conantur = “they try” (not “they are tried”)."],
+    ["middle", "Middle Voice", "A Greek verb voice where the subject acts on or for themselves (often reflexive or deponent).", "Example: πείθομαι = “I persuade myself → I obey.”"],
+    ["passive", "Passive Voice", "The verb voice where the subject RECEIVES the action rather than doing it.", "Example: “the bridge is ordered to be cut down” (rescindi)."],
+    ["gerundive", "Gerundive", "A Latin verbal adjective in -ndus expressing necessity or purpose (“to be done”).", "Example: pontem faciendum curat = “he has a bridge built.”"],
+    ["gerund", "Gerund", "A Latin verbal noun in -ndum (“-ing”), often used with ad to show purpose.", "Example: ad deliberandum = “for deliberating.”"],
+    ["supine", "Supine", "A Latin verbal noun ending in -um used after verbs of motion to express purpose.", "Example: mittunt rogatum auxilium = “they send to ask for help.”"],
+    ["enclitic", "Enclitic", "A short word that leans onto the end of the word before it (often shifting its accent).", "Latin: -que (“and”), -ne; Greek: τε, τις, ἐστιν."],
+    ["reflexive", "Reflexive Pronoun", "A pronoun pointing back to the subject of its own clause (“himself, herself, themselves”).", "Latin: sē, sibi, suus; Greek: ἑαυτόν."],
+    ["antecedent", "Antecedent", "The earlier noun that a pronoun (like “who” or “which”) refers back to.", "Example: “the river WHICH flows” → “river” is the antecedent."],
+    ["augment", "Augment", "The ἐ- prefix (or lengthened opening vowel) added to Greek verbs to mark past tenses (imperfect & aorist).", "Example: λύω (“I loose”) → ἔλυον (“I was loosing”)."],
+    ["reduplication", "Reduplication", "Repeating a verb’s opening consonant to form the perfect stem (common in Greek, rare in Latin).", "Greek: δέ-δωκα; Latin: posco → po-posci."],
+    ["impersonal", "Impersonal Verb", "A verb used only in the 3rd-person singular with “it” as subject (no personal actor).", "Example: oportebat (“it was necessary”), pugnatum est (“fighting went on”)."],
+    ["litotes", "Litotes", "Deliberate understatement using a double negative to make a point more strongly.", "Example: non nulli (“not none”) = “quite a few / several.”"],
+    ["asyndeton", "Asyndeton", "Omitting “and” between items or clauses for speed, punch, and dramatic impact.", "Example: “Veni, vidi, vici” or “obsides, arma, servos poposcit.”"],
+    ["polysyndeton", "Polysyndeton", "Repeating “and” (καί / et) before every item for solemnity or emphasis.", "Example: “both fatherland AND friends AND allies.”"],
+    ["prohibition", "Prohibition", "A negative command (“do not …”). Greek uses μή + present imperative or aorist subjunctive.", "Example: μὴ θαυμάζετε = “do not wonder!”"],
+  ];
+
+  const GRAMMAR_MAP = new Map();
+  const GRAMMAR_PATTERNS = [];
+  for (const [key, title, def, ex] of GRAMMAR_GLOSSARY) {
+    GRAMMAR_MAP.set(key, { key, title, def, ex });
+    GRAMMAR_PATTERNS.push(key.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "s?");
+  }
+  const GRAMMAR_RE = new RegExp(`\\b(${GRAMMAR_PATTERNS.join("|")})\\b`, "gi");
+
   function start(data, course) {
     const storage = typeof localStorage !== "undefined" ? localStorage : null;
     let progress = E.readStore(data, storage) || E.emptyProgress(data);
@@ -238,12 +296,73 @@
     let needAnswer = false;
     let drafts = {};
     let opened = null;
+    let openedTerm = null;
     let chart = "present";
     let ruleView = "here";
     let practiceDraft = [];
     let practicePairs = {};
     let matchPick = null;
     let showModel = false;
+
+    function richText(str) {
+      if (!str) return [];
+      const out = [];
+      let last = 0;
+      GRAMMAR_RE.lastIndex = 0;
+      let m;
+      while ((m = GRAMMAR_RE.exec(str)) !== null) {
+        if (m.index > last) out.push(str.slice(last, m.index));
+        const raw = m[0];
+        const low = raw.toLowerCase();
+        const entry = GRAMMAR_MAP.get(low) || (low.endsWith("s") ? GRAMMAR_MAP.get(low.slice(0, -1)) : null);
+        if (entry) {
+          out.push(
+            el(
+              "button",
+              {
+                type: "button",
+                class: "g-term" + (openedTerm === entry.key ? " on" : ""),
+                title: `Tap to define "${entry.title}"`,
+                onClick: (ev) => {
+                  ev.stopPropagation();
+                  openedTerm = openedTerm === entry.key ? null : entry.key;
+                  render();
+                },
+              },
+              raw,
+            ),
+          );
+        } else {
+          out.push(raw);
+        }
+        last = GRAMMAR_RE.lastIndex;
+      }
+      if (last < str.length) out.push(str.slice(last));
+      return out;
+    }
+
+    function termCard() {
+      if (!openedTerm) return null;
+      const entry = GRAMMAR_MAP.get(openedTerm);
+      if (!entry) return null;
+      return el(
+        "div",
+        { class: "gram-card", role: "note" },
+        el(
+          "div",
+          null,
+          el(
+            "div",
+            { class: "gram-head" },
+            el("span", { class: "gram-title" }, entry.title),
+            el("span", { class: "gram-tag" }, "Grammar Term"),
+          ),
+          el("div", { class: "gram-def" }, entry.def),
+          entry.ex ? el("div", { class: "gram-ex" }, entry.ex) : null,
+        ),
+        button({ label: "×", variant: "quiet", onClick: () => { openedTerm = null; render(); } }),
+      );
+    }
 
     const setProgress = (next) => {
       progress = typeof next === "function" ? next(progress) : next;
@@ -323,6 +442,7 @@
 
     function setTab(value) {
       needAnswer = false;
+      openedTerm = null;
       setProgress((current) => ({ ...current, tab: value }));
     }
 
@@ -504,6 +624,7 @@
       if (!lessonUnlocked(id)) return;
       needAnswer = false;
       opened = null;
+      openedTerm = null;
       drafts = {};
       practiceDraft = [];
       practicePairs = {};
@@ -741,7 +862,8 @@
                 "div",
                 { class: "obs-box" },
                 h2("Observations"),
-                el("ol", { class: "obs-list" }, ...built.rules.map((r) => el("li", null, r.rule))),
+                el("ol", { class: "obs-list" }, ...built.rules.map((r) => el("li", null, ...richText(r.rule)))),
+                termCard(),
               )
             : null,
         ],
@@ -886,9 +1008,10 @@
                 })
               : null,
             extra ? table(extra.columns, extra.rows) : null,
-            extra?.note ? text(extra.note) : null,
+            extra?.note ? el("p", null, ...richText(extra.note)) : null,
             standing ? table(standing.columns, standing.rows) : null,
-            standing?.note ? text(standing.note) : null,
+            standing?.note ? el("p", null, ...richText(standing.note)) : null,
+            termCard(),
           ],
         }),
       ];
