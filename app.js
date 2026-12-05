@@ -386,10 +386,15 @@
     state.activeWord = { surface, li, mi, lang, entry, morphStr };
     state.cardTab = "dict";
 
-    $("#cardLem").textContent = entry.h || entry.l;
-    $("#cardTr").textContent = entry.tr || "";
+    const head = entry.h || entry.l;
+    const pron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(head, lang) : (entry.tr || "");
+    const surfPron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(surface, lang) : "";
+    const surfPart = surfPron && surfPron.toLowerCase() !== pron.toLowerCase() ? `${surface} (${surfPron})` : surface;
+
+    $("#cardLem").textContent = head;
+    $("#cardTr").textContent = pron ? `(${pron})` : "";
     $("#cardGloss").textContent = entry.g || "";
-    $("#cardParse").textContent = `${surface} · ${morphStr || entry.p || ""}`;
+    $("#cardParse").textContent = `${surfPart} · ${morphStr || entry.p || ""}`;
     $("#cardPane").hidden = false;
     renderCardBody();
   }
@@ -441,8 +446,9 @@
     document.querySelectorAll(".w.on").forEach((el) => el.classList.remove("on"));
     wordEl.classList.add("on");
     state.activeWord = null;
+    const pron = window.GallicantusPronounce ? window.GallicantusPronounce.forWord(surface, lang) : "";
     $("#cardLem").textContent = surface;
-    $("#cardTr").textContent = "";
+    $("#cardTr").textContent = pron ? `(${pron})` : "";
     $("#cardGloss").textContent = "Not in local lexicon yet";
     $("#cardParse").textContent = `${lang === "latin" ? "Latin" : lang === "ang" ? "Old English" : "Greek"} · lookup online`;
     $("#cardTabs").innerHTML = "";

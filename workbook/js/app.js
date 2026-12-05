@@ -780,7 +780,10 @@
       }
       if (!token) return null;
       const info = E.enrich(token, data.glossParse);
-      const tr = data.lang === "greek" ? translitGreek(info.word) : "";
+      const pron = window.GallicantusPronounce
+        ? window.GallicantusPronounce.forWord(info.word, data.lang)
+        : (data.lang === "greek" ? translitGreek(info.word) : "");
+      const tr = pron ? `(${pron})` : "";
       const loose = (s) =>
         String(s || "")
           .normalize("NFD")
