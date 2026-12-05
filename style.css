@@ -185,6 +185,10 @@ html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); fo
 [data-theme="dark"] .badge.latin { background: rgba(219, 130, 138, 0.18); color: #e8a0a7; }
 .badge.ang { background: rgba(45, 92, 62, 0.15); color: #245435; }
 [data-theme="dark"] .badge.ang { background: rgba(114, 196, 144, 0.18); color: #8cdba9; }
+.badge.sga { background: rgba(24, 112, 82, 0.15); color: #165e46; }
+[data-theme="dark"] .badge.sga { background: rgba(88, 206, 166, 0.18); color: #7ce0be; }
+.badge.wlm { background: rgba(138, 42, 68, 0.14); color: #7c223c; }
+[data-theme="dark"] .badge.wlm { background: rgba(224, 126, 152, 0.18); color: #eba2b6; }
 .badge.beginner { background: rgba(58, 110, 68, 0.13); color: #2f6038; }
 [data-theme="dark"] .badge.beginner { background: rgba(124, 196, 138, 0.16); color: #96d6a2; }
 .badge.intermediate { background: rgba(166, 124, 46, 0.15); color: #7e5b19; }

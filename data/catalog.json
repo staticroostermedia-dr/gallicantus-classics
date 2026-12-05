@@ -448,7 +448,50 @@
     "genre": "Anglo-Saxon",
     "collection": "christian",
     "workbook": "old-english",
-    "workbookLessons": 5,
+    "workbookLessons": 12,
     "workbookComplete": true
+  },
+  {
+    "id": "beowulf-open",
+    "title": "Beowulf (Opening)",
+    "author": "Anonymous Anglo-Saxon Poet",
+    "lang": "ang",
+    "era": "Old English · c. 700–1000 AD",
+    "level": "intermediate",
+    "collection": "classical",
+    "blurb": "“Hwæt! Wē Gār-Dena…” — The famous opening of the greatest Old English epic, with every word linked to its dictionary form and plain-English pronunciation.",
+    "chapters": [
+      1
+    ],
+    "hasEnglish": true
+  },
+  {
+    "id": "old-irish-gateway",
+    "title": "Old Irish Gateway (Pangur Bán & St. Patrick)",
+    "author": "Reichenau Monk & St. Patrick’s Lorica",
+    "lang": "sga",
+    "era": "Old Irish · 8th–9th c. AD",
+    "level": "beginner",
+    "collection": "classical",
+    "blurb": "Two beloved gems of early medieval Ireland: the 9th-century monk’s poem to his white cat Pangur Bán, and the opening of St. Patrick’s Breastplate.",
+    "chapters": [
+      1,
+      2
+    ],
+    "hasEnglish": true
+  },
+  {
+    "id": "mabinogion-pwyll",
+    "title": "The Mabinogion: Pwyll, Prince of Dyfed",
+    "author": "White Book of Rhydderch",
+    "lang": "wlm",
+    "era": "Middle Welsh · c. 11th–12th c. AD",
+    "level": "beginner",
+    "collection": "classical",
+    "blurb": "The opening of the First Branch of the Mabinogion — Wales’s earliest prose masterpiece, tap-to-parse with etymologies and English translation.",
+    "chapters": [
+      1
+    ],
+    "hasEnglish": true
   }
 ]
