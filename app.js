@@ -521,7 +521,7 @@
   }
 
   window.addEventListener("hashchange", route);
-  getJSON("data/catalog.json?v=12").then((cat) => {
+  getJSON("data/catalog.json?v=13").then((cat) => {
     state.catalog = cat;
     renderDrawer();
     route();

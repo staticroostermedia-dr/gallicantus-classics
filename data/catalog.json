@@ -398,5 +398,34 @@
       "intermediate"
     ],
     "collection": "christian"
+  },
+  {
+    "id": "pliny-nh8",
+    "title": "Naturalis Historia (Book VIII)",
+    "author": "Pliny the Elder",
+    "lang": "latin",
+    "era": "Classical Latin · 77 AD",
+    "hasEnglish": false,
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "blurb": "“Maximum est elephans proximumque humanis sensibus…” — Pliny’s famous natural history of elephants, lions, and land animals.",
+    "level": "intermediate",
+    "levels": [
+      "intermediate"
+    ],
+    "genre": "Natural History",
+    "collection": "classical"
   }
 ]
