@@ -96,7 +96,7 @@
     nav.innerHTML = `
       <a class="drawer-link" href="#/">Home &amp; Library</a>
       <div class="drawer-sec">Inductive Workbooks</div>
-      <a class="drawer-link" href="workbook/?course=caesar"><span>Reading Caesar</span><small>Lat · 25</small></a>
+      <a class="drawer-link" href="workbook/?course=caesar"><span>Reading Caesar</span><small>Lat · 47</small></a>
       <a class="drawer-link" href="workbook/?course=xenophon"><span>Reading Xenophon</span><small>Gk · 20</small></a>
       <a class="drawer-link" href="workbook/?course=didache"><span>Reading the Didache</span><small>Gk · 16</small></a>
       <div class="drawer-sec">Classical &amp; Ecclesiastical Texts</div>
@@ -125,10 +125,10 @@
       <div class="sec-h">Inductive Workbooks</div>
       <div class="shelf-grid">
         <article class="work-card">
-          <div class="work-era">Classical Latin · 25 Lessons</div>
+          <div class="work-era">Classical Latin · 47 Lessons (Complete)</div>
           <h2 class="work-title">Reading Caesar</h2>
           <p class="work-author">Harper &amp; Burgess (1888)</p>
-          <p class="work-blurb">Learn Classical Latin inductively from <em>De Bello Gallico</em> I.1–7 (Gaul, Orgetorix, Burning of Towns, and Caesar at Geneva).</p>
+          <p class="work-blurb">Read all 29 chapters of the Helvetian War (<em>De Bello Gallico</em> I.1–29) — from Gaul and Orgetorix to the Battle of Bibracte and the final census.</p>
           <div class="work-actions">
             <a class="btn primary" href="workbook/?course=caesar">Open Workbook →</a>
           </div>

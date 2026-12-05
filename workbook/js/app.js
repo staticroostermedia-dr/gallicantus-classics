@@ -129,14 +129,14 @@
   const COURSES = {
     caesar: {
       id: "caesar",
-      tabLabel: "Caesar · 25",
+      tabLabel: "Caesar · 47",
       shortTitle: "Caesar",
       pageTitle: "Reading Caesar",
-      file: "data/caesar_unit1.json?v=5",
-      lead: "Harper & Burgess (1888) · Classical Latin",
-      blurb: "Lessons I–XXV cover Chapters 1–7 of Julius Caesar’s De Bello Gallico (Gaul, Orgetorix’s Conspiracy & Death, the Burning of Towns, and Caesar’s Arrival at Geneva).",
-      doneLead: "B.G. I.1–7 complete!",
-      doneBody: "You’ve finished Lessons I–XXV of Julius Caesar’s De Bello Gallico (Chapters 1–7).",
+      file: "data/caesar_unit1.json?v=6",
+      lead: "Complete Helvetian War · B.G. I.1–29 (Harper & Burgess, 1888)",
+      blurb: "Lessons I–XLVII cover all 29 chapters of the Helvetian War in Julius Caesar’s De Bello Gallico (Book I): Gaul, Orgetorix, Geneva, the Arar, Dumnorix, the Battle of Bibracte, Surrender, and the Final Census.",
+      doneLead: "Helvetian War complete!",
+      doneBody: "You’ve finished all 47 lessons covering the entire Helvetian War (De Bello Gallico I.1–29).",
     },
     xenophon: {
       id: "xenophon",
