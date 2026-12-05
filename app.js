@@ -75,6 +75,7 @@
     $("#chModal").hidden = false;
   });
   $("#closeChModal").addEventListener("click", () => { $("#chModal").hidden = true; });
+  $("#chModal").addEventListener("click", (e) => { if (e.target === $("#chModal")) $("#chModal").hidden = true; });
   $("#prevCh").addEventListener("click", () => {
     if (!state.work) return;
     const i = state.work.chapters.indexOf(state.ch);
