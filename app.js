@@ -466,7 +466,7 @@
       $("#modeStrip").hidden = true;
     }
 
-    const rows = await getJSON(`data/works/${work.id}/${state.ch}.json`);
+    const rows = await getJSON(`data/works/${work.id}/${state.ch}.json?v=14`);
     const showBi = work.hasEnglish && state.mode === "bi";
     const col = $("#mainCol");
     col.innerHTML = `
