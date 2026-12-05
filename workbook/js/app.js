@@ -127,18 +127,79 @@
   }
 
   const COURSES = {
-    caesar: { label: "Caesar · Harper & Burgess (1888)", file: "data/caesar_unit1.json" },
+    caesar: {
+      id: "caesar",
+      tabLabel: "Caesar · 15",
+      shortTitle: "Caesar",
+      pageTitle: "Reading Caesar",
+      file: "data/caesar_unit1.json?v=4",
+      lead: "Harper & Burgess (1888) · Classical Latin",
+      blurb: "Lessons I–XV cover Chapters 1–3 of Julius Caesar’s De Bello Gallico (the Geography of Gaul & Orgetorix’s Conspiracy) using the inductive method.",
+      doneLead: "Unit 1 complete!",
+      doneBody: "You’ve finished Lessons I–XV of Julius Caesar’s De Bello Gallico (Chapters 1–3).",
+    },
+    xenophon: {
+      id: "xenophon",
+      tabLabel: "Xenophon · 10",
+      shortTitle: "Xenophon",
+      pageTitle: "Reading Xenophon",
+      file: "data/xenophon_unit1.json?v=4",
+      lead: "Harper & Waters (1888) · Attic Greek",
+      blurb: "Lessons I–X cover Book I, Chapter 1 of Xenophon’s Anabasis (Darius, Artaxerxes, and Cyrus’s secret preparations) using Harper & Waters’s Inductive Greek Method.",
+      doneLead: "Anabasis I.1 complete!",
+      doneBody: "You’ve finished Lessons I–X of Xenophon’s Anabasis (Book I, Chapter 1).",
+    },
+    didache: {
+      id: "didache",
+      tabLabel: "Didache · 8",
+      shortTitle: "Didache",
+      pageTitle: "Reading the Didache",
+      file: "data/didache_unit1.json?v=4",
+      lead: "Early Christian Greek · 1st–2nd c. AD",
+      blurb: "Lessons I–VIII guide you through the Two Ways, Baptism, Fasting, the Lord’s Prayer, and the Eucharistic prayers of the Didache (Chapters 1–9).",
+      doneLead: "Didache Workbook complete!",
+      doneBody: "You’ve finished Lessons I–VIII of the Didache (Chapters 1–9).",
+    },
   };
-  let activeCourse = "caesar";
+
+  function resolveInitialCourse() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const q = (params.get("course") || "").toLowerCase();
+      if (COURSES[q]) {
+        localStorage.setItem("gc-wb-course", q);
+        return q;
+      }
+      const saved = localStorage.getItem("gc-wb-course");
+      if (saved && COURSES[saved]) return saved;
+    } catch {}
+    return "caesar";
+  }
+
+  let activeCourse = resolveInitialCourse();
+
+  function switchCourse(id) {
+    if (!COURSES[id] || id === activeCourse) return;
+    activeCourse = id;
+    try {
+      localStorage.setItem("gc-wb-course", id);
+      const url = new URL(window.location.href);
+      url.searchParams.set("course", id);
+      window.history.replaceState(null, "", url.toString());
+    } catch {}
+    loadCourse();
+  }
 
   function loadCourse() {
-    const file = COURSES.caesar.file;
-    fetch(file)
+    const course = COURSES[activeCourse] || COURSES.caesar;
+    document.title = `${course.pageTitle} — Gallicantus Classics`;
+    $root.replaceChildren(el("div", { class: "loading" }, `Loading ${course.pageTitle}…`));
+    fetch(course.file)
       .then((res) => {
-        if (!res.ok) throw new Error("Could not load " + file);
+        if (!res.ok) throw new Error("Could not load " + course.file);
         return res.json();
       })
-      .then(start)
+      .then((data) => start(data, course))
       .catch((err) => {
         $root.replaceChildren(
           el("div", { class: "error" }, text("The workbook data did not load."), el("pre", null, String(err))),
@@ -148,7 +209,7 @@
 
   loadCourse();
 
-  function start(data) {
+  function start(data, course) {
     const storage = typeof localStorage !== "undefined" ? localStorage : null;
     let progress = E.readStore(data, storage) || E.emptyProgress(data);
     let storageOn = E.writeStore(data, progress, storage);
@@ -770,10 +831,12 @@
       return section({
         heading: "Contents",
         children: [
-          callout(
-            "Prototype · Harper & Burgess (1888)",
-            "Lessons I–XV cover Chapters 1–3 of Julius Caesar’s De Bello Gallico (the Geography of Gaul & Orgetorix’s Conspiracy) using the inductive method of Harper & Burgess’s An Inductive Latin Method (1888, public domain).",
+          segmented(
+            Object.values(COURSES).map((c) => ({ value: c.id, label: c.tabLabel })),
+            course.id,
+            switchCourse,
           ),
+          callout(course.lead, course.blurb),
           readyDone > 0 ? status("success", `${readyDone} of ${freeIds.length} lessons complete.`) : null,
           el("div", { class: "toc-list" }, ...items),
         ],
@@ -1149,9 +1212,7 @@
                 ),
             properties(recordRows),
             passedEver && key === String(data.johnLessons.length)
-              ? data.lang === "latin"
-                ? callout("Unit 1 complete!", "You’ve finished Lessons I–X (the Prologue of John) in Latin.")
-                : callout("All 50 lessons complete!", "You’ve finished the entire Gospel of John Greek Workbook.")
+              ? callout(course.doneLead, course.doneBody)
               : null,
             wrap(
               canGoNext
@@ -1381,8 +1442,8 @@
 
       const pageTitle =
         view === "lesson"
-          ? `Caesar · Lesson ${progress.lessonId}`
-          : "Reading Caesar";
+          ? `${course.shortTitle} · Lesson ${progress.lessonId}`
+          : course.pageTitle;
 
       $root.replaceChildren(
         el(

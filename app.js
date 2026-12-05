@@ -95,7 +95,10 @@
     const nav = $("#drawerNav");
     nav.innerHTML = `
       <a class="drawer-link" href="#/">Home &amp; Library</a>
-      <a class="drawer-link" href="workbook/">Workbook · Reading Caesar</a>
+      <div class="drawer-sec">Inductive Workbooks</div>
+      <a class="drawer-link" href="workbook/?course=caesar"><span>Reading Caesar</span><small>Lat · 15</small></a>
+      <a class="drawer-link" href="workbook/?course=xenophon"><span>Reading Xenophon</span><small>Gk · 10</small></a>
+      <a class="drawer-link" href="workbook/?course=didache"><span>Reading the Didache</span><small>Gk · 8</small></a>
       <div class="drawer-sec">Classical &amp; Ecclesiastical Texts</div>
       ${state.catalog.map((w) => `<a class="drawer-link" href="#/read/${w.id}/${w.chapters[0]}"><span>${w.title}</span><small>${w.lang === "latin" ? "Lat" : "Gk"}</small></a>`).join("")}
       <div class="drawer-sec">Info</div>
@@ -119,14 +122,36 @@
         <p class="hero-sub">Classical &amp; Ecclesiastical Greek and Latin — tap any word for meaning, grammar, etymology, and forms.</p>
       </section>
 
-      <div class="sec-h">Inductive Workbook</div>
-      <section class="wb-callout">
-        <div>
-          <h3>Reading Caesar · Harper &amp; Burgess (1888)</h3>
-          <p>Learn Classical Latin inductively from the opening chapters of Julius Caesar’s <em>De Bello Gallico</em> — exact 4-tab flow (Lesson · Forms · Words · Practice) with tap-a-word text and tile exercises.</p>
-        </div>
-        <a class="btn primary" href="workbook/">Open Caesar Workbook →</a>
-      </section>
+      <div class="sec-h">Inductive Workbooks</div>
+      <div class="shelf-grid">
+        <article class="work-card">
+          <div class="work-era">Classical Latin · 15 Lessons</div>
+          <h2 class="work-title">Reading Caesar</h2>
+          <p class="work-author">Harper &amp; Burgess (1888)</p>
+          <p class="work-blurb">Learn Classical Latin inductively from <em>De Bello Gallico</em> I.1–3 (Geography of Gaul &amp; Orgetorix’s Conspiracy).</p>
+          <div class="work-actions">
+            <a class="btn primary" href="workbook/?course=caesar">Open Workbook →</a>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="work-era">Attic Greek · 10 Lessons</div>
+          <h2 class="work-title">Reading Xenophon</h2>
+          <p class="work-author">Harper &amp; Waters (1888)</p>
+          <p class="work-blurb">Learn Classical Attic Greek inductively from <em>Anabasis</em> I.1 (Darius, Artaxerxes, and Cyrus’s secret preparations).</p>
+          <div class="work-actions">
+            <a class="btn primary" href="workbook/?course=xenophon">Open Workbook →</a>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="work-era">Early Christian Greek · 8 Lessons</div>
+          <h2 class="work-title">Reading the Didache</h2>
+          <p class="work-author">Inductive Koine Method</p>
+          <p class="work-blurb">Bridge from New Testament Greek to the Church Fathers through the Two Ways, Baptism, the Lord’s Prayer, and the Eucharist.</p>
+          <div class="work-actions">
+            <a class="btn primary" href="workbook/?course=didache">Open Workbook →</a>
+          </div>
+        </article>
+      </div>
 
       <div class="sec-h">Starter Library</div>
       <div class="shelf-grid">
@@ -138,7 +163,7 @@
             <p class="work-blurb">${w.blurb}</p>
             <div class="work-actions">
               <a class="btn primary" href="#/read/${w.id}/${w.chapters[0]}">Read Ch. 1</a>
-              ${w.workbook ? `<a class="btn ghost" href="workbook/">Workbook</a>` : ""}
+              ${w.workbook ? `<a class="btn ghost" href="workbook/?course=${w.workbook}">Workbook</a>` : ""}
             </div>
           </article>
         `).join("")}
@@ -161,7 +186,7 @@
         <ul>
           <li><strong>Julius Caesar, <em>De Bello Gallico</em> (Book I) &amp; Xenophon, <em>Anabasis</em> (Book I):</strong> Perseus Digital Library (CC BY-SA 4.0) with public-domain English translations.</li>
           <li><strong>The <em>Didache</em>:</strong> Open Greek and Latin / First1KGreek (CC BY-SA 4.0).</li>
-          <li><strong>Latin Workbook:</strong> Based on William Rainey Harper &amp; Isaac Bronson Burgess, <em>An Inductive Latin Method</em> (1888, public domain).</li>
+          <li><strong>Inductive Workbooks:</strong> Based on William Rainey Harper &amp; Isaac Bronson Burgess, <em>An Inductive Latin Method</em> (1888) and William Rainey Harper &amp; William E. Waters, <em>An Inductive Greek Method</em> (1888, public domain).</li>
           <li><strong>Dictionaries &amp; Etymologies:</strong> Lewis &amp; Short, Whitaker’s Words, LSJ, Abbott-Smith, Dodson, and Wiktionary via kaikki.org (CC BY-SA 4.0).</li>
           <li><strong>Font:</strong> Gentium Plus (SIL Open Font License 1.1).</li>
         </ul>
@@ -339,7 +364,7 @@
   }
 
   window.addEventListener("hashchange", route);
-  getJSON("data/catalog.json").then((cat) => {
+  getJSON("data/catalog.json?v=4").then((cat) => {
     state.catalog = cat;
     renderDrawer();
     route();

@@ -77,7 +77,8 @@
       9,
       10
     ],
-    "blurb": "The march of the Ten Thousand up-country — the classic Attic prose gateway."
+    "blurb": "The march of the Ten Thousand up-country — paired with Harper & Waters’s Inductive Greek Workbook.",
+    "workbook": "xenophon"
   },
   {
     "id": "plato-apol",
@@ -124,6 +125,7 @@
       15,
       16
     ],
-    "blurb": "The earliest surviving Christian church manual — a natural bridge from New Testament Koine to the Church Fathers."
+    "blurb": "The earliest surviving Christian church manual — paired with an inductive Early Christian Greek Workbook.",
+    "workbook": "didache"
   }
 ]

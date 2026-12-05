@@ -1,0 +1,2747 @@
+{
+  "version": 1,
+  "lang": "greek",
+  "langLabel": "Greek",
+  "storageKey": "gc-wb-didache-unit1",
+  "title": "Reading the Didache · Early Christian Greek",
+  "summary": "Lessons I–VIII covering Chapters 1–9 of the Didache (The Two Ways, Baptism, the Lord’s Prayer, and the Eucharist).",
+  "lessonSteps": 1,
+  "eimiSteps": 0,
+  "lessonQuiz": [],
+  "eimiQuiz": [],
+  "johnLessons": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "unitMap": [
+    {
+      "lesson": "I",
+      "verses": "Didache 1:1",
+      "about": "Ὁδοὶ δύο εἰσί — the Two Ways, feminine 2nd declension ἡ ὁδός",
+      "status": "Ready"
+    },
+    {
+      "lesson": "II",
+      "verses": "Didache 1:2",
+      "about": "ἀγαπήσεις τὸν θεόν — commanding future, Golden Rule, μὴ ποίει",
+      "status": "Ready"
+    },
+    {
+      "lesson": "III",
+      "verses": "Didache 2:1–2",
+      "about": "Δευτέρα ἐντολή — the Commandments in Koine future, οὐ / οὐκ",
+      "status": "Ready"
+    },
+    {
+      "lesson": "IV",
+      "verses": "Didache 3:1–2",
+      "about": "Τέκνον μου, φεῦγε — active vs. middle imperatives, postpositive γάρ",
+      "status": "Ready"
+    },
+    {
+      "lesson": "V",
+      "verses": "Didache 4:1–2",
+      "about": "νυκτὸς καὶ ἡμέρας — genitive of time, μνησθήσῃ + genitive",
+      "status": "Ready"
+    },
+    {
+      "lesson": "VI",
+      "verses": "Didache 6:1–2",
+      "about": "ὅλον τὸν ζυγὸν τοῦ κυρίου — warning μή + subjunctive, future of εἰμί",
+      "status": "Ready"
+    },
+    {
+      "lesson": "VII",
+      "verses": "Didache 7:1 & 8:2",
+      "about": "Baptism in living water & the Lord’s Prayer — 3rd-person imperatives (-θήτω)",
+      "status": "Ready"
+    },
+    {
+      "lesson": "VIII",
+      "verses": "Didache 9:1–2",
+      "about": "Εὐχαριστοῦμέν σοι — Eucharistic prayer, doxology & Review",
+      "status": "Ready"
+    }
+  ],
+  "standingCharts": [],
+  "standingChartTables": {},
+  "glossParse": {},
+  "lessons": {
+    "1": {
+      "id": "1",
+      "title": "Ὁδοὶ δύο εἰσί “There are two ways”",
+      "verses": "Didache 1:1",
+      "passages": [
+        {
+          "ref": "Didache 1:1",
+          "tokens": [
+            {
+              "word": "Ὁδοὶ",
+              "gloss": "ways (nom. pl. fem.!)",
+              "after": " "
+            },
+            {
+              "word": "δύο",
+              "gloss": "two",
+              "after": " "
+            },
+            {
+              "word": "εἰσί",
+              "gloss": "there are (3rd pl. of εἰμί)",
+              "after": ", "
+            },
+            {
+              "word": "μία",
+              "gloss": "one (fem. sg.)",
+              "after": " "
+            },
+            {
+              "word": "τῆς",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "ζωῆς",
+              "gloss": "life (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "μία",
+              "gloss": "one (fem. sg.)",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "θανάτου",
+              "gloss": "death (gen. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "διαφορὰ",
+              "gloss": "difference (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "πολλὴ",
+              "gloss": "great / much (fem. sg.)",
+              "after": " "
+            },
+            {
+              "word": "μεταξὺ",
+              "gloss": "between (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "τῶν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "δύο",
+              "gloss": "two",
+              "after": " "
+            },
+            {
+              "word": "ὁδῶν",
+              "gloss": "ways (gen. pl.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ὁδός, -οῦ (ἡ)",
+          "way, road, path (2nd decl. feminine!)"
+        ],
+        [
+          "εἰσί(ν)",
+          "they are, there are (3rd pl. of εἰμί)"
+        ],
+        [
+          "εἷς, μία, ἕν",
+          "one (μία = feminine)"
+        ],
+        [
+          "ζωή, -ῆς (ἡ)",
+          "life"
+        ],
+        [
+          "θάνατος, -ου (ὁ)",
+          "death"
+        ],
+        [
+          "διαφορά, -ᾶς (ἡ)",
+          "difference"
+        ],
+        [
+          "πολύς, πολλή, πολύ",
+          "much, great, many"
+        ],
+        [
+          "μεταξύ (+ gen.)",
+          "between, among"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "hodos_fem2",
+          "label": "Feminine Second Declension (ἡ ὁδός, “the way”)",
+          "columns": [
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Nom. ἡ ὁδός",
+              "αἱ ὁδοί (Ὁδοὶ δύο)"
+            ],
+            [
+              "Gen. τῆς ὁδοῦ",
+              "τῶν ὁδῶν (τῶν δύο ὁδῶν)"
+            ],
+            [
+              "Dat. τῇ ὁδῷ",
+              "ταῖς ὁδοῖς"
+            ],
+            [
+              "Acc. τὴν ὁδόν",
+              "τὰς ὁδούς"
+            ]
+          ],
+          "note": "Although ὁδός has 2nd-declension (-ος) endings, its gender is FEMININE — so it takes ἡ, αἱ, μία, and αὕτη!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Second-Declension Feminine Noun (ἡ ὁδός)",
+          "rule": "Most -ος nouns are masculine, but ἡ ὁδός (“way”) is feminine — which is why the Didache uses feminine μία (“one [way]”) and αὕτη (“this [way]”)."
+        },
+        {
+          "title": "The Genitive of Description (μία τῆς ζωῆς καὶ μία τοῦ θανάτου)",
+          "rule": "“One of life and one of death” — the famous opening of the Jewish-Christian “Two Ways” catechism (echoing Deut 30:15 & Matt 7:13–14)."
+        }
+      ],
+      "practiceTitle": "Didache 1:1",
+      "practice": [
+        {
+          "id": "d1_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ὁδοὶ δύο εἰσί, μία τῆς ζωῆς καὶ μία τοῦ θανάτου.",
+          "prompt": "Translate into English:",
+          "options": [
+            "There are two ways, one of life and one of death.",
+            "This is the way of life and truth.",
+            "Flee from the way of death.",
+            "There is no difference between the two ways."
+          ],
+          "answer": "There are two ways, one of life and one of death.",
+          "yes": "Yes. Ὁδοὶ δύο εἰσί, μία τῆς ζωῆς καὶ μία τοῦ θανάτου. = There are two ways, one of life and one of death.",
+          "no": "Check the Greek: Ὁδοὶ δύο εἰσί, μία τῆς ζωῆς καὶ μία τοῦ θανάτου. = There are two ways, one of life and one of death."
+        },
+        {
+          "id": "d1_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "διαφορὰ δὲ πολλὴ μεταξὺ τῶν δύο ὁδῶν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And there is a great difference between the two ways.",
+            "And the way of life is this.",
+            "And the two ways lead to life.",
+            "And there are two commandments of the teaching."
+          ],
+          "answer": "And there is a great difference between the two ways.",
+          "yes": "Yes. διαφορὰ δὲ πολλὴ μεταξὺ τῶν δύο ὁδῶν. = And there is a great difference between the two ways.",
+          "no": "Check the Greek: διαφορὰ δὲ πολλὴ μεταξὺ τῶν δύο ὁδῶν. = And there is a great difference between the two ways."
+        },
+        {
+          "id": "d1_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“There are two ways.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ὁδοὶ",
+            "δύο",
+            "εἰσί"
+          ],
+          "target": [
+            "ὁδοὶ",
+            "δύο",
+            "εἰσί"
+          ],
+          "yes": "Yes. Ὁδοὶ δύο εἰσί.",
+          "no": "Order: Ὁδοὶ δύο εἰσί.",
+          "clauses": [
+            [
+              [
+                "ὁδοὶ",
+                "δύο"
+              ],
+              [
+                "εἰσί"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "d1_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“One of life and one of death.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "μία",
+            "τῆς",
+            "ζωῆς",
+            "καὶ",
+            "μία",
+            "τοῦ",
+            "θανάτου"
+          ],
+          "target": [
+            "μία",
+            "τῆς",
+            "ζωῆς",
+            "καὶ",
+            "μία",
+            "τοῦ",
+            "θανάτου"
+          ],
+          "yes": "Yes. μία τῆς ζωῆς καὶ μία τοῦ θανάτου.",
+          "no": "Order: μία τῆς ζωῆς καὶ μία τοῦ θανάτου.",
+          "clauses": [
+            [
+              [
+                "μία",
+                "τῆς",
+                "ζωῆς"
+              ],
+              [
+                "καὶ"
+              ],
+              [
+                "μία",
+                "τοῦ",
+                "θανάτου"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "2": {
+      "id": "2",
+      "title": "ἀγαπήσεις τὸν θεόν (The Way of Life)",
+      "verses": "Didache 1:2",
+      "passages": [
+        {
+          "ref": "Didache 1:2",
+          "tokens": [
+            {
+              "word": "Ἡ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "μὲν",
+              "gloss": "on one hand",
+              "after": " "
+            },
+            {
+              "word": "οὖν",
+              "gloss": "therefore",
+              "after": " "
+            },
+            {
+              "word": "ὁδὸς",
+              "gloss": "way",
+              "after": " "
+            },
+            {
+              "word": "τῆς",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "ζωῆς",
+              "gloss": "life",
+              "after": " "
+            },
+            {
+              "word": "ἐστιν",
+              "gloss": "is",
+              "after": " "
+            },
+            {
+              "word": "αὕτη",
+              "gloss": "this (fem. sg.)",
+              "after": ": "
+            },
+            {
+              "word": "πρῶτον",
+              "gloss": "first",
+              "after": " "
+            },
+            {
+              "word": "ἀγαπήσεις",
+              "gloss": "you shall love (2nd sg. fut.)",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "θεὸν",
+              "gloss": "God (acc.)",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the [one]",
+              "after": " "
+            },
+            {
+              "word": "ποιήσαντά",
+              "gloss": "having made (aor. part. acc.)",
+              "after": " "
+            },
+            {
+              "word": "σε",
+              "gloss": "you (acc.)",
+              "after": ", "
+            },
+            {
+              "word": "δεύτερον",
+              "gloss": "second",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "πλησίον",
+              "gloss": "neighbor (adv. as noun)",
+              "after": " "
+            },
+            {
+              "word": "σου",
+              "gloss": "of you, your",
+              "after": " "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "as",
+              "after": " "
+            },
+            {
+              "word": "σεαυτόν",
+              "gloss": "yourself (acc. refl.)",
+              "after": "· "
+            },
+            {
+              "word": "πάντα",
+              "gloss": "all things",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ὅσα",
+              "gloss": "as many as",
+              "after": " "
+            },
+            {
+              "word": "ἐὰν",
+              "gloss": "ever (+ subj.)",
+              "after": " "
+            },
+            {
+              "word": "θελήσῃς",
+              "gloss": "you may wish (aor. subj.)",
+              "after": " "
+            },
+            {
+              "word": "μὴ",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "γίνεσθαί",
+              "gloss": "to happen (pres. inf.)",
+              "after": " "
+            },
+            {
+              "word": "σοι",
+              "gloss": "to you (dat.)",
+              "after": ", "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "also",
+              "after": " "
+            },
+            {
+              "word": "σὺ",
+              "gloss": "you",
+              "after": " "
+            },
+            {
+              "word": "ἄλλῳ",
+              "gloss": "to another (dat.)",
+              "after": " "
+            },
+            {
+              "word": "μὴ",
+              "gloss": "do not",
+              "after": " "
+            },
+            {
+              "word": "ποίει",
+              "gloss": "do! (pres. imp.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "πρῶτον / δεύτερον",
+          "first / second"
+        ],
+        [
+          "ἀγαπάω (ἀγαπήσεις)",
+          "to love (ἀγαπήσεις = you shall love)"
+        ],
+        [
+          "ποιέω (ποιήσαντα / ποίει)",
+          "to make, do"
+        ],
+        [
+          "ὁ πλησίον",
+          "neighbor (lit. “the one near”)"
+        ],
+        [
+          "σεαυτόν",
+          "yourself (reflexive pronoun)"
+        ],
+        [
+          "ὅσος, -η, -ον",
+          "as many as, whatever"
+        ],
+        [
+          "θέλω (θελήσῃς)",
+          "to wish, will"
+        ],
+        [
+          "ἄλλος, -η, -ο",
+          "other, another"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "imperatival_future",
+          "label": "The Biblical “Commanding Future” (2nd sg. -σεις)",
+          "columns": [
+            "Form in Didache 1–2",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "ἀγαπήσεις (ἀγαπάω)",
+              "you shall love!"
+            ],
+            [
+              "οὐ φονεύσεις (φονεύω)",
+              "you shall not murder!"
+            ],
+            [
+              "οὐ κλέψεις (κλέπτω)",
+              "you shall not steal!"
+            ],
+            [
+              "τιμήσεις (τιμάω)",
+              "you shall honor!"
+            ]
+          ],
+          "note": "Borrowed from the Septuagint’s translation of the Hebrew Commandments: 2nd sg. future indicative expresses solemn moral law."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Commanding Future (ἀγαπήσεις τὸν θεόν)",
+          "rule": "Just like the Septuagint and Gospels, the Didache uses the 2nd sg. future (-σεις) for commandments: “First, you shall love God who made you.”"
+        },
+        {
+          "title": "Substantive Aorist Participle (τὸν ποιήσαντά σε)",
+          "rule": "Article + participle = “the one who …”: τὸν θεὸν τὸν ποιήσαντά σε = “God, the one who made you.”"
+        },
+        {
+          "title": "Present Imperative Prohibition (μὴ ποίει)",
+          "rule": "μή + present imperative forbids a general habit: καὶ σὺ ἄλλῳ μὴ ποίει (“do not do to another either” — the Golden Rule in negative form!)."
+        }
+      ],
+      "practiceTitle": "Didache 1:2",
+      "practice": [
+        {
+          "id": "d2_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "πρῶτον ἀγαπήσεις τὸν θεὸν τὸν ποιήσαντά σε.",
+          "prompt": "Translate into English:",
+          "options": [
+            "First, you shall love God who made you.",
+            "Second, love your neighbor as yourself.",
+            "This is the way of life.",
+            "Honor the Lord day and night."
+          ],
+          "answer": "First, you shall love God who made you.",
+          "yes": "Yes. πρῶτον ἀγαπήσεις τὸν θεὸν τὸν ποιήσαντά σε. = First, you shall love God who made you.",
+          "no": "Check the Greek: πρῶτον ἀγαπήσεις τὸν θεὸν τὸν ποιήσαντά σε. = First, you shall love God who made you."
+        },
+        {
+          "id": "d2_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "δεύτερον τὸν πλησίον σου ὡς σεαυτόν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Second, your neighbor as yourself.",
+            "And do not do to another.",
+            "First, love God who made you.",
+            "Flee from every evil thing."
+          ],
+          "answer": "Second, your neighbor as yourself.",
+          "yes": "Yes. δεύτερον τὸν πλησίον σου ὡς σεαυτόν. = Second, your neighbor as yourself.",
+          "no": "Check the Greek: δεύτερον τὸν πλησίον σου ὡς σεαυτόν. = Second, your neighbor as yourself."
+        },
+        {
+          "id": "d2_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“The way of life is this.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἡ",
+            "ὁδὸς",
+            "τῆς",
+            "ζωῆς",
+            "ἐστιν",
+            "αὕτη"
+          ],
+          "target": [
+            "ἡ",
+            "ὁδὸς",
+            "τῆς",
+            "ζωῆς",
+            "ἐστιν",
+            "αὕτη"
+          ],
+          "yes": "Yes. ἡ ὁδὸς τῆς ζωῆς ἐστιν αὕτη.",
+          "no": "Order: ἡ ὁδὸς τῆς ζωῆς ἐστιν αὕτη.",
+          "clauses": [
+            [
+              [
+                "ἡ",
+                "ὁδὸς",
+                "τῆς",
+                "ζωῆς"
+              ],
+              [
+                "ἐστιν"
+              ],
+              [
+                "αὕτη"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "d2_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“You shall love God.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἀγαπήσεις",
+            "τὸν",
+            "θεὸν"
+          ],
+          "target": [
+            "ἀγαπήσεις",
+            "τὸν",
+            "θεὸν"
+          ],
+          "yes": "Yes. ἀγαπήσεις τὸν θεὸν.",
+          "no": "Order: ἀγαπήσεις τὸν θεὸν.",
+          "clauses": [
+            [
+              [
+                "ἀγαπήσεις"
+              ],
+              [
+                "τὸν",
+                "θεὸν"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "3": {
+      "id": "3",
+      "title": "Δευτέρα ἐντολὴ τῆς διδαχῆς",
+      "verses": "Didache 2:1–2",
+      "passages": [
+        {
+          "ref": "Didache 2:1–2",
+          "tokens": [
+            {
+              "word": "Δευτέρα",
+              "gloss": "second (fem. sg.)",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ἐντολὴ",
+              "gloss": "commandment (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "τῆς",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "διδαχῆς",
+              "gloss": "teaching / Didache (gen. sg.)",
+              "after": ": "
+            },
+            {
+              "word": "οὐ",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "φονεύσεις",
+              "gloss": "you shall murder (fut.)",
+              "after": ", "
+            },
+            {
+              "word": "οὐ",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "μοιχεύσεις",
+              "gloss": "you shall commit adultery (fut.)",
+              "after": ", "
+            },
+            {
+              "word": "οὐ",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "πορνεύσεις",
+              "gloss": "you shall commit fornication (fut.)",
+              "after": ", "
+            },
+            {
+              "word": "οὐ",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "κλέψεις",
+              "gloss": "you shall steal (fut.)",
+              "after": ", "
+            },
+            {
+              "word": "οὐ",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "φονεύσεις",
+              "gloss": "you shall kill",
+              "after": " "
+            },
+            {
+              "word": "τέκνον",
+              "gloss": "a child (acc. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "ἐν",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "φθορᾷ",
+              "gloss": "corruption / abortion (dat. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "οὐκ",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "ἐπιθυμήσεις",
+              "gloss": "you shall covet (fut.)",
+              "after": " "
+            },
+            {
+              "word": "τὰ",
+              "gloss": "the things",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "of your",
+              "after": " "
+            },
+            {
+              "word": "πλησίον",
+              "gloss": "neighbor",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ἐντολή, -ῆς (ἡ)",
+          "commandment, precept"
+        ],
+        [
+          "διδαχή, -ῆς (ἡ)",
+          "teaching, instruction (the book’s title!)"
+        ],
+        [
+          "φονεύω",
+          "to murder, kill"
+        ],
+        [
+          "μοιχεύω",
+          "to commit adultery"
+        ],
+        [
+          "κλέπτω (κλέψεις)",
+          "to steal"
+        ],
+        [
+          "τέκνον, -ου (τό)",
+          "child"
+        ],
+        [
+          "ἐπιθυμέω",
+          "to desire, covet"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "future_sigma",
+          "label": "Future Tense Stem Changes Before -σ-",
+          "columns": [
+            "Present",
+            "Future (2nd sg.)",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "φονεύ-ω",
+              "φονεύ-σεις",
+              "regular: add -σ-"
+            ],
+            [
+              "κλέπτ-ω",
+              "κλέψεις (πτ + σ → ψ)",
+              "labial + σ = ψ"
+            ],
+            [
+              "ἐπιθυμέ-ω",
+              "ἐπιθυμή-σεις",
+              "contract ε lengthens to η"
+            ]
+          ],
+          "note": "One tiny verse teaches all three Greek future-tense stem rules!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Why It’s Called “The Didache” (διδαχή)",
+          "rule": "διδαχή simply means “teaching” — the full ancient title is Διδαχὴ κυρίου διὰ τῶν δώδεκα ἀποστόλων (“The Teaching of the Lord through the Twelve Apostles”)."
+        },
+        {
+          "title": "οὐ vs. οὐκ Before a Vowel",
+          "rule": "οὐ φονεύσεις (before a consonant), οὐκ ἐπιθυμήσεις (adds -κ before a smooth-breathing vowel!)."
+        }
+      ],
+      "practiceTitle": "Didache 2:1–2",
+      "practice": [
+        {
+          "id": "d3_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Δευτέρα δὲ ἐντολὴ τῆς διδαχῆς.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And the second commandment of the teaching.",
+            "This is the way of life.",
+            "First, you shall love God.",
+            "Do not stray from this teaching."
+          ],
+          "answer": "And the second commandment of the teaching.",
+          "yes": "Yes. Δευτέρα δὲ ἐντολὴ τῆς διδαχῆς. = And the second commandment of the teaching.",
+          "no": "Check the Greek: Δευτέρα δὲ ἐντολὴ τῆς διδαχῆς. = And the second commandment of the teaching."
+        },
+        {
+          "id": "d3_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "οὐ φονεύσεις, οὐ μοιχεύσεις, οὐ κλέψεις.",
+          "prompt": "Translate into English:",
+          "options": [
+            "You shall not murder, you shall not commit adultery, you shall not steal.",
+            "You shall love God and your neighbor.",
+            "You shall not covet your neighbor’s goods.",
+            "Flee from every evil thing."
+          ],
+          "answer": "You shall not murder, you shall not commit adultery, you shall not steal.",
+          "yes": "Yes. οὐ φονεύσεις, οὐ μοιχεύσεις, οὐ κλέψεις. = You shall not murder, you shall not commit adultery, you shall not steal.",
+          "no": "Check the Greek: οὐ φονεύσεις, οὐ μοιχεύσεις, οὐ κλέψεις. = You shall not murder, you shall not commit adultery, you shall not steal."
+        },
+        {
+          "id": "d3_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“You shall not murder, you shall not steal.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "οὐ",
+            "φονεύσεις",
+            "οὐ",
+            "κλέψεις"
+          ],
+          "target": [
+            "οὐ",
+            "φονεύσεις",
+            "οὐ",
+            "κλέψεις"
+          ],
+          "yes": "Yes. οὐ φονεύσεις οὐ κλέψεις.",
+          "no": "Order: οὐ φονεύσεις οὐ κλέψεις.",
+          "clauses": [
+            [
+              [
+                "οὐ",
+                "φονεύσεις"
+              ],
+              [
+                "οὐ",
+                "κλέψεις"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "4": {
+      "id": "4",
+      "title": "Τέκνον μου, φεῦγε ἀπὸ παντὸς πονηροῦ",
+      "verses": "Didache 3:1–2",
+      "passages": [
+        {
+          "ref": "Didache 3:1–2",
+          "tokens": [
+            {
+              "word": "Τέκνον",
+              "gloss": "child (voc. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "μου",
+              "gloss": "my (gen.)",
+              "after": ", "
+            },
+            {
+              "word": "φεῦγε",
+              "gloss": "flee! (pres. imp. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ἀπὸ",
+              "gloss": "from (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "παντὸς",
+              "gloss": "every (gen. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "πονηροῦ",
+              "gloss": "evil [thing] (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ἀπὸ",
+              "gloss": "from",
+              "after": " "
+            },
+            {
+              "word": "παντὸς",
+              "gloss": "every",
+              "after": " "
+            },
+            {
+              "word": "ὁμοίου",
+              "gloss": "like [thing]",
+              "after": " "
+            },
+            {
+              "word": "αὐτοῦ",
+              "gloss": "of it",
+              "after": ". "
+            },
+            {
+              "word": "μὴ",
+              "gloss": "do not",
+              "after": " "
+            },
+            {
+              "word": "γίνου",
+              "gloss": "become! (pres. mid. imp.)",
+              "after": " "
+            },
+            {
+              "word": "ὀργίλος",
+              "gloss": "prone to anger (nom. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ὁδηγεῖ",
+              "gloss": "leads (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "γὰρ",
+              "gloss": "for (postpositive)",
+              "after": " "
+            },
+            {
+              "word": "ἡ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ὀργὴ",
+              "gloss": "anger (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "πρὸς",
+              "gloss": "to / toward (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "φόνον",
+              "gloss": "murder (acc. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "φεύγω (φεῦγε)",
+          "to flee, run away from"
+        ],
+        [
+          "πονηρός, -ά, -όν",
+          "evil, wicked"
+        ],
+        [
+          "ὅμοιος, -α, -ον",
+          "like, similar to"
+        ],
+        [
+          "ὀργίλος, -η, -ον",
+          "prone to anger, hot-tempered"
+        ],
+        [
+          "ὁδηγέω",
+          "to lead, guide (lit. lead on a way)"
+        ],
+        [
+          "ὀργή, -ῆς (ἡ)",
+          "anger, wrath"
+        ],
+        [
+          "φόνος, -ου (ὁ)",
+          "murder, slaughter"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "imp_act_mid",
+          "label": "Present Imperative: Active (-ε) vs. Middle (-ου)",
+          "columns": [
+            "Form in Didache 3",
+            "Voice & Meaning"
+          ],
+          "rows": [
+            [
+              "φεῦγ-ε (φεύγω)",
+              "Active — flee!"
+            ],
+            [
+              "μὴ γίν-ου (γίνομαι)",
+              "Middle/Deponent — do not become!"
+            ]
+          ],
+          "note": "In Koine Greek, active 2nd sg. present imperative ends in -ε; middle/deponent ends in -ου (just like ἔρχου “come!” in John 1:46)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Postpositive γάρ (“for”)",
+          "rule": "γάρ never stands first in a Greek clause — it sits in second place: ὁδηγεῖ γὰρ ἡ ὀργὴ πρὸς τὸν φόνον (“for anger leads to murder”)."
+        },
+        {
+          "title": "Word-Building: ὁδηγέω (ὁδός + ἄγω)",
+          "rule": "Notice how Didache connects back to Chapter 1’s ὁδός (“way”): ὁδηγέω = “lead along a way.”"
+        }
+      ],
+      "practiceTitle": "Didache 3:1–2",
+      "practice": [
+        {
+          "id": "d4_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Τέκνον μου, φεῦγε ἀπὸ παντὸς πονηροῦ.",
+          "prompt": "Translate into English:",
+          "options": [
+            "My child, flee from every evil thing.",
+            "My child, remember the one who speaks the word of God.",
+            "Do not become prone to anger.",
+            "For anger leads to murder."
+          ],
+          "answer": "My child, flee from every evil thing.",
+          "yes": "Yes. Τέκνον μου, φεῦγε ἀπὸ παντὸς πονηροῦ. = My child, flee from every evil thing.",
+          "no": "Check the Greek: Τέκνον μου, φεῦγε ἀπὸ παντὸς πονηροῦ. = My child, flee from every evil thing."
+        },
+        {
+          "id": "d4_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "μὴ γίνου ὀργίλος, ὁδηγεῖ γὰρ ἡ ὀργὴ πρὸς τὸν φόνον.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Do not become prone to anger, for anger leads to murder.",
+            "Do not murder, for murder is evil.",
+            "Flee from every evil thing and everything like it.",
+            "Seek daily the faces of the saints."
+          ],
+          "answer": "Do not become prone to anger, for anger leads to murder.",
+          "yes": "Yes. μὴ γίνου ὀργίλος, ὁδηγεῖ γὰρ ἡ ὀργὴ πρὸς τὸν φόνον. = Do not become prone to anger, for anger leads to murder.",
+          "no": "Check the Greek: μὴ γίνου ὀργίλος, ὁδηγεῖ γὰρ ἡ ὀργὴ πρὸς τὸν φόνον. = Do not become prone to anger, for anger leads to murder."
+        },
+        {
+          "id": "d4_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“My child, flee from every evil thing.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "τέκνον",
+            "μου",
+            "φεῦγε",
+            "ἀπὸ",
+            "παντὸς",
+            "πονηροῦ"
+          ],
+          "target": [
+            "τέκνον",
+            "μου",
+            "φεῦγε",
+            "ἀπὸ",
+            "παντὸς",
+            "πονηροῦ"
+          ],
+          "yes": "Yes. Τέκνον μου φεῦγε ἀπὸ παντὸς πονηροῦ.",
+          "no": "Order: Τέκνον μου φεῦγε ἀπὸ παντὸς πονηροῦ.",
+          "clauses": [
+            [
+              [
+                "τέκνον",
+                "μου"
+              ],
+              [
+                "φεῦγε"
+              ],
+              [
+                "ἀπὸ",
+                "παντὸς",
+                "πονηροῦ"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "d4_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“For anger leads to murder.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ὁδηγεῖ",
+            "γὰρ",
+            "ἡ",
+            "ὀργὴ",
+            "πρὸς",
+            "τὸν",
+            "φόνον"
+          ],
+          "target": [
+            "ὁδηγεῖ",
+            "γὰρ",
+            "ἡ",
+            "ὀργὴ",
+            "πρὸς",
+            "τὸν",
+            "φόνον"
+          ],
+          "yes": "Yes. ὁδηγεῖ γὰρ ἡ ὀργὴ πρὸς τὸν φόνον.",
+          "no": "Order: ὁδηγεῖ γὰρ ἡ ὀργὴ πρὸς τὸν φόνον.",
+          "clauses": [
+            [
+              [
+                "ὁδηγεῖ",
+                "γὰρ"
+              ],
+              [
+                "ἡ",
+                "ὀργὴ"
+              ],
+              [
+                "πρὸς",
+                "τὸν",
+                "φόνον"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "5": {
+      "id": "5",
+      "title": "τοῦ λαλοῦντος τὸν λόγον τοῦ θεοῦ",
+      "verses": "Didache 4:1–2",
+      "passages": [
+        {
+          "ref": "Didache 4:1–2",
+          "tokens": [
+            {
+              "word": "Τέκνον",
+              "gloss": "child",
+              "after": " "
+            },
+            {
+              "word": "μου",
+              "gloss": "my",
+              "after": ", "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "the [one] (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "λαλοῦντός",
+              "gloss": "speaking (pres. part. gen.)",
+              "after": " "
+            },
+            {
+              "word": "σοι",
+              "gloss": "to you (dat.)",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "λόγον",
+              "gloss": "word (acc.)",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "of",
+              "after": " "
+            },
+            {
+              "word": "θεοῦ",
+              "gloss": "God (gen.)",
+              "after": " "
+            },
+            {
+              "word": "μνησθήσῃ",
+              "gloss": "you shall remember (2nd sg. fut. pass. + gen.)",
+              "after": " "
+            },
+            {
+              "word": "νυκτὸς",
+              "gloss": "by night (gen. of time)",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ἡμέρας",
+              "gloss": "by day (gen. of time)",
+              "after": ", "
+            },
+            {
+              "word": "τιμήσεις",
+              "gloss": "you shall honor (fut.)",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "αὐτὸν",
+              "gloss": "him",
+              "after": " "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "as",
+              "after": " "
+            },
+            {
+              "word": "κύριον",
+              "gloss": "the Lord (acc.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "λαλέω (λαλοῦντος)",
+          "to speak, talk"
+        ],
+        [
+          "μιμνῄσκομαι (μνησθήσῃ + gen.)",
+          "to remember"
+        ],
+        [
+          "νύξ, νυκτός (ἡ)",
+          "night (νυκτός = by night)"
+        ],
+        [
+          "ἡμέρα, -ας (ἡ)",
+          "day (ἡμέρας = by day)"
+        ],
+        [
+          "τιμάω (τιμήσεις)",
+          "to honor, value"
+        ],
+        [
+          "κύριος, -ου (ὁ)",
+          "Lord, master"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "gen_time",
+          "label": "Genitive of Time Within Which (νυκτὸς καὶ ἡμέρας)",
+          "columns": [
+            "Case",
+            "Time Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Genitive",
+              "time within which / by …",
+              "νυκτὸς καὶ ἡμέρας (by night and by day)"
+            ],
+            [
+              "Dative",
+              "point of time (on / at)",
+              "δευτέρᾳ σαββάτων (on Monday, Did. 8:1)"
+            ],
+            [
+              "Accusative",
+              "duration of time (for)",
+              "καθʼ ἡμέραν (daily, Did. 4:2)"
+            ]
+          ],
+          "note": "Exact Greek counterpart to Latin’s Ablative of Time When vs. Accusative of Duration!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Verbs of Remembering Take the Genitive (μνησθήσῃ)",
+          "rule": "τοῦ λαλοῦντός σοι … μνησθήσῃ = “you shall remember the one who speaks to you.”"
+        },
+        {
+          "title": "Genitive of Time (νυκτὸς καὶ ἡμέρας)",
+          "rule": "Bare genitive νυκτὸς καὶ ἡμέρας means “by night and by day.”"
+        }
+      ],
+      "practiceTitle": "Didache 4:1–2",
+      "practice": [
+        {
+          "id": "d5_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "τοῦ λαλοῦντός σοι τὸν λόγον τοῦ θεοῦ μνησθήσῃ νυκτὸς καὶ ἡμέρας.",
+          "prompt": "Translate into English:",
+          "options": [
+            "You shall remember night and day the one who speaks to you the word of God.",
+            "Honor the Lord who made heaven and earth.",
+            "Seek daily the faces of the saints.",
+            "Do not stray from the word of God."
+          ],
+          "answer": "You shall remember night and day the one who speaks to you the word of God.",
+          "yes": "Yes. τοῦ λαλοῦντός σοι τὸν λόγον τοῦ θεοῦ μνησθήσῃ νυκτὸς καὶ ἡμέρας. = You shall remember night and day the one who speaks to you the word of God.",
+          "no": "Check the Greek: τοῦ λαλοῦντός σοι τὸν λόγον τοῦ θεοῦ μνησθήσῃ νυκτὸς καὶ ἡμέρας. = You shall remember night and day the one who speaks to you the word of God."
+        },
+        {
+          "id": "d5_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "τιμήσεις δὲ αὐτὸν ὡς κύριον.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And you shall honor him as the Lord.",
+            "And you shall love him as yourself.",
+            "And remember him night and day.",
+            "For where the lordship is spoken, there is the Lord."
+          ],
+          "answer": "And you shall honor him as the Lord.",
+          "yes": "Yes. τιμήσεις δὲ αὐτὸν ὡς κύριον. = And you shall honor him as the Lord.",
+          "no": "Check the Greek: τιμήσεις δὲ αὐτὸν ὡς κύριον. = And you shall honor him as the Lord."
+        },
+        {
+          "id": "d5_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“And you shall honor him as the Lord.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "τιμήσεις",
+            "δὲ",
+            "αὐτὸν",
+            "ὡς",
+            "κύριον"
+          ],
+          "target": [
+            "τιμήσεις",
+            "δὲ",
+            "αὐτὸν",
+            "ὡς",
+            "κύριον"
+          ],
+          "yes": "Yes. τιμήσεις δὲ αὐτὸν ὡς κύριον.",
+          "no": "Order: τιμήσεις δὲ αὐτὸν ὡς κύριον.",
+          "clauses": [
+            [
+              [
+                "τιμήσεις",
+                "δὲ"
+              ],
+              [
+                "αὐτὸν"
+              ],
+              [
+                "ὡς",
+                "κύριον"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "6": {
+      "id": "6",
+      "title": "ὅλον τὸν ζυγὸν τοῦ κυρίου",
+      "verses": "Didache 6:1–2",
+      "passages": [
+        {
+          "ref": "Didache 6:1–2",
+          "tokens": [
+            {
+              "word": "Ὅρα",
+              "gloss": "see to it! (pres. imp.)",
+              "after": ", "
+            },
+            {
+              "word": "μή",
+              "gloss": "lest / that not (+ subj.)",
+              "after": " "
+            },
+            {
+              "word": "τίς",
+              "gloss": "anyone (indef. pron.)",
+              "after": " "
+            },
+            {
+              "word": "σε",
+              "gloss": "you",
+              "after": " "
+            },
+            {
+              "word": "πλανήσῃ",
+              "gloss": "lead astray (aor. subj.)",
+              "after": " "
+            },
+            {
+              "word": "ἀπὸ",
+              "gloss": "from",
+              "after": " "
+            },
+            {
+              "word": "ταύτης",
+              "gloss": "this (gen. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "τῆς",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ὁδοῦ",
+              "gloss": "way",
+              "after": " "
+            },
+            {
+              "word": "τῆς",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "διδαχῆς",
+              "gloss": "teaching",
+              "after": ". "
+            },
+            {
+              "word": "εἰ",
+              "gloss": "if",
+              "after": " "
+            },
+            {
+              "word": "μὲν",
+              "gloss": "on one hand",
+              "after": " "
+            },
+            {
+              "word": "γὰρ",
+              "gloss": "for",
+              "after": " "
+            },
+            {
+              "word": "δύνασαι",
+              "gloss": "you are able (2nd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "βαστάσαι",
+              "gloss": "to bear (aor. inf.)",
+              "after": " "
+            },
+            {
+              "word": "ὅλον",
+              "gloss": "the whole",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ζυγὸν",
+              "gloss": "yoke (acc.)",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "κυρίου",
+              "gloss": "Lord",
+              "after": ", "
+            },
+            {
+              "word": "τέλειος",
+              "gloss": "perfect / complete",
+              "after": " "
+            },
+            {
+              "word": "ἔσῃ",
+              "gloss": "you will be (2nd sg. fut. of εἰμί)",
+              "after": "· "
+            },
+            {
+              "word": "εἰ",
+              "gloss": "if",
+              "after": " "
+            },
+            {
+              "word": "δʼ",
+              "gloss": "but",
+              "after": " "
+            },
+            {
+              "word": "οὐ",
+              "gloss": "not",
+              "after": " "
+            },
+            {
+              "word": "δύνασαι",
+              "gloss": "you are able",
+              "after": ", "
+            },
+            {
+              "word": "ὃ",
+              "gloss": "what",
+              "after": " "
+            },
+            {
+              "word": "δύνῃ",
+              "gloss": "you can",
+              "after": ", "
+            },
+            {
+              "word": "τοῦτο",
+              "gloss": "this",
+              "after": " "
+            },
+            {
+              "word": "ποίει",
+              "gloss": "do!",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ὁράω (ὅρα)",
+          "to see, beware, see to it"
+        ],
+        [
+          "πλανάω (πλανήσῃ)",
+          "to lead astray, deceive (cf. English “planet”)"
+        ],
+        [
+          "δύναμαι (δύνασαι)",
+          "to be able, can"
+        ],
+        [
+          "βαστάζω (βαστάσαι)",
+          "to bear, carry"
+        ],
+        [
+          "ὅλος, -η, -ον",
+          "whole, entire"
+        ],
+        [
+          "ζυγός, -οῦ (ὁ)",
+          "yoke"
+        ],
+        [
+          "τέλειος, -α, -ον",
+          "perfect, complete, mature"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "future_eimi",
+          "label": "Future of εἰμί (“will be”)",
+          "columns": [
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "ἔσομαι — I will be",
+              "ἐσόμεθα — we will be"
+            ],
+            [
+              "ἔσῃ — you will be (Did. 6:2)",
+              "ἔσεσθε — you (pl.) will be"
+            ],
+            [
+              "ἔσται — he/she/it will be",
+              "ἔσονται — they will be"
+            ]
+          ],
+          "note": "Notice εἰμί takes middle-voice endings in the future (ἔσομαι, ἔσῃ, ἔσται)!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Warning Clause: Ὅρα, μή + Aorist Subjunctive",
+          "rule": "Ὅρα, μή τίς σε πλανήσῃ = “See that no one leads you astray” (exact same idiom as Matt 24:4, Βλέπετε μή τις ὑμᾶς πλανήσῃ!)."
+        },
+        {
+          "title": "Pastoral Realism (ὃ δύνῃ, τοῦτο ποίει)",
+          "rule": "“If you can bear the whole yoke of the Lord, you will be perfect; but if you cannot, do what you can.”"
+        }
+      ],
+      "practiceTitle": "Didache 6:1–2",
+      "practice": [
+        {
+          "id": "d6_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ὅρα, μή τίς σε πλανήσῃ ἀπὸ ταύτης τῆς ὁδοῦ τῆς διδαχῆς.",
+          "prompt": "Translate into English:",
+          "options": [
+            "See that no one leads you astray from this way of the teaching.",
+            "Flee from every evil thing and everything like it.",
+            "This is the second commandment of the teaching.",
+            "Remember the one who teaches you."
+          ],
+          "answer": "See that no one leads you astray from this way of the teaching.",
+          "yes": "Yes. Ὅρα, μή τίς σε πλανήσῃ ἀπὸ ταύτης τῆς ὁδοῦ τῆς διδαχῆς. = See that no one leads you astray from this way of the teaching.",
+          "no": "Check the Greek: Ὅρα, μή τίς σε πλανήσῃ ἀπὸ ταύτης τῆς ὁδοῦ τῆς διδαχῆς. = See that no one leads you astray from this way of the teaching."
+        },
+        {
+          "id": "d6_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "εἰ μὲν γὰρ δύνασαι βαστάσαι ὅλον τὸν ζυγὸν τοῦ κυρίου, τέλειος ἔσῃ.",
+          "prompt": "Translate into English:",
+          "options": [
+            "For if you are able to bear the whole yoke of the Lord, you will be perfect.",
+            "If you are not able, do what you can.",
+            "Bear one another’s burdens in the Lord.",
+            "The yoke of the Lord is easy and light."
+          ],
+          "answer": "For if you are able to bear the whole yoke of the Lord, you will be perfect.",
+          "yes": "Yes. εἰ μὲν γὰρ δύνασαι βαστάσαι ὅλον τὸν ζυγὸν τοῦ κυρίου, τέλειος ἔσῃ. = For if you are able to bear the whole yoke of the Lord, you will be perfect.",
+          "no": "Check the Greek: εἰ μὲν γὰρ δύνασαι βαστάσαι ὅλον τὸν ζυγὸν τοῦ κυρίου, τέλειος ἔσῃ. = For if you are able to bear the whole yoke of the Lord, you will be perfect."
+        },
+        {
+          "id": "d6_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Do what you can.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ὃ",
+            "δύνῃ",
+            "τοῦτο",
+            "ποίει"
+          ],
+          "target": [
+            "ὃ",
+            "δύνῃ",
+            "τοῦτο",
+            "ποίει"
+          ],
+          "yes": "Yes. ὃ δύνῃ τοῦτο ποίει.",
+          "no": "Order: ὃ δύνῃ τοῦτο ποίει.",
+          "clauses": [
+            [
+              [
+                "ὃ",
+                "δύνῃ"
+              ],
+              [
+                "τοῦτο",
+                "ποίει"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "7": {
+      "id": "7",
+      "title": "Βάπτισμα & Πάτερ ἡμῶν",
+      "verses": "Didache 7:1 & 8:2",
+      "passages": [
+        {
+          "ref": "Didache 7:1",
+          "tokens": [
+            {
+              "word": "Περὶ",
+              "gloss": "concerning (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "now",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "βαπτίσματος",
+              "gloss": "baptism (gen. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "οὕτω",
+              "gloss": "thus / in this way",
+              "after": " "
+            },
+            {
+              "word": "βαπτίσατε",
+              "gloss": "baptize! (aor. pl. imp.)",
+              "after": "· "
+            },
+            {
+              "word": "βαπτίσατε",
+              "gloss": "baptize!",
+              "after": " "
+            },
+            {
+              "word": "εἰς",
+              "gloss": "into",
+              "after": " "
+            },
+            {
+              "word": "τὸ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ὄνομα",
+              "gloss": "name",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "πατρὸς",
+              "gloss": "Father",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "υἱοῦ",
+              "gloss": "Son",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "ἁγίου",
+              "gloss": "Holy",
+              "after": " "
+            },
+            {
+              "word": "πνεύματος",
+              "gloss": "Spirit",
+              "after": " "
+            },
+            {
+              "word": "ἐν",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "ὕδατι",
+              "gloss": "water (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ζῶντι",
+              "gloss": "living / running (pres. part. dat.)",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "Didache 8:2",
+          "tokens": [
+            {
+              "word": "Πάτερ",
+              "gloss": "Father (voc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ἡμῶν",
+              "gloss": "our",
+              "after": " "
+            },
+            {
+              "word": "ὁ",
+              "gloss": "the [one]",
+              "after": " "
+            },
+            {
+              "word": "ἐν",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "τῷ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "οὐρανῷ",
+              "gloss": "heaven (dat. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ἁγιασθήτω",
+              "gloss": "hallowed be! (3rd sg. aor. pass. imp.)",
+              "after": " "
+            },
+            {
+              "word": "τὸ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ὄνομά",
+              "gloss": "name",
+              "after": " "
+            },
+            {
+              "word": "σου",
+              "gloss": "of you, your",
+              "after": ", "
+            },
+            {
+              "word": "ἐλθέτω",
+              "gloss": "let come! (3rd sg. aor. imp.)",
+              "after": " "
+            },
+            {
+              "word": "ἡ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "βασιλεία",
+              "gloss": "kingdom",
+              "after": " "
+            },
+            {
+              "word": "σου",
+              "gloss": "your",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "περί (+ gen.)",
+          "concerning, about"
+        ],
+        [
+          "βάπτισμα, -ατος (τό)",
+          "baptism"
+        ],
+        [
+          "βαπτίζω (βαπτίσατε)",
+          "to baptize"
+        ],
+        [
+          "ὕδωρ, ὕδατος (τό)",
+          "water (ἐν ὕδατι ζῶντι = in living/running water)"
+        ],
+        [
+          "οὐρανός, -οῦ (ὁ)",
+          "heaven, sky"
+        ],
+        [
+          "ἁγιάζω (ἁγιασθήτω)",
+          "to make holy, hallow"
+        ],
+        [
+          "βασιλεία, -ας (ἡ)",
+          "kingdom, reign"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "imp_3rd_sg",
+          "label": "3rd-Person Imperatives (“Let it be …”)",
+          "columns": [
+            "Form in Didache 8:2",
+            "Voice & Meaning"
+          ],
+          "rows": [
+            [
+              "ἁγιασ-θήτω (ἁγιάζω)",
+              "Aor. Passive — let [your name] be hallowed!"
+            ],
+            [
+              "ἐλθ-έτω (ἔρχομαι)",
+              "2nd Aor. Active — let [your kingdom] come!"
+            ],
+            [
+              "γενη-θήτω (γίνομαι)",
+              "Aor. Passive — let [your will] be done!"
+            ]
+          ],
+          "note": "Spot -τω / -θήτω at the end of a verb — that’s Greek’s 3rd-person imperative (“let X happen / be done”)!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "“Living Water” (ἐν ὕδατι ζῶντι)",
+          "rule": "In ancient Greek and Hebrew, ὕδωρ ζῶν (“living water”) means fresh, flowing water (a stream or spring) as opposed to standing cistern water."
+        },
+        {
+          "title": "The Lord’s Prayer in the Didache (Did. 8:2)",
+          "rule": "The Didache preserves one of the earliest witnesses to the Lord’s Prayer outside the Gospels, using 3rd-person imperatives in -τω / -θήτω (ἁγιασθήτω, ἐλθέτω)."
+        }
+      ],
+      "practiceTitle": "Didache 7:1 & 8:2",
+      "practice": [
+        {
+          "id": "d7_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "βαπτίσατε εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος ἐν ὕδατι ζῶντι.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Baptize into the name of the Father and of the Son and of the Holy Spirit in living water.",
+            "Do not fast with the hypocrites, but pray in this way.",
+            "Concerning the Eucharist, give thanks in this way.",
+            "If you do not have living water, baptize in other water."
+          ],
+          "answer": "Baptize into the name of the Father and of the Son and of the Holy Spirit in living water.",
+          "yes": "Yes. βαπτίσατε εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος ἐν ὕδατι ζῶντι. = Baptize into the name of the Father and of the Son and of the Holy Spirit in living water.",
+          "no": "Check the Greek: βαπτίσατε εἰς τὸ ὄνομα τοῦ πατρὸς καὶ τοῦ υἱοῦ καὶ τοῦ ἁγίου πνεύματος ἐν ὕδατι ζῶντι. = Baptize into the name of the Father and of the Son and of the Holy Spirit in living water."
+        },
+        {
+          "id": "d7_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Πάτερ ἡμῶν ὁ ἐν τῷ οὐρανῷ, ἁγιασθήτω τὸ ὄνομά σου, ἐλθέτω ἡ βασιλεία σου.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Our Father who art in heaven, hallowed be thy name, thy kingdom come.",
+            "We give thanks to thee, our Father, for the holy vine of David.",
+            "Baptize into the name of the Father and the Son.",
+            "To thee be the glory forever."
+          ],
+          "answer": "Our Father who art in heaven, hallowed be thy name, thy kingdom come.",
+          "yes": "Yes. Πάτερ ἡμῶν ὁ ἐν τῷ οὐρανῷ, ἁγιασθήτω τὸ ὄνομά σου, ἐλθέτω ἡ βασιλεία σου. = Our Father who art in heaven, hallowed be thy name, thy kingdom come.",
+          "no": "Check the Greek: Πάτερ ἡμῶν ὁ ἐν τῷ οὐρανῷ, ἁγιασθήτω τὸ ὄνομά σου, ἐλθέτω ἡ βασιλεία σου. = Our Father who art in heaven, hallowed be thy name, thy kingdom come."
+        },
+        {
+          "id": "d7_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Hallowed be your name.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἁγιασθήτω",
+            "τὸ",
+            "ὄνομά",
+            "σου"
+          ],
+          "target": [
+            "ἁγιασθήτω",
+            "τὸ",
+            "ὄνομά",
+            "σου"
+          ],
+          "yes": "Yes. ἁγιασθήτω τὸ ὄνομά σου.",
+          "no": "Order: ἁγιασθήτω τὸ ὄνομά σου.",
+          "clauses": [
+            [
+              [
+                "ἁγιασθήτω"
+              ],
+              [
+                "τὸ",
+                "ὄνομά",
+                "σου"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "d7_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Your kingdom come.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐλθέτω",
+            "ἡ",
+            "βασιλεία",
+            "σου"
+          ],
+          "target": [
+            "ἐλθέτω",
+            "ἡ",
+            "βασιλεία",
+            "σου"
+          ],
+          "yes": "Yes. ἐλθέτω ἡ βασιλεία σου.",
+          "no": "Order: ἐλθέτω ἡ βασιλεία σου.",
+          "clauses": [
+            [
+              [
+                "ἐλθέτω"
+              ],
+              [
+                "ἡ",
+                "βασιλεία",
+                "σου"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "8": {
+      "id": "8",
+      "title": "Εὐχαριστοῦμέν σοι & Review",
+      "verses": "Didache 9:1–2 · Review",
+      "passages": [
+        {
+          "ref": "Didache 9:1–2",
+          "tokens": [
+            {
+              "word": "Περὶ",
+              "gloss": "concerning",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "now",
+              "after": " "
+            },
+            {
+              "word": "τῆς",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "εὐχαριστίας",
+              "gloss": "Eucharist / thanksgiving (gen. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "οὕτως",
+              "gloss": "thus",
+              "after": " "
+            },
+            {
+              "word": "εὐχαριστήσατε",
+              "gloss": "give thanks! (aor. pl. imp.)",
+              "after": "· "
+            },
+            {
+              "word": "Εὐχαριστοῦμέν",
+              "gloss": "we give thanks (1st pl. pres.)",
+              "after": " "
+            },
+            {
+              "word": "σοι",
+              "gloss": "to you (dat.)",
+              "after": ", "
+            },
+            {
+              "word": "πάτερ",
+              "gloss": "Father (voc.)",
+              "after": " "
+            },
+            {
+              "word": "ἡμῶν",
+              "gloss": "our",
+              "after": ", "
+            },
+            {
+              "word": "ὑπὲρ",
+              "gloss": "for, on behalf of (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "τῆς",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ἁγίας",
+              "gloss": "holy",
+              "after": " "
+            },
+            {
+              "word": "ἀμπέλου",
+              "gloss": "vine (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Δαυεὶδ",
+              "gloss": "of David",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "παιδός",
+              "gloss": "servant / child (gen.)",
+              "after": " "
+            },
+            {
+              "word": "σου",
+              "gloss": "your",
+              "after": ", "
+            },
+            {
+              "word": "ἧς",
+              "gloss": "which (gen.)",
+              "after": " "
+            },
+            {
+              "word": "ἐγνώρισας",
+              "gloss": "you made known (2nd sg. aor.)",
+              "after": " "
+            },
+            {
+              "word": "ἡμῖν",
+              "gloss": "to us (dat.)",
+              "after": " "
+            },
+            {
+              "word": "διὰ",
+              "gloss": "through (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "Ἰησοῦ",
+              "gloss": "Jesus",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "παιδός",
+              "gloss": "servant / child",
+              "after": " "
+            },
+            {
+              "word": "σου",
+              "gloss": "your",
+              "after": "· "
+            },
+            {
+              "word": "σοὶ",
+              "gloss": "to you (dat.)",
+              "after": " "
+            },
+            {
+              "word": "ἡ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "δόξα",
+              "gloss": "glory",
+              "after": " "
+            },
+            {
+              "word": "εἰς",
+              "gloss": "unto",
+              "after": " "
+            },
+            {
+              "word": "τοὺς",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "αἰῶνας",
+              "gloss": "ages / forever (acc. pl.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ὁδός, -οῦ (ἡ)",
+          "way, road, path (2nd decl. feminine!)"
+        ],
+        [
+          "εἰσί(ν)",
+          "they are, there are (3rd pl. of εἰμί)"
+        ],
+        [
+          "εἷς, μία, ἕν",
+          "one (μία = feminine)"
+        ],
+        [
+          "ζωή, -ῆς (ἡ)",
+          "life"
+        ],
+        [
+          "θάνατος, -ου (ὁ)",
+          "death"
+        ],
+        [
+          "διαφορά, -ᾶς (ἡ)",
+          "difference"
+        ],
+        [
+          "πολύς, πολλή, πολύ",
+          "much, great, many"
+        ],
+        [
+          "μεταξύ (+ gen.)",
+          "between, among"
+        ],
+        [
+          "πρῶτον / δεύτερον",
+          "first / second"
+        ],
+        [
+          "ἀγαπάω (ἀγαπήσεις)",
+          "to love (ἀγαπήσεις = you shall love)"
+        ],
+        [
+          "ποιέω (ποιήσαντα / ποίει)",
+          "to make, do"
+        ],
+        [
+          "ὁ πλησίον",
+          "neighbor (lit. “the one near”)"
+        ],
+        [
+          "σεαυτόν",
+          "yourself (reflexive pronoun)"
+        ],
+        [
+          "ὅσος, -η, -ον",
+          "as many as, whatever"
+        ],
+        [
+          "θέλω (θελήσῃς)",
+          "to wish, will"
+        ],
+        [
+          "ἄλλος, -η, -ο",
+          "other, another"
+        ],
+        [
+          "ἐντολή, -ῆς (ἡ)",
+          "commandment, precept"
+        ],
+        [
+          "διδαχή, -ῆς (ἡ)",
+          "teaching, instruction (the book’s title!)"
+        ],
+        [
+          "φονεύω",
+          "to murder, kill"
+        ],
+        [
+          "μοιχεύω",
+          "to commit adultery"
+        ],
+        [
+          "κλέπτω (κλέψεις)",
+          "to steal"
+        ],
+        [
+          "τέκνον, -ου (τό)",
+          "child"
+        ],
+        [
+          "ἐπιθυμέω",
+          "to desire, covet"
+        ],
+        [
+          "φεύγω (φεῦγε)",
+          "to flee, run away from"
+        ],
+        [
+          "πονηρός, -ά, -όν",
+          "evil, wicked"
+        ],
+        [
+          "ὅμοιος, -α, -ον",
+          "like, similar to"
+        ],
+        [
+          "ὀργίλος, -η, -ον",
+          "prone to anger, hot-tempered"
+        ],
+        [
+          "ὁδηγέω",
+          "to lead, guide (lit. lead on a way)"
+        ],
+        [
+          "ὀργή, -ῆς (ἡ)",
+          "anger, wrath"
+        ],
+        [
+          "φόνος, -ου (ὁ)",
+          "murder, slaughter"
+        ],
+        [
+          "λαλέω (λαλοῦντος)",
+          "to speak, talk"
+        ],
+        [
+          "μιμνῄσκομαι (μνησθήσῃ + gen.)",
+          "to remember"
+        ],
+        [
+          "νύξ, νυκτός (ἡ)",
+          "night (νυκτός = by night)"
+        ],
+        [
+          "ἡμέρα, -ας (ἡ)",
+          "day (ἡμέρας = by day)"
+        ],
+        [
+          "τιμάω (τιμήσεις)",
+          "to honor, value"
+        ],
+        [
+          "κύριος, -ου (ὁ)",
+          "Lord, master"
+        ],
+        [
+          "ὁράω (ὅρα)",
+          "to see, beware, see to it"
+        ],
+        [
+          "πλανάω (πλανήσῃ)",
+          "to lead astray, deceive (cf. English “planet”)"
+        ],
+        [
+          "δύναμαι (δύνασαι)",
+          "to be able, can"
+        ],
+        [
+          "βαστάζω (βαστάσαι)",
+          "to bear, carry"
+        ],
+        [
+          "ὅλος, -η, -ον",
+          "whole, entire"
+        ],
+        [
+          "ζυγός, -οῦ (ὁ)",
+          "yoke"
+        ],
+        [
+          "τέλειος, -α, -ον",
+          "perfect, complete, mature"
+        ],
+        [
+          "περί (+ gen.)",
+          "concerning, about"
+        ],
+        [
+          "βάπτισμα, -ατος (τό)",
+          "baptism"
+        ],
+        [
+          "βαπτίζω (βαπτίσατε)",
+          "to baptize"
+        ],
+        [
+          "ὕδωρ, ὕδατος (τό)",
+          "water (ἐν ὕδατι ζῶντι = in living/running water)"
+        ],
+        [
+          "οὐρανός, -οῦ (ὁ)",
+          "heaven, sky"
+        ],
+        [
+          "ἁγιάζω (ἁγιασθήτω)",
+          "to make holy, hallow"
+        ],
+        [
+          "βασιλεία, -ας (ἡ)",
+          "kingdom, reign"
+        ],
+        [
+          "εὐχαριστία, -ας (ἡ)",
+          "thanksgiving, Eucharist"
+        ],
+        [
+          "εὐχαριστέω (+ dat.)",
+          "to give thanks"
+        ],
+        [
+          "ὑπέρ (+ gen.)",
+          "for, on behalf of"
+        ],
+        [
+          "ἄμπελος, -ου (ἡ)",
+          "vine (another 2nd-decl. feminine!)"
+        ],
+        [
+          "γνωρίζω (ἐγνώρισας)",
+          "to make known, reveal"
+        ],
+        [
+          "δόξα, -ης (ἡ)",
+          "glory"
+        ],
+        [
+          "εἰς τοὺς αἰῶνας",
+          "unto the ages, forever"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "didache_summary",
+          "label": "Didache Ch. 1–9 Grammar Highlights",
+          "columns": [
+            "Pattern",
+            "Example from the Didache"
+          ],
+          "rows": [
+            [
+              "2nd-decl. Feminine (-ος)",
+              "ἡ ὁδός (way) · ἡ ἄμπελος (vine)"
+            ],
+            [
+              "Commanding Future (-σεις)",
+              "ἀγαπήσεις · οὐ φονεύσεις · οὐ κλέψεις"
+            ],
+            [
+              "Imperatives (2nd & 3rd pers.)",
+              "φεῦγε · μὴ γίνου · βαπτίσατε · ἁγιασθήτω"
+            ],
+            [
+              "Doxology (verbless clause)",
+              "σοὶ ἡ δόξα εἰς τοὺς αἰῶνας"
+            ]
+          ],
+          "note": "Continue reading Chapters 10–16 of the Didache in the main Classics Reader!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Another Feminine 2nd-Declension Noun (τῆς ἁγίας ἀμπέλου)",
+          "rule": "Just like ἡ ὁδός in Lesson 1, ἡ ἄμπελος (“vine”) has -ος endings but feminine gender — taking τῆς ἁγίας!"
+        },
+        {
+          "title": "Doxology Without a Verb (σοὶ ἡ δόξα εἰς τοὺς αἰῶνας)",
+          "rule": "Greek liturgical doxologies omit the verb “be”: “To you [be] the glory unto the ages (forever).”"
+        }
+      ],
+      "practiceTitle": "Didache 9 & Review",
+      "practice": [
+        {
+          "id": "d8_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Εὐχαριστοῦμέν σοι, πάτερ ἡμῶν, ὑπὲρ τῆς ἁγίας ἀμπέλου Δαυεὶδ τοῦ παιδός σου.",
+          "prompt": "Translate into English:",
+          "options": [
+            "We give thanks to you, our Father, for the holy vine of David your servant.",
+            "Our Father who art in heaven, hallowed be your name.",
+            "Baptize into the name of the Father and the Son.",
+            "There are two ways, one of life and one of death."
+          ],
+          "answer": "We give thanks to you, our Father, for the holy vine of David your servant.",
+          "yes": "Yes. Εὐχαριστοῦμέν σοι, πάτερ ἡμῶν, ὑπὲρ τῆς ἁγίας ἀμπέλου Δαυεὶδ τοῦ παιδός σου. = We give thanks to you, our Father, for the holy vine of David your servant.",
+          "no": "Check the Greek: Εὐχαριστοῦμέν σοι, πάτερ ἡμῶν, ὑπὲρ τῆς ἁγίας ἀμπέλου Δαυεὶδ τοῦ παιδός σου. = We give thanks to you, our Father, for the holy vine of David your servant."
+        },
+        {
+          "id": "d8_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "σοὶ ἡ δόξα εἰς τοὺς αἰῶνας.",
+          "prompt": "Translate into English:",
+          "options": [
+            "To you be the glory forever.",
+            "Your kingdom come.",
+            "Flee from every evil thing.",
+            "You shall love God who made you."
+          ],
+          "answer": "To you be the glory forever.",
+          "yes": "Yes. σοὶ ἡ δόξα εἰς τοὺς αἰῶνας. = To you be the glory forever.",
+          "no": "Check the Greek: σοὶ ἡ δόξα εἰς τοὺς αἰῶνας. = To you be the glory forever."
+        },
+        {
+          "id": "d8_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“We give thanks to you, our Father.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "εὐχαριστοῦμέν",
+            "σοι",
+            "πάτερ",
+            "ἡμῶν"
+          ],
+          "target": [
+            "εὐχαριστοῦμέν",
+            "σοι",
+            "πάτερ",
+            "ἡμῶν"
+          ],
+          "yes": "Yes. Εὐχαριστοῦμέν σοι πάτερ ἡμῶν.",
+          "no": "Order: Εὐχαριστοῦμέν σοι πάτερ ἡμῶν.",
+          "clauses": [
+            [
+              [
+                "εὐχαριστοῦμέν",
+                "σοι"
+              ],
+              [
+                "πάτερ",
+                "ἡμῶν"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "d8_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“To you be the glory forever.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "σοὶ",
+            "ἡ",
+            "δόξα",
+            "εἰς",
+            "τοὺς",
+            "αἰῶνας"
+          ],
+          "target": [
+            "σοὶ",
+            "ἡ",
+            "δόξα",
+            "εἰς",
+            "τοὺς",
+            "αἰῶνας"
+          ],
+          "yes": "Yes. σοὶ ἡ δόξα εἰς τοὺς αἰῶνας.",
+          "no": "Order: σοὶ ἡ δόξα εἰς τοὺς αἰῶνας.",
+          "clauses": [
+            [
+              [
+                "σοὶ"
+              ],
+              [
+                "ἡ",
+                "δόξα"
+              ],
+              [
+                "εἰς",
+                "τοὺς",
+                "αἰῶνας"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "eimi": null,
+  "sources": {
+    "text": "Early Christian Greek text from Open Greek and Latin / First1KGreek (CC BY-SA 4.0). Built as a bridge from New Testament Koine into the Apostolic Fathers.",
+    "links": [
+      {
+        "title": "Open Greek and Latin — First1KGreek (Didache)",
+        "href": "https://github.com/OpenGreekAndLatin/First1KGreek",
+        "site": "GitHub"
+      }
+    ]
+  }
+}

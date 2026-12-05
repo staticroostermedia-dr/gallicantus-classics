@@ -1,0 +1,3196 @@
+{
+  "version": 1,
+  "lang": "greek",
+  "langLabel": "Greek",
+  "storageKey": "gc-wb-xenophon-unit1",
+  "title": "Reading Xenophon · Harper & Waters (1888)",
+  "summary": "Lessons I–X covering Chapter 1 of Xenophon’s Anabasis (Attic Greek).",
+  "lessonSteps": 1,
+  "eimiSteps": 0,
+  "lessonQuiz": [],
+  "eimiQuiz": [],
+  "johnLessons": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "unitMap": [
+    {
+      "lesson": "I",
+      "verses": "Anab. I.1.1a",
+      "about": "Δαρείου … γίγνονται παῖδες δύο — historical present, μέν…δέ, comparatives",
+      "status": "Ready"
+    },
+    {
+      "lesson": "II",
+      "verses": "Anab. I.1.1b",
+      "about": "τὼ παῖδε ἀμφοτέρω — the Attic Dual, imperfect augments, παρεῖναι",
+      "status": "Ready"
+    },
+    {
+      "lesson": "III",
+      "verses": "Anab. I.1.2a",
+      "about": "παρὼν ἐτύγχανε — τυγχάνω + participle, middle μεταπέμπεται",
+      "status": "Ready"
+    },
+    {
+      "lesson": "IV",
+      "verses": "Anab. I.1.2b",
+      "about": "ἀναβαίνει ὁ Κῦρος — title word ἀναβαίνω, aorist part. λαβών, ὡς φίλον",
+      "status": "Ready"
+    },
+    {
+      "lesson": "V",
+      "verses": "Anab. I.1.3",
+      "about": "ὡς ἐπιβουλεύοι — Attic Optative in indirect discourse, ὡς ἀποκτενῶν",
+      "status": "Ready"
+    },
+    {
+      "lesson": "VI",
+      "verses": "Anab. I.1.4",
+      "about": "βουλεύεται ὅπως … βασιλεύσει — effort clauses, Attic ἤν + subj., aor. pass. part.",
+      "status": "Ready"
+    },
+    {
+      "lesson": "VII",
+      "verses": "Anab. I.1.5",
+      "about": "ὥστε φίλους εἶναι — result clause ὥστε + inf., βασιλεύς (the Great King)",
+      "status": "Ready"
+    },
+    {
+      "lesson": "VIII",
+      "verses": "Anab. I.1.6",
+      "about": "ὅτι ἀπαρασκευότατον λάβοι — ὡς/ὅτι + superlative, purpose ὅπως + optative",
+      "status": "Ready"
+    },
+    {
+      "lesson": "IX",
+      "verses": "Anab. I.1.7–9",
+      "about": "τοὺς μὲν … τοὺς δέ — Clearchus, -μι verb δίδωσιν, 10,000 darics",
+      "status": "Ready"
+    },
+    {
+      "lesson": "X",
+      "verses": "Anab. I.1.1–11",
+      "about": "Review of Anabasis Chapter 1 (Attic vs. Koine Toolkit)",
+      "status": "Ready"
+    }
+  ],
+  "standingCharts": [],
+  "standingChartTables": {},
+  "glossParse": {},
+  "lessons": {
+    "1": {
+      "id": "1",
+      "title": "γίγνονται παῖδες δύο",
+      "verses": "Anab. I.1.1a",
+      "passages": [
+        {
+          "ref": "Anab. I.1.1a",
+          "tokens": [
+            {
+              "word": "Δαρείου",
+              "gloss": "of Darius (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Παρυσάτιδος",
+              "gloss": "of Parysatis (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "γίγνονται",
+              "gloss": "are born (3rd pl. hist. pres. dep.)",
+              "after": " "
+            },
+            {
+              "word": "παῖδες",
+              "gloss": "sons / children (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "δύο",
+              "gloss": "two",
+              "after": ", "
+            },
+            {
+              "word": "πρεσβύτερος",
+              "gloss": "the elder (comp. adj.)",
+              "after": " "
+            },
+            {
+              "word": "μὲν",
+              "gloss": "on the one hand",
+              "after": " "
+            },
+            {
+              "word": "Ἀρταξέρξης",
+              "gloss": "Artaxerxes",
+              "after": ", "
+            },
+            {
+              "word": "νεώτερος",
+              "gloss": "the younger (comp. adj.)",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "on the other hand / and",
+              "after": " "
+            },
+            {
+              "word": "Κῦρος",
+              "gloss": "Cyrus",
+              "after": "·"
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "Δαρεῖος, -ου (ὁ)",
+          "Darius (King of Persia)"
+        ],
+        [
+          "Παρύσατις, -ιδος (ἡ)",
+          "Parysatis (Queen of Persia)"
+        ],
+        [
+          "γίγνομαι (Attic for γίνομαι)",
+          "to be born, become (γίγνονται = are born)"
+        ],
+        [
+          "παῖς, παιδός (ὁ/ἡ)",
+          "child, son, boy"
+        ],
+        [
+          "δύο",
+          "two"
+        ],
+        [
+          "πρεσβύτερος, -α, -ον",
+          "elder, older"
+        ],
+        [
+          "μὲν … δέ",
+          "on the one hand … on the other (balance particles)"
+        ],
+        [
+          "νεώτερος, -α, -ον",
+          "younger"
+        ],
+        [
+          "Κῦρος, -ου (ὁ)",
+          "Cyrus"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "attic_comp",
+          "label": "Comparatives in -τερος & Attic γίγνομαι",
+          "columns": [
+            "Positive",
+            "Comparative (-τερος)"
+          ],
+          "rows": [
+            [
+              "πρέσβυς (old)",
+              "πρεσβύ-τερος — older / elder"
+            ],
+            [
+              "νέος (young)",
+              "νεώ-τερος — younger"
+            ]
+          ],
+          "note": "Harper & Waters Lesson I. Notice Attic γίγνομαι keeps the second γ (later Koine in the NT simplifies it to γίνομαι)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Historical Present (γίγνονται = “were born”)",
+          "rule": "Xenophon opens his narrative vividly in the present tense: Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο (“To Darius and Parysatis are born two sons”)."
+        },
+        {
+          "title": "The Greek Balance Pair μέν … δέ",
+          "rule": "μέν signals that a contrasting δέ is coming: πρεσβύτερος μὲν Ἀρταξέρξης, νεώτερος δὲ Κῦρος (“the elder Artaxerxes, the younger Cyrus”)."
+        },
+        {
+          "title": "Genitive of Parentage (Δαρείου καὶ Παρυσάτιδος)",
+          "rule": "Greek uses the bare genitive with γίγνομαι to state whose children someone is."
+        }
+      ],
+      "practiceTitle": "Anab. I.1.1a",
+      "practice": [
+        {
+          "id": "x1_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο.",
+          "prompt": "Translate into English:",
+          "options": [
+            "To Darius and Parysatis are born two sons.",
+            "Darius and Parysatis had two daughters.",
+            "Darius sent for his two sons.",
+            "Cyrus was the elder son of Darius."
+          ],
+          "answer": "To Darius and Parysatis are born two sons.",
+          "yes": "Yes. Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο. = To Darius and Parysatis are born two sons.",
+          "no": "Check the Greek: Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο. = To Darius and Parysatis are born two sons."
+        },
+        {
+          "id": "x1_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "πρεσβύτερος μὲν Ἀρταξέρξης, νεώτερος δὲ Κῦρος.",
+          "prompt": "Translate into English:",
+          "options": [
+            "The elder Artaxerxes, and the younger Cyrus.",
+            "The younger Artaxerxes, and the elder Cyrus.",
+            "Artaxerxes was king, and Cyrus was satrap.",
+            "Both Artaxerxes and Cyrus were present."
+          ],
+          "answer": "The elder Artaxerxes, and the younger Cyrus.",
+          "yes": "Yes. πρεσβύτερος μὲν Ἀρταξέρξης, νεώτερος δὲ Κῦρος. = The elder Artaxerxes, and the younger Cyrus.",
+          "no": "Check the Greek: πρεσβύτερος μὲν Ἀρταξέρξης, νεώτερος δὲ Κῦρος. = The elder Artaxerxes, and the younger Cyrus."
+        },
+        {
+          "id": "x1_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Two sons are born to Darius.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "Δαρείου",
+            "γίγνονται",
+            "παῖδες",
+            "δύο"
+          ],
+          "target": [
+            "Δαρείου",
+            "γίγνονται",
+            "παῖδες",
+            "δύο"
+          ],
+          "yes": "Yes. Δαρείου γίγνονται παῖδες δύο.",
+          "no": "Order: Δαρείου γίγνονται παῖδες δύο.",
+          "clauses": [
+            [
+              [
+                "Δαρείου"
+              ],
+              [
+                "γίγνονται"
+              ],
+              [
+                "παῖδες",
+                "δύο"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x1_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“The elder Artaxerxes, the younger Cyrus.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "πρεσβύτερος",
+            "μὲν",
+            "Ἀρταξέρξης",
+            "νεώτερος",
+            "δὲ",
+            "Κῦρος"
+          ],
+          "target": [
+            "πρεσβύτερος",
+            "μὲν",
+            "Ἀρταξέρξης",
+            "νεώτερος",
+            "δὲ",
+            "Κῦρος"
+          ],
+          "yes": "Yes. πρεσβύτερος μὲν Ἀρταξέρξης νεώτερος δὲ Κῦρος.",
+          "no": "Order: πρεσβύτερος μὲν Ἀρταξέρξης νεώτερος δὲ Κῦρος.",
+          "clauses": [
+            [
+              [
+                "πρεσβύτερος",
+                "μὲν",
+                "Ἀρταξέρξης"
+              ]
+            ],
+            [
+              [
+                "νεώτερος",
+                "δὲ",
+                "Κῦρος"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "2": {
+      "id": "2",
+      "title": "τὼ παῖδε ἀμφοτέρω (The Attic Dual)",
+      "verses": "Anab. I.1.1b",
+      "passages": [
+        {
+          "ref": "Anab. I.1.1b",
+          "tokens": [
+            {
+              "word": "ἐπεὶ",
+              "gloss": "when, since",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and, now",
+              "after": " "
+            },
+            {
+              "word": "ἠσθένει",
+              "gloss": "was sick (3rd sg. impf.)",
+              "after": " "
+            },
+            {
+              "word": "Δαρεῖος",
+              "gloss": "Darius",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ὑπώπτευε",
+              "gloss": "suspected (3rd sg. impf.)",
+              "after": " "
+            },
+            {
+              "word": "τελευτὴν",
+              "gloss": "the end (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "τοῦ",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "βίου",
+              "gloss": "life (gen. sg.)",
+              "after": ", "
+            },
+            {
+              "word": "ἐβούλετο",
+              "gloss": "he wished (3rd sg. impf. dep.)",
+              "after": " "
+            },
+            {
+              "word": "τὼ",
+              "gloss": "the [two] (acc. dual!)",
+              "after": " "
+            },
+            {
+              "word": "παῖδε",
+              "gloss": "sons (acc. dual!)",
+              "after": " "
+            },
+            {
+              "word": "ἀμφοτέρω",
+              "gloss": "both (acc. dual!)",
+              "after": " "
+            },
+            {
+              "word": "παρεῖναι",
+              "gloss": "to be present (pres. inf.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ἐπεί",
+          "when, after, since"
+        ],
+        [
+          "ἀσθενέω",
+          "to be weak, be sick (ἠσθένει = was sick)"
+        ],
+        [
+          "ὑποπτεύω",
+          "to suspect, apprehend"
+        ],
+        [
+          "τελευτή, -ῆς (ἡ)",
+          "end, death"
+        ],
+        [
+          "βίος, -ου (ὁ)",
+          "life"
+        ],
+        [
+          "βούλομαι",
+          "to wish, want (ἐβούλετο = wished)"
+        ],
+        [
+          "ἀμφότερος, -α, -ον",
+          "both (ἀμφοτέρω = dual)"
+        ],
+        [
+          "πάρειμι (παρά + εἰμί)",
+          "to be present (παρεῖναι = to be present)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "attic_dual",
+          "label": "The Attic Dual Number (Pairs of Two)",
+          "columns": [
+            "Singular",
+            "Dual (Pair)",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "ὁ / τὸν παῖδα",
+              "τὼ παῖδε (the two sons)",
+              "οἱ / τοὺς παῖδας"
+            ],
+            [
+              "ἀμφότερος",
+              "ἀμφοτέρω (both)",
+              "ἀμφότεροι"
+            ]
+          ],
+          "note": "Attic Greek preserves a special Dual number for natural pairs (two eyes, two hands, two brothers). By NT Koine, the Dual had disappeared!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "The Attic Dual (τὼ παῖδε ἀμφοτέρω)",
+          "rule": "Classical Attic has three numbers: singular, dual (for pairs of two), and plural. τὼ παῖδε ἀμφοτέρω = “both of his two sons.”"
+        },
+        {
+          "title": "Imperfect Augment (ἠσθένει, ἐβούλετο)",
+          "rule": "Past tenses add an augment at the start: ἐ- before a consonant (βούλομαι → ἐβούλετο), or lengthening α → η before a vowel (ἀσθενέω → ἠσθένει)."
+        },
+        {
+          "title": "Accusative + Infinitive with βούλομαι",
+          "rule": "ἐβούλετο τὼ παῖδε … παρεῖναι = “he wished both sons to be present.”"
+        }
+      ],
+      "practiceTitle": "Anab. I.1.1b",
+      "practice": [
+        {
+          "id": "x2_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "ἐπεὶ δὲ ἠσθένει Δαρεῖος καὶ ὑπώπτευε τελευτὴν τοῦ βίου.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And when Darius was sick and suspected the end of his life.",
+            "And after Darius died, Artaxerxes became king.",
+            "And Darius sent for Cyrus from his province.",
+            "And the elder son happened to be present."
+          ],
+          "answer": "And when Darius was sick and suspected the end of his life.",
+          "yes": "Yes. ἐπεὶ δὲ ἠσθένει Δαρεῖος καὶ ὑπώπτευε τελευτὴν τοῦ βίου. = And when Darius was sick and suspected the end of his life.",
+          "no": "Check the Greek: ἐπεὶ δὲ ἠσθένει Δαρεῖος καὶ ὑπώπτευε τελευτὴν τοῦ βίου. = And when Darius was sick and suspected the end of his life."
+        },
+        {
+          "id": "x2_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "ἐβούλετο τὼ παῖδε ἀμφοτέρω παρεῖναι.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He wished both his sons to be present.",
+            "Both sons wished to be king.",
+            "He sent both sons away.",
+            "Two sons were born to him."
+          ],
+          "answer": "He wished both his sons to be present.",
+          "yes": "Yes. ἐβούλετο τὼ παῖδε ἀμφοτέρω παρεῖναι. = He wished both his sons to be present.",
+          "no": "Check the Greek: ἐβούλετο τὼ παῖδε ἀμφοτέρω παρεῖναι. = He wished both his sons to be present."
+        },
+        {
+          "id": "x2_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“He wished both sons to be present.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐβούλετο",
+            "τὼ",
+            "παῖδε",
+            "ἀμφοτέρω",
+            "παρεῖναι"
+          ],
+          "target": [
+            "ἐβούλετο",
+            "τὼ",
+            "παῖδε",
+            "ἀμφοτέρω",
+            "παρεῖναι"
+          ],
+          "yes": "Yes. ἐβούλετο τὼ παῖδε ἀμφοτέρω παρεῖναι.",
+          "no": "Order: ἐβούλετο τὼ παῖδε ἀμφοτέρω παρεῖναι.",
+          "clauses": [
+            [
+              [
+                "ἐβούλετο"
+              ],
+              [
+                "τὼ",
+                "παῖδε",
+                "ἀμφοτέρω"
+              ],
+              [
+                "παρεῖναι"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x2_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“When Darius was sick.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐπεὶ",
+            "ἠσθένει",
+            "Δαρεῖος"
+          ],
+          "target": [
+            "ἐπεὶ",
+            "ἠσθένει",
+            "Δαρεῖος"
+          ],
+          "yes": "Yes. ἐπεὶ ἠσθένει Δαρεῖος.",
+          "no": "Order: ἐπεὶ ἠσθένει Δαρεῖος.",
+          "clauses": [
+            [
+              [
+                "ἐπεὶ"
+              ],
+              [
+                "ἠσθένει"
+              ],
+              [
+                "Δαρεῖος"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "3": {
+      "id": "3",
+      "title": "παρὼν ἐτύγχανε · τυγχάνω + Participle",
+      "verses": "Anab. I.1.2a",
+      "passages": [
+        {
+          "ref": "Anab. I.1.2a",
+          "tokens": [
+            {
+              "word": "ὁ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "μὲν",
+              "gloss": "on the one hand",
+              "after": " "
+            },
+            {
+              "word": "οὖν",
+              "gloss": "therefore, now",
+              "after": " "
+            },
+            {
+              "word": "πρεσβύτερος",
+              "gloss": "elder [son]",
+              "after": " "
+            },
+            {
+              "word": "παρὼν",
+              "gloss": "being present (pres. part.)",
+              "after": " "
+            },
+            {
+              "word": "ἐτύγχανε",
+              "gloss": "happened (3rd sg. impf.)",
+              "after": "· "
+            },
+            {
+              "word": "Κῦρον",
+              "gloss": "Cyrus (acc.)",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "but",
+              "after": " "
+            },
+            {
+              "word": "μεταπέμπεται",
+              "gloss": "he sends for (3rd sg. pres. mid.)",
+              "after": " "
+            },
+            {
+              "word": "ἀπὸ",
+              "gloss": "from (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "τῆς",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ἀρχῆς",
+              "gloss": "province / command (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ἧς",
+              "gloss": "of which (attracted gen.!)",
+              "after": " "
+            },
+            {
+              "word": "αὐτὸν",
+              "gloss": "him (acc.)",
+              "after": " "
+            },
+            {
+              "word": "σατράπην",
+              "gloss": "satrap (acc.)",
+              "after": " "
+            },
+            {
+              "word": "ἐποίησε",
+              "gloss": "he had made (3rd sg. aor.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "οὖν",
+          "therefore, now (postpositive)"
+        ],
+        [
+          "τυγχάνω (+ part.)",
+          "to happen to (παρὼν ἐτύγχανε = happened to be present)"
+        ],
+        [
+          "μεταπέμπομαι (mid.)",
+          "to send for, summon"
+        ],
+        [
+          "ἀρχή, -ῆς (ἡ)",
+          "command, rule, province (also “beginning”)"
+        ],
+        [
+          "σατράπης, -ου (ὁ)",
+          "satrap (Persian provincial governor)"
+        ],
+        [
+          "ποιέω (ἐποίησε)",
+          "to make, appoint, do"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "tugchano_idiom",
+          "label": "Attic Idiom: τυγχάνω + Supplementary Participle",
+          "columns": [
+            "Greek Phrase",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "παρὼν ἐτύγχανε (I.1.2)",
+              "he happened to be present"
+            ],
+            [
+              "ξένος ὢν ἐτύγχανεν (I.1.10)",
+              "he happened to be a guest-friend"
+            ]
+          ],
+          "note": "In Greek, τυγχάνω + a participle (agreeing with the subject) translates as “happened to [do X].”"
+        }
+      ],
+      "rules": [
+        {
+          "title": "τυγχάνω + Participle (παρὼν ἐτύγχανε)",
+          "rule": "The main verb ἐτύγχανε (“happened”) carries the tense, while the participle παρών (“being present”) carries the real action: “the elder happened to be present.”"
+        },
+        {
+          "title": "Middle Voice for Self-Interest (μεταπέμπεται)",
+          "rule": "πέμπω = “send”; μεταπέμπομαι (middle) = “send for [to come to oneself], summon.”"
+        },
+        {
+          "title": "Aorist as Pluperfect in Relative Clauses (ἐποίησε)",
+          "rule": "In a subordinate clause (ἧς αὐτὸν σατράπην ἐποίησε), Greek often uses the simple aorist where English uses “had”: “of which he had made him satrap.”"
+        }
+      ],
+      "practiceTitle": "Anab. I.1.2a",
+      "practice": [
+        {
+          "id": "x3_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "ὁ μὲν οὖν πρεσβύτερος παρὼν ἐτύγχανε.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Now the elder son happened to be present.",
+            "Now the younger son was far away.",
+            "Therefore Darius sent for his elder son.",
+            "The elder son wished to be king."
+          ],
+          "answer": "Now the elder son happened to be present.",
+          "yes": "Yes. ὁ μὲν οὖν πρεσβύτερος παρὼν ἐτύγχανε. = Now the elder son happened to be present.",
+          "no": "Check the Greek: ὁ μὲν οὖν πρεσβύτερος παρὼν ἐτύγχανε. = Now the elder son happened to be present."
+        },
+        {
+          "id": "x3_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Κῦρον δὲ μεταπέμπεται ἀπὸ τῆς ἀρχῆς ἧς αὐτὸν σατράπην ἐποίησε.",
+          "prompt": "Translate into English:",
+          "options": [
+            "But he sends for Cyrus from the province of which he had made him satrap.",
+            "But Cyrus marched up from his province with Tissaphernes.",
+            "And he appointed Cyrus general of all the troops.",
+            "And Darius gave the province to Tissaphernes."
+          ],
+          "answer": "But he sends for Cyrus from the province of which he had made him satrap.",
+          "yes": "Yes. Κῦρον δὲ μεταπέμπεται ἀπὸ τῆς ἀρχῆς ἧς αὐτὸν σατράπην ἐποίησε. = But he sends for Cyrus from the province of which he had made him satrap.",
+          "no": "Check the Greek: Κῦρον δὲ μεταπέμπεται ἀπὸ τῆς ἀρχῆς ἧς αὐτὸν σατράπην ἐποίησε. = But he sends for Cyrus from the province of which he had made him satrap."
+        },
+        {
+          "id": "x3_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“The elder happened to be present.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ὁ",
+            "πρεσβύτερος",
+            "παρὼν",
+            "ἐτύγχανε"
+          ],
+          "target": [
+            "ὁ",
+            "πρεσβύτερος",
+            "παρὼν",
+            "ἐτύγχανε"
+          ],
+          "yes": "Yes. ὁ πρεσβύτερος παρὼν ἐτύγχανε.",
+          "no": "Order: ὁ πρεσβύτερος παρὼν ἐτύγχανε.",
+          "clauses": [
+            [
+              [
+                "ὁ",
+                "πρεσβύτερος"
+              ],
+              [
+                "παρὼν"
+              ],
+              [
+                "ἐτύγχανε"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x3_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“He sends for Cyrus from the province.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "Κῦρον",
+            "μεταπέμπεται",
+            "ἀπὸ",
+            "τῆς",
+            "ἀρχῆς"
+          ],
+          "target": [
+            "Κῦρον",
+            "μεταπέμπεται",
+            "ἀπὸ",
+            "τῆς",
+            "ἀρχῆς"
+          ],
+          "yes": "Yes. Κῦρον μεταπέμπεται ἀπὸ τῆς ἀρχῆς.",
+          "no": "Order: Κῦρον μεταπέμπεται ἀπὸ τῆς ἀρχῆς.",
+          "clauses": [
+            [
+              [
+                "Κῦρον"
+              ],
+              [
+                "μεταπέμπεται"
+              ],
+              [
+                "ἀπὸ",
+                "τῆς",
+                "ἀρχῆς"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "4": {
+      "id": "4",
+      "title": "ἀναβαίνει ὁ Κῦρος “Cyrus marches up”",
+      "verses": "Anab. I.1.2b",
+      "passages": [
+        {
+          "ref": "Anab. I.1.2b",
+          "tokens": [
+            {
+              "word": "ἀναβαίνει",
+              "gloss": "marches up-country (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "οὖν",
+              "gloss": "therefore",
+              "after": " "
+            },
+            {
+              "word": "ὁ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "Κῦρος",
+              "gloss": "Cyrus",
+              "after": " "
+            },
+            {
+              "word": "λαβὼν",
+              "gloss": "taking (2nd aor. part.)",
+              "after": " "
+            },
+            {
+              "word": "Τισσαφέρνην",
+              "gloss": "Tissaphernes (acc.)",
+              "after": " "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "as",
+              "after": " "
+            },
+            {
+              "word": "φίλον",
+              "gloss": "a friend (acc.)",
+              "after": ", "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "τῶν",
+              "gloss": "of the",
+              "after": " "
+            },
+            {
+              "word": "Ἑλλήνων",
+              "gloss": "Greeks (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "also",
+              "after": " "
+            },
+            {
+              "word": "ἔχων",
+              "gloss": "having (pres. part.)",
+              "after": " "
+            },
+            {
+              "word": "ὁπλίτας",
+              "gloss": "hoplites (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "ἀνέβη",
+              "gloss": "he marched up (3rd sg. 2nd aor.)",
+              "after": " "
+            },
+            {
+              "word": "τριακοσίους",
+              "gloss": "three hundred (acc. pl.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ἀναβαίνω (2nd aor. ἀνέβη)",
+          "to go up, march inland (hence Anabasis!)"
+        ],
+        [
+          "λαμβάνω (2nd aor. part. λαβών)",
+          "to take, receive"
+        ],
+        [
+          "ὡς (+ noun)",
+          "as, in the character of"
+        ],
+        [
+          "φίλος, -ου (ὁ)",
+          "friend"
+        ],
+        [
+          "Ἕλλην, -ηνος (ὁ)",
+          "a Greek"
+        ],
+        [
+          "ὁπλίτης, -ου (ὁ)",
+          "hoplite (heavy-armed Greek foot soldier)"
+        ],
+        [
+          "τριακόσιοι, -αι, -α",
+          "three hundred"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "aor_vs_pres_part",
+          "label": "Present vs. Aorist Participle in I.1.2b",
+          "columns": [
+            "Participle",
+            "Tense & Meaning"
+          ],
+          "rows": [
+            [
+              "λαβών (λαμβάνω)",
+              "2nd Aorist — having taken / taking (prior/simple)"
+            ],
+            [
+              "ἔχων (ἔχω)",
+              "Present — having / with (ongoing accompaniment)"
+            ]
+          ],
+          "note": "Notice ἀναβαίνω (“go up inland from the coast”) gives the entire work its title: Ἀνάβασις (“The March Up-Country”)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Why the Book Is Called the Anabasis (ἀναβαίνει / ἀνέβη)",
+          "rule": "For Greeks, traveling from the Aegean coast into the Persian interior was “going up” (ἀναβαίνω). Note present ἀναβαίνει vs. 2nd aorist ἀνέβη (“went up”)."
+        },
+        {
+          "title": "Circumstantial Participles (λαβών, ἔχων)",
+          "rule": "Greek loves packing actions into participles: λαβὼν Τισσαφέρνην (“taking Tissaphernes”) and ἔχων ὁπλίτας (“with hoplites”)."
+        },
+        {
+          "title": "ὡς + Noun (ὡς φίλον = “as a friend”)",
+          "rule": "ὡς before a noun often hints at appearance or intention — tragic irony here, since Tissaphernes is about to betray Cyrus in the very next sentence!"
+        }
+      ],
+      "practiceTitle": "Anab. I.1.2b",
+      "practice": [
+        {
+          "id": "x4_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "ἀναβαίνει οὖν ὁ Κῦρος λαβὼν Τισσαφέρνην ὡς φίλον.",
+          "prompt": "Translate into English:",
+          "options": [
+            "So Cyrus marches up-country, taking Tissaphernes as a friend.",
+            "So Tissaphernes slandered Cyrus to his brother.",
+            "So Cyrus gathered an army of three hundred Greeks.",
+            "So Artaxerxes marched up with Tissaphernes."
+          ],
+          "answer": "So Cyrus marches up-country, taking Tissaphernes as a friend.",
+          "yes": "Yes. ἀναβαίνει οὖν ὁ Κῦρος λαβὼν Τισσαφέρνην ὡς φίλον. = So Cyrus marches up-country, taking Tissaphernes as a friend.",
+          "no": "Check the Greek: ἀναβαίνει οὖν ὁ Κῦρος λαβὼν Τισσαφέρνην ὡς φίλον. = So Cyrus marches up-country, taking Tissaphernes as a friend."
+        },
+        {
+          "id": "x4_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "τῶν Ἑλλήνων ἔχων ὁπλίτας ἀνέβη τριακοσίους.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He marched up with three hundred Greek hoplites.",
+            "Three hundred hoplites marched against Cyrus.",
+            "He gave three hundred darics to the Greeks.",
+            "The Greeks gathered in the plain of Castolus."
+          ],
+          "answer": "He marched up with three hundred Greek hoplites.",
+          "yes": "Yes. τῶν Ἑλλήνων ἔχων ὁπλίτας ἀνέβη τριακοσίους. = He marched up with three hundred Greek hoplites.",
+          "no": "Check the Greek: τῶν Ἑλλήνων ἔχων ὁπλίτας ἀνέβη τριακοσίους. = He marched up with three hundred Greek hoplites."
+        },
+        {
+          "id": "x4_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“So Cyrus marches up-country.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἀναβαίνει",
+            "οὖν",
+            "ὁ",
+            "Κῦρος"
+          ],
+          "target": [
+            "ἀναβαίνει",
+            "οὖν",
+            "ὁ",
+            "Κῦρος"
+          ],
+          "yes": "Yes. ἀναβαίνει οὖν ὁ Κῦρος.",
+          "no": "Order: ἀναβαίνει οὖν ὁ Κῦρος.",
+          "clauses": [
+            [
+              [
+                "ἀναβαίνει"
+              ],
+              [
+                "οὖν"
+              ],
+              [
+                "ὁ",
+                "Κῦρος"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x4_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Taking Tissaphernes as a friend.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "λαβὼν",
+            "Τισσαφέρνην",
+            "ὡς",
+            "φίλον"
+          ],
+          "target": [
+            "λαβὼν",
+            "Τισσαφέρνην",
+            "ὡς",
+            "φίλον"
+          ],
+          "yes": "Yes. λαβὼν Τισσαφέρνην ὡς φίλον.",
+          "no": "Order: λαβὼν Τισσαφέρνην ὡς φίλον.",
+          "clauses": [
+            [
+              [
+                "λαβὼν",
+                "Τισσαφέρνην"
+              ],
+              [
+                "ὡς",
+                "φίλον"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "5": {
+      "id": "5",
+      "title": "ὡς ἐπιβουλεύοι (The Attic Optative)",
+      "verses": "Anab. I.1.3",
+      "passages": [
+        {
+          "ref": "Anab. I.1.3",
+          "tokens": [
+            {
+              "word": "ἐπεὶ",
+              "gloss": "when",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ἐτελεύτησε",
+              "gloss": "died (3rd sg. aor.)",
+              "after": " "
+            },
+            {
+              "word": "Δαρεῖος",
+              "gloss": "Darius",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "κατέστη",
+              "gloss": "became established (3rd sg. 2nd aor.)",
+              "after": " "
+            },
+            {
+              "word": "εἰς",
+              "gloss": "into / upon",
+              "after": " "
+            },
+            {
+              "word": "τὴν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "βασιλείαν",
+              "gloss": "kingdom / throne (acc.)",
+              "after": " "
+            },
+            {
+              "word": "Ἀρταξέρξης",
+              "gloss": "Artaxerxes",
+              "after": ", "
+            },
+            {
+              "word": "Τισσαφέρνης",
+              "gloss": "Tissaphernes",
+              "after": " "
+            },
+            {
+              "word": "διαβάλλει",
+              "gloss": "slanders / accuses (hist. pres.)",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "Κῦρον",
+              "gloss": "Cyrus",
+              "after": " "
+            },
+            {
+              "word": "πρὸς",
+              "gloss": "to",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ἀδελφὸν",
+              "gloss": "brother (acc.)",
+              "after": " "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "that (allegedly)",
+              "after": " "
+            },
+            {
+              "word": "ἐπιβουλεύοι",
+              "gloss": "he was plotting (3rd sg. pres. optative!)",
+              "after": " "
+            },
+            {
+              "word": "αὐτῷ",
+              "gloss": "against him (dat.)",
+              "after": ". "
+            },
+            {
+              "word": "ὁ",
+              "gloss": "he (Artaxerxes)",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "πείθεται",
+              "gloss": "is persuaded / believes",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "συλλαμβάνει",
+              "gloss": "arrests / seizes",
+              "after": " "
+            },
+            {
+              "word": "Κῦρον",
+              "gloss": "Cyrus",
+              "after": " "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "intending to",
+              "after": " "
+            },
+            {
+              "word": "ἀποκτενῶν",
+              "gloss": "kill (fut. part. of purpose!)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "τελευτάω (ἐτελεύτησε)",
+          "to finish, end [life], die"
+        ],
+        [
+          "καθίστημι (κατέστη)",
+          "to set down; (2nd aor.) become established"
+        ],
+        [
+          "βασιλεία, -ας (ἡ)",
+          "kingdom, royal power"
+        ],
+        [
+          "διαβάλλω",
+          "to slander, accuse falsely (cf. English “diabolical”)"
+        ],
+        [
+          "ἐπιβουλεύω (+ dat.)",
+          "to plot against"
+        ],
+        [
+          "πείθω / πείθομαι",
+          "to persuade / (mid.-pass.) be persuaded, believe"
+        ],
+        [
+          "συλλαμβάνω",
+          "to arrest, seize"
+        ],
+        [
+          "ἀποκτείνω (fut. part. ἀποκτενῶν)",
+          "to kill, put to death"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "attic_optative",
+          "label": "The Attic Optative Mood (-οι-)",
+          "columns": [
+            "Indicative",
+            "Optative (Indirect / Secondary)"
+          ],
+          "rows": [
+            [
+              "ἐπιβουλεύ-ει (he plots)",
+              "ἐπιβουλεύ-οι (that he was plotting)"
+            ],
+            [
+              "ἔχ-ουσι (they have)",
+              "ἔχ-οιεν (might be disposed, I.1.5)"
+            ],
+            [
+              "εἰσί (they are)",
+              "εἴησαν (might be, I.1.5)"
+            ]
+          ],
+          "note": "In Attic Greek, after a past (or historical present) verb, indirect statements and purpose clauses shift into the Optative mood (spotted by -οι- or -η-)!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Optative in Indirect Discourse (ὡς ἐπιβουλεύοι αὐτῷ)",
+          "rule": "διαβάλλει … ὡς ἐπιβουλεύοι αὐτῷ (“accuses him [saying] that he is plotting against him”). Notice the -οι- optative marker!"
+        },
+        {
+          "title": "ὡς + Future Participle = Purpose (ὡς ἀποκτενῶν)",
+          "rule": "συλλαμβάνει Κῦρον ὡς ἀποκτενῶν = “he arrests Cyrus with the intention of putting him to death.”"
+        },
+        {
+          "title": "Subject Shift with ὁ δέ (“and he”)",
+          "rule": "ὁ δέ at the start of a new clause switches the subject to the person just mentioned (here Artaxerxes): “and he believes it and arrests Cyrus.”"
+        }
+      ],
+      "practiceTitle": "Anab. I.1.3",
+      "practice": [
+        {
+          "id": "x5_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Τισσαφέρνης διαβάλλει τὸν Κῦρον πρὸς τὸν ἀδελφὸν ὡς ἐπιβουλεύοι αὐτῷ.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Tissaphernes slanders Cyrus to his brother, saying that he is plotting against him.",
+            "Cyrus slanders Tissaphernes before Darius.",
+            "Artaxerxes plots against Cyrus and Tissaphernes.",
+            "Tissaphernes became a friend to Cyrus’s brother."
+          ],
+          "answer": "Tissaphernes slanders Cyrus to his brother, saying that he is plotting against him.",
+          "yes": "Yes. Τισσαφέρνης διαβάλλει τὸν Κῦρον πρὸς τὸν ἀδελφὸν ὡς ἐπιβουλεύοι αὐτῷ. = Tissaphernes slanders Cyrus to his brother, saying that he is plotting against him.",
+          "no": "Check the Greek: Τισσαφέρνης διαβάλλει τὸν Κῦρον πρὸς τὸν ἀδελφὸν ὡς ἐπιβουλεύοι αὐτῷ. = Tissaphernes slanders Cyrus to his brother, saying that he is plotting against him."
+        },
+        {
+          "id": "x5_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "ὁ δὲ πείθεται καὶ συλλαμβάνει Κῦρον ὡς ἀποκτενῶν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And he is persuaded and arrests Cyrus with the intention of killing him.",
+            "And Cyrus escapes and marches back to his province.",
+            "And their mother begs him off and sends him away.",
+            "And Darius died and Artaxerxes became king."
+          ],
+          "answer": "And he is persuaded and arrests Cyrus with the intention of killing him.",
+          "yes": "Yes. ὁ δὲ πείθεται καὶ συλλαμβάνει Κῦρον ὡς ἀποκτενῶν. = And he is persuaded and arrests Cyrus with the intention of killing him.",
+          "no": "Check the Greek: ὁ δὲ πείθεται καὶ συλλαμβάνει Κῦρον ὡς ἀποκτενῶν. = And he is persuaded and arrests Cyrus with the intention of killing him."
+        },
+        {
+          "id": "x5_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“When Darius died.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐπεὶ",
+            "ἐτελεύτησε",
+            "Δαρεῖος"
+          ],
+          "target": [
+            "ἐπεὶ",
+            "ἐτελεύτησε",
+            "Δαρεῖος"
+          ],
+          "yes": "Yes. ἐπεὶ ἐτελεύτησε Δαρεῖος.",
+          "no": "Order: ἐπεὶ ἐτελεύτησε Δαρεῖος.",
+          "clauses": [
+            [
+              [
+                "ἐπεὶ"
+              ],
+              [
+                "ἐτελεύτησε"
+              ],
+              [
+                "Δαρεῖος"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x5_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“And he arrests Cyrus intending to kill him.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "καὶ",
+            "συλλαμβάνει",
+            "Κῦρον",
+            "ὡς",
+            "ἀποκτενῶν"
+          ],
+          "target": [
+            "καὶ",
+            "συλλαμβάνει",
+            "Κῦρον",
+            "ὡς",
+            "ἀποκτενῶν"
+          ],
+          "yes": "Yes. καὶ συλλαμβάνει Κῦρον ὡς ἀποκτενῶν.",
+          "no": "Order: καὶ συλλαμβάνει Κῦρον ὡς ἀποκτενῶν.",
+          "clauses": [
+            [
+              [
+                "καὶ"
+              ],
+              [
+                "συλλαμβάνει",
+                "Κῦρον"
+              ],
+              [
+                "ὡς",
+                "ἀποκτενῶν"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "6": {
+      "id": "6",
+      "title": "βουλεύεται ὅπως … βασιλεύσει",
+      "verses": "Anab. I.1.4",
+      "passages": [
+        {
+          "ref": "Anab. I.1.4",
+          "tokens": [
+            {
+              "word": "ὁ",
+              "gloss": "he (Cyrus)",
+              "after": " "
+            },
+            {
+              "word": "δʼ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "when",
+              "after": " "
+            },
+            {
+              "word": "ἀπῆλθε",
+              "gloss": "departed (2nd aor.)",
+              "after": " "
+            },
+            {
+              "word": "κινδυνεύσας",
+              "gloss": "having been in danger (aor. part.)",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ἀτιμασθείς",
+              "gloss": "having been dishonored (aor. pass. part.)",
+              "after": ", "
+            },
+            {
+              "word": "βουλεύεται",
+              "gloss": "he plans (pres. mid.)",
+              "after": " "
+            },
+            {
+              "word": "ὅπως",
+              "gloss": "how / that",
+              "after": " "
+            },
+            {
+              "word": "μήποτε",
+              "gloss": "never",
+              "after": " "
+            },
+            {
+              "word": "ἔτι",
+              "gloss": "any longer",
+              "after": " "
+            },
+            {
+              "word": "ἔσται",
+              "gloss": "he will be (fut. of εἰμί)",
+              "after": " "
+            },
+            {
+              "word": "ἐπὶ",
+              "gloss": "in the power of (+ dat.)",
+              "after": " "
+            },
+            {
+              "word": "τῷ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ἀδελφῷ",
+              "gloss": "brother (dat.)",
+              "after": ", "
+            },
+            {
+              "word": "ἀλλά",
+              "gloss": "but",
+              "after": ", "
+            },
+            {
+              "word": "ἢν",
+              "gloss": "if (= ἐάν + subj.)",
+              "after": " "
+            },
+            {
+              "word": "δύνηται",
+              "gloss": "he is able (pres. subj.)",
+              "after": ", "
+            },
+            {
+              "word": "βασιλεύσει",
+              "gloss": "he will be king (3rd sg. fut.)",
+              "after": " "
+            },
+            {
+              "word": "ἀντʼ",
+              "gloss": "instead of (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "ἐκείνου",
+              "gloss": "him (gen.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ἀπέρχομαι (ἀπῆλθε)",
+          "to depart, go away"
+        ],
+        [
+          "κινδυνεύω",
+          "to be in danger, run a risk"
+        ],
+        [
+          "ἀτιμάζω (ἀτιμασθείς)",
+          "to dishonor, disgrace"
+        ],
+        [
+          "βουλεύομαι (mid.)",
+          "to plan, deliberate"
+        ],
+        [
+          "ὅπως (+ fut. ind.)",
+          "how, that (object clause of effort)"
+        ],
+        [
+          "ἐπί (+ dat.)",
+          "in the power of, dependent on"
+        ],
+        [
+          "ἤν (= ἐάν + subj.)",
+          "if (Attic contraction of ἐάν)"
+        ],
+        [
+          "βασιλεύω",
+          "to be king, rule (βασιλεύσει = will be king)"
+        ],
+        [
+          "ἀντί (+ gen.)",
+          "instead of, in place of"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "aor_pass_part",
+          "label": "Aorist Active vs. Aorist Passive Participle",
+          "columns": [
+            "Form in I.1.4",
+            "Voice & Meaning"
+          ],
+          "rows": [
+            [
+              "κινδυνεύ-σας",
+              "Aor. Active — having run into danger"
+            ],
+            [
+              "ἀτιμασ-θείς",
+              "Aor. Passive (-θείς) — having been dishonored"
+            ]
+          ],
+          "note": "Spot -θείς / -θεῖσα / -θέν and you immediately recognize an Aorist Passive Participle!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Effort Clause: βουλεύεται ὅπως + Future Indicative",
+          "rule": "Verbs of planning/striving take ὅπως + future indicative: βουλεύεται ὅπως μήποτε ἔτι ἔσται … ἀλλὰ … βασιλεύσει (“plans how he will never again be … but will be king”)."
+        },
+        {
+          "title": "Attic ἤν = ἐάν (“if”) + Subjunctive",
+          "rule": "ἢν δύνηται (“if he can”) is the standard Attic Future More Vivid condition (ἤν + subjunctive, future indicative in main clause)."
+        },
+        {
+          "title": "Idiom: εἶναι ἐπί + Dative (“to be in the power of”)",
+          "rule": "ἐπὶ τῷ ἀδελφῷ = “in the power of his brother.”"
+        }
+      ],
+      "practiceTitle": "Anab. I.1.4",
+      "practice": [
+        {
+          "id": "x6_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "ὁ δʼ ὡς ἀπῆλθε κινδυνεύσας καὶ ἀτιμασθείς.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And when he departed, having been in danger and dishonored.",
+            "And when Darius died, Artaxerxes became king.",
+            "And he plotted against his brother in secret.",
+            "And Parysatis loved Cyrus more than Artaxerxes."
+          ],
+          "answer": "And when he departed, having been in danger and dishonored.",
+          "yes": "Yes. ὁ δʼ ὡς ἀπῆλθε κινδυνεύσας καὶ ἀτιμασθείς. = And when he departed, having been in danger and dishonored.",
+          "no": "Check the Greek: ὁ δʼ ὡς ἀπῆλθε κινδυνεύσας καὶ ἀτιμασθείς. = And when he departed, having been in danger and dishonored."
+        },
+        {
+          "id": "x6_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "βουλεύεται ὅπως μήποτε ἔτι ἔσται ἐπὶ τῷ ἀδελφῷ, ἀλλά, ἢν δύνηται, βασιλεύσει ἀντʼ ἐκείνου.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He plans how he will never again be in his brother’s power, but if he can, will be king in his place.",
+            "He begs his brother never to dishonor him again.",
+            "He plans to remain satrap under his brother.",
+            "He gathers Greek mercenaries to fight Tissaphernes."
+          ],
+          "answer": "He plans how he will never again be in his brother’s power, but if he can, will be king in his place.",
+          "yes": "Yes. βουλεύεται ὅπως μήποτε ἔτι ἔσται ἐπὶ τῷ ἀδελφῷ, ἀλλά, ἢν δύνηται, βασιλεύσει ἀντʼ ἐκείνου. = He plans how he will never again be in his brother’s power, but if he can, will be king in his place.",
+          "no": "Check the Greek: βουλεύεται ὅπως μήποτε ἔτι ἔσται ἐπὶ τῷ ἀδελφῷ, ἀλλά, ἢν δύνηται, βασιλεύσει ἀντʼ ἐκείνου. = He plans how he will never again be in his brother’s power, but if he can, will be king in his place."
+        },
+        {
+          "id": "x6_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“If he can, he will be king in his place.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἢν",
+            "δύνηται",
+            "βασιλεύσει",
+            "ἀντʼ",
+            "ἐκείνου"
+          ],
+          "target": [
+            "ἢν",
+            "δύνηται",
+            "βασιλεύσει",
+            "ἀντʼ",
+            "ἐκείνου"
+          ],
+          "yes": "Yes. ἢν δύνηται βασιλεύσει ἀντʼ ἐκείνου.",
+          "no": "Order: ἢν δύνηται βασιλεύσει ἀντʼ ἐκείνου.",
+          "clauses": [
+            [
+              [
+                "ἢν",
+                "δύνηται"
+              ],
+              [
+                "βασιλεύσει"
+              ],
+              [
+                "ἀντʼ",
+                "ἐκείνου"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "7": {
+      "id": "7",
+      "title": "ὥστε φίλους εἶναι (Result Clauses)",
+      "verses": "Anab. I.1.5",
+      "passages": [
+        {
+          "ref": "Anab. I.1.5",
+          "tokens": [
+            {
+              "word": "ὅστις",
+              "gloss": "whoever",
+              "after": " "
+            },
+            {
+              "word": "δʼ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ἀφικνεῖτο",
+              "gloss": "arrived (impf. dep.)",
+              "after": " "
+            },
+            {
+              "word": "τῶν",
+              "gloss": "of those",
+              "after": " "
+            },
+            {
+              "word": "παρὰ",
+              "gloss": "from (+ gen.)",
+              "after": " "
+            },
+            {
+              "word": "βασιλέως",
+              "gloss": "the King (no article!)",
+              "after": " "
+            },
+            {
+              "word": "πρὸς",
+              "gloss": "to",
+              "after": " "
+            },
+            {
+              "word": "αὐτὸν",
+              "gloss": "him",
+              "after": " "
+            },
+            {
+              "word": "πάντας",
+              "gloss": "all (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "οὕτω",
+              "gloss": "so / in such a way",
+              "after": " "
+            },
+            {
+              "word": "διατιθεὶς",
+              "gloss": "disposing (pres. part.)",
+              "after": " "
+            },
+            {
+              "word": "ἀπεπέμπετο",
+              "gloss": "he sent back (impf. mid.)",
+              "after": " "
+            },
+            {
+              "word": "ὥστε",
+              "gloss": "so that (+ inf. — result clause!)",
+              "after": " "
+            },
+            {
+              "word": "αὐτῷ",
+              "gloss": "to himself (dat.)",
+              "after": " "
+            },
+            {
+              "word": "μᾶλλον",
+              "gloss": "more",
+              "after": " "
+            },
+            {
+              "word": "φίλους",
+              "gloss": "friendly (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "εἶναι",
+              "gloss": "to be",
+              "after": " "
+            },
+            {
+              "word": "ἢ",
+              "gloss": "than",
+              "after": " "
+            },
+            {
+              "word": "βασιλεῖ",
+              "gloss": "to the King (dat.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "ὅστις",
+          "whoever, anyone who"
+        ],
+        [
+          "ἀφικνέομαι",
+          "to arrive, come to"
+        ],
+        [
+          "βασιλεύς, -έως (ὁ)",
+          "king (without article = the Persian Great King!)"
+        ],
+        [
+          "οὕτω(ς)",
+          "so, thus, in such a way"
+        ],
+        [
+          "διατίθημι",
+          "to dispose, treat, arrange"
+        ],
+        [
+          "ἀποπέμπομαι",
+          "to send away / back"
+        ],
+        [
+          "ὥστε (+ inf.)",
+          "so that, with the result that"
+        ],
+        [
+          "μᾶλλον … ἤ",
+          "more … than, rather … than"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "basileus_decl3",
+          "label": "Attic 3rd Declension in -εύς (βασιλεύς, “king”)",
+          "columns": [
+            "Case",
+            "Form in Anabasis I.1"
+          ],
+          "rows": [
+            [
+              "Nom. sg.",
+              "βασιλεύς"
+            ],
+            [
+              "Gen. sg.",
+              "βασιλέως (παρὰ βασιλέως)"
+            ],
+            [
+              "Dat. sg.",
+              "βασιλεῖ (φίλους ἢ βασιλεῖ)"
+            ],
+            [
+              "Acc. sg.",
+              "βασιλέα (λάβοι βασιλέα)"
+            ]
+          ],
+          "note": "In Xenophon, βασιλεύς WITHOUT the article always means “the Great King of Persia” (Artaxerxes)!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Result Clause: οὕτω … ὥστε + Infinitive",
+          "rule": "οὕτω (“so”) sets up ὥστε + infinitive (“so that they were more friendly to him than to the King”)."
+        },
+        {
+          "title": "βασιλεύς Without the Article = The Great King",
+          "rule": "Just as English says “Parliament” or “Congress” without “the,” Attic Greek treats βασιλεύς (“the King of Persia”) like a proper name!"
+        },
+        {
+          "title": "Repeated Past Action in the Imperfect (ἀφικνεῖτο, ἀπεπέμπετο)",
+          "rule": "Both verbs are imperfect because this happened over and over: “whoever kept arriving … he kept sending back.”"
+        }
+      ],
+      "practiceTitle": "Anab. I.1.5",
+      "practice": [
+        {
+          "id": "x7_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "πάντας οὕτω διατιθεὶς ἀπεπέμπετο ὥστε αὐτῷ μᾶλλον φίλους εἶναι ἢ βασιλεῖ.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He sent them all back so disposed that they were more friendly to him than to the King.",
+            "He arrested all who came from the King.",
+            "He sent messengers to the King asking for friendship.",
+            "The barbarians were ready to wage war for the King."
+          ],
+          "answer": "He sent them all back so disposed that they were more friendly to him than to the King.",
+          "yes": "Yes. πάντας οὕτω διατιθεὶς ἀπεπέμπετο ὥστε αὐτῷ μᾶλλον φίλους εἶναι ἢ βασιλεῖ. = He sent them all back so disposed that they were more friendly to him than to the King.",
+          "no": "Check the Greek: πάντας οὕτω διατιθεὶς ἀπεπέμπετο ὥστε αὐτῷ μᾶλλον φίλους εἶναι ἢ βασιλεῖ. = He sent them all back so disposed that they were more friendly to him than to the King."
+        },
+        {
+          "id": "x7_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "τῶν παρὰ βασιλέως πρὸς αὐτόν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Of those from the King to him.",
+            "Of those beside him against the King.",
+            "Of the Greeks with Cyrus.",
+            "Of the cities in his province."
+          ],
+          "answer": "Of those from the King to him.",
+          "yes": "Yes. τῶν παρὰ βασιλέως πρὸς αὐτόν. = Of those from the King to him.",
+          "no": "Check the Greek: τῶν παρὰ βασιλέως πρὸς αὐτόν. = Of those from the King to him."
+        },
+        {
+          "id": "x7_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“More friendly to him than to the King.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "αὐτῷ",
+            "μᾶλλον",
+            "φίλους",
+            "εἶναι",
+            "ἢ",
+            "βασιλεῖ"
+          ],
+          "target": [
+            "αὐτῷ",
+            "μᾶλλον",
+            "φίλους",
+            "εἶναι",
+            "ἢ",
+            "βασιλεῖ"
+          ],
+          "yes": "Yes. αὐτῷ μᾶλλον φίλους εἶναι ἢ βασιλεῖ.",
+          "no": "Order: αὐτῷ μᾶλλον φίλους εἶναι ἢ βασιλεῖ.",
+          "clauses": [
+            [
+              [
+                "αὐτῷ"
+              ],
+              [
+                "μᾶλλον",
+                "φίλους"
+              ],
+              [
+                "εἶναι"
+              ],
+              [
+                "ἢ",
+                "βασιλεῖ"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "8": {
+      "id": "8",
+      "title": "ὡς μάλιστα · ὅτι ἀπαρασκευότατον",
+      "verses": "Anab. I.1.6",
+      "passages": [
+        {
+          "ref": "Anab. I.1.6",
+          "tokens": [
+            {
+              "word": "τὴν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Ἑλληνικὴν",
+              "gloss": "Greek (acc. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "δύναμιν",
+              "gloss": "force / army (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ἥθροιζεν",
+              "gloss": "he was gathering (impf.)",
+              "after": " "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "as … as possible",
+              "after": " "
+            },
+            {
+              "word": "μάλιστα",
+              "gloss": "most (superl. adv.)",
+              "after": " "
+            },
+            {
+              "word": "ἐδύνατο",
+              "gloss": "he could (impf.)",
+              "after": " "
+            },
+            {
+              "word": "ἐπικρυπτόμενος",
+              "gloss": "concealing himself (pres. mid. part.)",
+              "after": ", "
+            },
+            {
+              "word": "ὅπως",
+              "gloss": "in order that",
+              "after": " "
+            },
+            {
+              "word": "ὅτι",
+              "gloss": "as … as possible (+ superl.)",
+              "after": " "
+            },
+            {
+              "word": "ἀπαρασκευότατον",
+              "gloss": "most unprepared (superl.)",
+              "after": " "
+            },
+            {
+              "word": "λάβοι",
+              "gloss": "he might catch (2nd aor. optative!)",
+              "after": " "
+            },
+            {
+              "word": "βασιλέα",
+              "gloss": "the King (acc. sg.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "Ἑλληνικός, -ή, -όν",
+          "Greek, Hellenic"
+        ],
+        [
+          "δύναμις, -εως (ἡ)",
+          "force, army, power"
+        ],
+        [
+          "ἁθροίζω (ἥθροιζεν)",
+          "to gather, muster"
+        ],
+        [
+          "ὡς / ὅτι + superlative",
+          "as … as possible (just like Latin quam + superl.!)"
+        ],
+        [
+          "ἐπικρύπτομαι",
+          "to conceal, act secretly"
+        ],
+        [
+          "ἀπαράσκευος, -ον",
+          "unprepared (ἀπαρασκευότατον = most unprepared)"
+        ],
+        [
+          "λάβοι (2nd aor. opt. of λαμβάνω)",
+          "he might catch / take"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "superl_possible",
+          "label": "“As … As Possible” in Greek & Latin",
+          "columns": [
+            "Greek (Xenophon)",
+            "Latin Parallel (Caesar)"
+          ],
+          "rows": [
+            [
+              "ὡς μάλιστα ἐδύνατο — as much as he could",
+              "quam māximum numerum — as large a number as possible"
+            ],
+            [
+              "ὅτι ἀπαρασκευότατον — as unprepared as possible",
+              "quam māximās — as great as possible"
+            ],
+            [
+              "ὅτι πλείστους (I.1.11) — as many as possible",
+              "quam celerrimē — as quickly as possible"
+            ]
+          ],
+          "note": "Exact parallel between your two workbooks: Greek ὡς / ὅτι + superlative = Latin quam + superlative!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "ὡς / ὅτι + Superlative (“as … as possible”)",
+          "rule": "ὅτι ἀπαρασκευότατον = “as unprepared as possible”; ὡς μάλιστα ἐδύνατο = “as secretly/much as he possibly could.”"
+        },
+        {
+          "title": "Purpose Clause in Secondary Sequence: ὅπως + Optative",
+          "rule": "After past-tense ἥθροιζεν (“was gathering”), the purpose clause uses the 2nd aorist optative: ὅπως … λάβοι βασιλέα (“so that he might catch the King”)."
+        }
+      ],
+      "practiceTitle": "Anab. I.1.6",
+      "practice": [
+        {
+          "id": "x8_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "τὴν δὲ Ἑλληνικὴν δύναμιν ἥθροιζεν ὡς μάλιστα ἐδύνατο ἐπικρυπτόμενος.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And he was gathering the Greek force as secretly as he possibly could.",
+            "And he sent the Greek force openly to the King.",
+            "And the Greeks gathered in Miletus.",
+            "And Tissaphernes concealed his Greek troops."
+          ],
+          "answer": "And he was gathering the Greek force as secretly as he possibly could.",
+          "yes": "Yes. τὴν δὲ Ἑλληνικὴν δύναμιν ἥθροιζεν ὡς μάλιστα ἐδύνατο ἐπικρυπτόμενος. = And he was gathering the Greek force as secretly as he possibly could.",
+          "no": "Check the Greek: τὴν δὲ Ἑλληνικὴν δύναμιν ἥθροιζεν ὡς μάλιστα ἐδύνατο ἐπικρυπτόμενος. = And he was gathering the Greek force as secretly as he possibly could."
+        },
+        {
+          "id": "x8_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "ὅπως ὅτι ἀπαρασκευότατον λάβοι βασιλέα.",
+          "prompt": "Translate into English:",
+          "options": [
+            "In order that he might catch the King as unprepared as possible.",
+            "Because the King was unprepared for war.",
+            "So that he might send as many Greeks as possible.",
+            "Until the King noticed his plot."
+          ],
+          "answer": "In order that he might catch the King as unprepared as possible.",
+          "yes": "Yes. ὅπως ὅτι ἀπαρασκευότατον λάβοι βασιλέα. = In order that he might catch the King as unprepared as possible.",
+          "no": "Check the Greek: ὅπως ὅτι ἀπαρασκευότατον λάβοι βασιλέα. = In order that he might catch the King as unprepared as possible."
+        },
+        {
+          "id": "x8_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“He was gathering the Greek force.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "τὴν",
+            "Ἑλληνικὴν",
+            "δύναμιν",
+            "ἥθροιζεν"
+          ],
+          "target": [
+            "τὴν",
+            "Ἑλληνικὴν",
+            "δύναμιν",
+            "ἥθροιζεν"
+          ],
+          "yes": "Yes. τὴν Ἑλληνικὴν δύναμιν ἥθροιζεν.",
+          "no": "Order: τὴν Ἑλληνικὴν δύναμιν ἥθροιζεν.",
+          "clauses": [
+            [
+              [
+                "τὴν",
+                "Ἑλληνικὴν",
+                "δύναμιν"
+              ],
+              [
+                "ἥθροιζεν"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x8_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“So that he might catch the King as unprepared as possible.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ὅπως",
+            "ὅτι",
+            "ἀπαρασκευότατον",
+            "λάβοι",
+            "βασιλέα"
+          ],
+          "target": [
+            "ὅπως",
+            "ὅτι",
+            "ἀπαρασκευότατον",
+            "λάβοι",
+            "βασιλέα"
+          ],
+          "yes": "Yes. ὅπως ὅτι ἀπαρασκευότατον λάβοι βασιλέα.",
+          "no": "Order: ὅπως ὅτι ἀπαρασκευότατον λάβοι βασιλέα.",
+          "clauses": [
+            [
+              [
+                "ὅπως"
+              ],
+              [
+                "ὅτι",
+                "ἀπαρασκευότατον"
+              ],
+              [
+                "λάβοι"
+              ],
+              [
+                "βασιλέα"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "9": {
+      "id": "9",
+      "title": "τοὺς μὲν … τοὺς δέ (Clearchus & Miletus)",
+      "verses": "Anab. I.1.7–9",
+      "passages": [
+        {
+          "ref": "Anab. I.1.7",
+          "tokens": [
+            {
+              "word": "ἐν",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "Μιλήτῳ",
+              "gloss": "Miletus (dat.)",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Τισσαφέρνης",
+              "gloss": "Tissaphernes",
+              "after": " "
+            },
+            {
+              "word": "τοὺς",
+              "gloss": "some (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "μὲν",
+              "gloss": "on one hand",
+              "after": " "
+            },
+            {
+              "word": "αὐτῶν",
+              "gloss": "of them",
+              "after": " "
+            },
+            {
+              "word": "ἀπέκτεινε",
+              "gloss": "killed (aor.)",
+              "after": " "
+            },
+            {
+              "word": "τοὺς",
+              "gloss": "others",
+              "after": " "
+            },
+            {
+              "word": "δʼ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ἐξέβαλεν",
+              "gloss": "banished / cast out (2nd aor.)",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "Anab. I.1.9",
+          "tokens": [
+            {
+              "word": "Κλέαρχος",
+              "gloss": "Clearchus",
+              "after": " "
+            },
+            {
+              "word": "Λακεδαιμόνιος",
+              "gloss": "a Spartan",
+              "after": " "
+            },
+            {
+              "word": "φυγὰς",
+              "gloss": "an exile (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ἦν",
+              "gloss": "was",
+              "after": "· "
+            },
+            {
+              "word": "τούτῳ",
+              "gloss": "with him (dat.)",
+              "after": " "
+            },
+            {
+              "word": "συγγενόμενος",
+              "gloss": "having met (2nd aor. mid. part.)",
+              "after": " "
+            },
+            {
+              "word": "ὁ",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "Κῦρος",
+              "gloss": "Cyrus",
+              "after": " "
+            },
+            {
+              "word": "ἠγάσθη",
+              "gloss": "admired (aor. pass. dep.)",
+              "after": " "
+            },
+            {
+              "word": "τε",
+              "gloss": "both",
+              "after": " "
+            },
+            {
+              "word": "αὐτὸν",
+              "gloss": "him",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "δίδωσιν",
+              "gloss": "gives (hist. pres.)",
+              "after": " "
+            },
+            {
+              "word": "αὐτῷ",
+              "gloss": "to him",
+              "after": " "
+            },
+            {
+              "word": "μυρίους",
+              "gloss": "ten thousand",
+              "after": " "
+            },
+            {
+              "word": "δαρεικούς",
+              "gloss": "darics (Persian gold coins)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "τοὺς μὲν … τοὺς δέ",
+          "some … others"
+        ],
+        [
+          "ἐκβάλλω (ἐξέβαλεν)",
+          "to drive out, banish"
+        ],
+        [
+          "φυγάς, -άδος (ὁ)",
+          "exile, fugitive"
+        ],
+        [
+          "συγγίγνομαι (+ dat.)",
+          "to meet with, associate with"
+        ],
+        [
+          "ἄγαμαι (ἠγάσθη)",
+          "to admire, wonder at"
+        ],
+        [
+          "δίδωμι (δίδωσιν)",
+          "to give"
+        ],
+        [
+          "μύριοι, -αι, -α",
+          "ten thousand"
+        ],
+        [
+          "δαρεικός, -οῦ (ὁ)",
+          "daric (Persian gold coin)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "ho_men_ho_de",
+          "label": "The Article as Pronoun (ὁ μέν … ὁ δέ)",
+          "columns": [
+            "Greek",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "ὁ μὲν … ὁ δέ",
+              "the one … the other"
+            ],
+            [
+              "τοὺς μὲν … τοὺς δέ (I.1.7)",
+              "some of them … others"
+            ],
+            [
+              "ὁ δέ (without μέν, I.1.3)",
+              "and he (switches subject!)"
+            ]
+          ],
+          "note": "Originally the Greek article was a demonstrative pronoun — Attic keeps that older usage in ὁ μέν … ὁ δέ!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "τοὺς μὲν … τοὺς δέ (“some … others”)",
+          "rule": "τοὺς μὲν αὐτῶν ἀπέκτεινε τοὺς δʼ ἐξέβαλεν = “some of them he killed, and others he banished.”"
+        },
+        {
+          "title": "-μι Verb Present (δίδωσιν = “he gives”)",
+          "rule": "δίδωμι is a -μι verb: 3rd sg. present ends in -σι(ν) (δίδωσιν, “gives”), used as a vivid historical present."
+        }
+      ],
+      "practiceTitle": "Anab. I.1.7–9",
+      "practice": [
+        {
+          "id": "x9_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "τοὺς μὲν αὐτῶν ἀπέκτεινε τοὺς δʼ ἐξέβαλεν.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Some of them he killed, and others he banished.",
+            "He gathered all of them into Miletus.",
+            "Some fled to Cyrus, and others to the King.",
+            "He gave them ten thousand darics."
+          ],
+          "answer": "Some of them he killed, and others he banished.",
+          "yes": "Yes. τοὺς μὲν αὐτῶν ἀπέκτεινε τοὺς δʼ ἐξέβαλεν. = Some of them he killed, and others he banished.",
+          "no": "Check the Greek: τοὺς μὲν αὐτῶν ἀπέκτεινε τοὺς δʼ ἐξέβαλεν. = Some of them he killed, and others he banished."
+        },
+        {
+          "id": "x9_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Κλέαρχος Λακεδαιμόνιος φυγὰς ἦν· … καὶ δίδωσιν αὐτῷ μυρίους δαρεικούς.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Clearchus was a Spartan exile … and he gives him ten thousand darics.",
+            "Clearchus was satrap of Miletus … and he gave Cyrus an army.",
+            "Clearchus was banished by Cyrus.",
+            "Clearchus marched up with three hundred hoplites."
+          ],
+          "answer": "Clearchus was a Spartan exile … and he gives him ten thousand darics.",
+          "yes": "Yes. Κλέαρχος Λακεδαιμόνιος φυγὰς ἦν· … καὶ δίδωσιν αὐτῷ μυρίους δαρεικούς. = Clearchus was a Spartan exile … and he gives him ten thousand darics.",
+          "no": "Check the Greek: Κλέαρχος Λακεδαιμόνιος φυγὰς ἦν· … καὶ δίδωσιν αὐτῷ μυρίους δαρεικούς. = Clearchus was a Spartan exile … and he gives him ten thousand darics."
+        },
+        {
+          "id": "x9_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Clearchus was a Spartan exile.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "Κλέαρχος",
+            "Λακεδαιμόνιος",
+            "φυγὰς",
+            "ἦν"
+          ],
+          "target": [
+            "Κλέαρχος",
+            "Λακεδαιμόνιος",
+            "φυγὰς",
+            "ἦν"
+          ],
+          "yes": "Yes. Κλέαρχος Λακεδαιμόνιος φυγὰς ἦν.",
+          "no": "Order: Κλέαρχος Λακεδαιμόνιος φυγὰς ἦν.",
+          "clauses": [
+            [
+              [
+                "Κλέαρχος"
+              ],
+              [
+                "Λακεδαιμόνιος",
+                "φυγὰς"
+              ],
+              [
+                "ἦν"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x9_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“And he gives him ten thousand darics.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "καὶ",
+            "δίδωσιν",
+            "αὐτῷ",
+            "μυρίους",
+            "δαρεικούς"
+          ],
+          "target": [
+            "καὶ",
+            "δίδωσιν",
+            "αὐτῷ",
+            "μυρίους",
+            "δαρεικούς"
+          ],
+          "yes": "Yes. καὶ δίδωσιν αὐτῷ μυρίους δαρεικούς.",
+          "no": "Order: καὶ δίδωσιν αὐτῷ μυρίους δαρεικούς.",
+          "clauses": [
+            [
+              [
+                "καὶ"
+              ],
+              [
+                "δίδωσιν"
+              ],
+              [
+                "αὐτῷ"
+              ],
+              [
+                "μυρίους",
+                "δαρεικούς"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "10": {
+      "id": "10",
+      "title": "Review of Anabasis I.1",
+      "verses": "Anab. I.1.1–11",
+      "passages": [
+        {
+          "ref": "Anab. I.1.1",
+          "tokens": [
+            {
+              "word": "Δαρείου",
+              "gloss": "of Darius (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "Παρυσάτιδος",
+              "gloss": "of Parysatis (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "γίγνονται",
+              "gloss": "are born (3rd pl. hist. pres. dep.)",
+              "after": " "
+            },
+            {
+              "word": "παῖδες",
+              "gloss": "sons / children (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "δύο",
+              "gloss": "two",
+              "after": ", "
+            },
+            {
+              "word": "πρεσβύτερος",
+              "gloss": "the elder (comp. adj.)",
+              "after": " "
+            },
+            {
+              "word": "μὲν",
+              "gloss": "on the one hand",
+              "after": " "
+            },
+            {
+              "word": "Ἀρταξέρξης",
+              "gloss": "Artaxerxes",
+              "after": ", "
+            },
+            {
+              "word": "νεώτερος",
+              "gloss": "the younger (comp. adj.)",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "on the other hand / and",
+              "after": " "
+            },
+            {
+              "word": "Κῦρος",
+              "gloss": "Cyrus",
+              "after": "·"
+            }
+          ]
+        },
+        {
+          "ref": "Anab. I.1.3",
+          "tokens": [
+            {
+              "word": "Τισσαφέρνης",
+              "gloss": "Tissaphernes",
+              "after": " "
+            },
+            {
+              "word": "διαβάλλει",
+              "gloss": "slanders / accuses (hist. pres.)",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "Κῦρον",
+              "gloss": "Cyrus",
+              "after": " "
+            },
+            {
+              "word": "πρὸς",
+              "gloss": "to",
+              "after": " "
+            },
+            {
+              "word": "τὸν",
+              "gloss": "the",
+              "after": " "
+            },
+            {
+              "word": "ἀδελφὸν",
+              "gloss": "brother (acc.)",
+              "after": " "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "that (allegedly)",
+              "after": " "
+            },
+            {
+              "word": "ἐπιβουλεύοι",
+              "gloss": "he was plotting (3rd sg. pres. optative!)",
+              "after": " "
+            },
+            {
+              "word": "αὐτῷ",
+              "gloss": "against him (dat.)",
+              "after": ". "
+            },
+            {
+              "word": "ὁ",
+              "gloss": "he (Artaxerxes)",
+              "after": " "
+            },
+            {
+              "word": "δὲ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "πείθεται",
+              "gloss": "is persuaded / believes",
+              "after": " "
+            },
+            {
+              "word": "καὶ",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "συλλαμβάνει",
+              "gloss": "arrests / seizes",
+              "after": " "
+            },
+            {
+              "word": "Κῦρον",
+              "gloss": "Cyrus",
+              "after": " "
+            },
+            {
+              "word": "ὡς",
+              "gloss": "intending to",
+              "after": " "
+            },
+            {
+              "word": "ἀποκτενῶν",
+              "gloss": "kill (fut. part. of purpose!)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "Δαρεῖος, -ου (ὁ)",
+          "Darius (King of Persia)"
+        ],
+        [
+          "Παρύσατις, -ιδος (ἡ)",
+          "Parysatis (Queen of Persia)"
+        ],
+        [
+          "γίγνομαι (Attic for γίνομαι)",
+          "to be born, become (γίγνονται = are born)"
+        ],
+        [
+          "παῖς, παιδός (ὁ/ἡ)",
+          "child, son, boy"
+        ],
+        [
+          "δύο",
+          "two"
+        ],
+        [
+          "πρεσβύτερος, -α, -ον",
+          "elder, older"
+        ],
+        [
+          "μὲν … δέ",
+          "on the one hand … on the other (balance particles)"
+        ],
+        [
+          "νεώτερος, -α, -ον",
+          "younger"
+        ],
+        [
+          "Κῦρος, -ου (ὁ)",
+          "Cyrus"
+        ],
+        [
+          "ἐπεί",
+          "when, after, since"
+        ],
+        [
+          "ἀσθενέω",
+          "to be weak, be sick (ἠσθένει = was sick)"
+        ],
+        [
+          "ὑποπτεύω",
+          "to suspect, apprehend"
+        ],
+        [
+          "τελευτή, -ῆς (ἡ)",
+          "end, death"
+        ],
+        [
+          "βίος, -ου (ὁ)",
+          "life"
+        ],
+        [
+          "βούλομαι",
+          "to wish, want (ἐβούλετο = wished)"
+        ],
+        [
+          "ἀμφότερος, -α, -ον",
+          "both (ἀμφοτέρω = dual)"
+        ],
+        [
+          "πάρειμι (παρά + εἰμί)",
+          "to be present (παρεῖναι = to be present)"
+        ],
+        [
+          "οὖν",
+          "therefore, now (postpositive)"
+        ],
+        [
+          "τυγχάνω (+ part.)",
+          "to happen to (παρὼν ἐτύγχανε = happened to be present)"
+        ],
+        [
+          "μεταπέμπομαι (mid.)",
+          "to send for, summon"
+        ],
+        [
+          "ἀρχή, -ῆς (ἡ)",
+          "command, rule, province (also “beginning”)"
+        ],
+        [
+          "σατράπης, -ου (ὁ)",
+          "satrap (Persian provincial governor)"
+        ],
+        [
+          "ποιέω (ἐποίησε)",
+          "to make, appoint, do"
+        ],
+        [
+          "ἀναβαίνω (2nd aor. ἀνέβη)",
+          "to go up, march inland (hence Anabasis!)"
+        ],
+        [
+          "λαμβάνω (2nd aor. part. λαβών)",
+          "to take, receive"
+        ],
+        [
+          "ὡς (+ noun)",
+          "as, in the character of"
+        ],
+        [
+          "φίλος, -ου (ὁ)",
+          "friend"
+        ],
+        [
+          "Ἕλλην, -ηνος (ὁ)",
+          "a Greek"
+        ],
+        [
+          "ὁπλίτης, -ου (ὁ)",
+          "hoplite (heavy-armed Greek foot soldier)"
+        ],
+        [
+          "τριακόσιοι, -αι, -α",
+          "three hundred"
+        ],
+        [
+          "τελευτάω (ἐτελεύτησε)",
+          "to finish, end [life], die"
+        ],
+        [
+          "καθίστημι (κατέστη)",
+          "to set down; (2nd aor.) become established"
+        ],
+        [
+          "βασιλεία, -ας (ἡ)",
+          "kingdom, royal power"
+        ],
+        [
+          "διαβάλλω",
+          "to slander, accuse falsely (cf. English “diabolical”)"
+        ],
+        [
+          "ἐπιβουλεύω (+ dat.)",
+          "to plot against"
+        ],
+        [
+          "πείθω / πείθομαι",
+          "to persuade / (mid.-pass.) be persuaded, believe"
+        ],
+        [
+          "συλλαμβάνω",
+          "to arrest, seize"
+        ],
+        [
+          "ἀποκτείνω (fut. part. ἀποκτενῶν)",
+          "to kill, put to death"
+        ],
+        [
+          "ἀπέρχομαι (ἀπῆλθε)",
+          "to depart, go away"
+        ],
+        [
+          "κινδυνεύω",
+          "to be in danger, run a risk"
+        ],
+        [
+          "ἀτιμάζω (ἀτιμασθείς)",
+          "to dishonor, disgrace"
+        ],
+        [
+          "βουλεύομαι (mid.)",
+          "to plan, deliberate"
+        ],
+        [
+          "ὅπως (+ fut. ind.)",
+          "how, that (object clause of effort)"
+        ],
+        [
+          "ἐπί (+ dat.)",
+          "in the power of, dependent on"
+        ],
+        [
+          "ἤν (= ἐάν + subj.)",
+          "if (Attic contraction of ἐάν)"
+        ],
+        [
+          "βασιλεύω",
+          "to be king, rule (βασιλεύσει = will be king)"
+        ],
+        [
+          "ἀντί (+ gen.)",
+          "instead of, in place of"
+        ],
+        [
+          "ὅστις",
+          "whoever, anyone who"
+        ],
+        [
+          "ἀφικνέομαι",
+          "to arrive, come to"
+        ],
+        [
+          "βασιλεύς, -έως (ὁ)",
+          "king (without article = the Persian Great King!)"
+        ],
+        [
+          "οὕτω(ς)",
+          "so, thus, in such a way"
+        ],
+        [
+          "διατίθημι",
+          "to dispose, treat, arrange"
+        ],
+        [
+          "ἀποπέμπομαι",
+          "to send away / back"
+        ],
+        [
+          "ὥστε (+ inf.)",
+          "so that, with the result that"
+        ],
+        [
+          "μᾶλλον … ἤ",
+          "more … than, rather … than"
+        ],
+        [
+          "Ἑλληνικός, -ή, -όν",
+          "Greek, Hellenic"
+        ],
+        [
+          "δύναμις, -εως (ἡ)",
+          "force, army, power"
+        ],
+        [
+          "ἁθροίζω (ἥθροιζεν)",
+          "to gather, muster"
+        ],
+        [
+          "ὡς / ὅτι + superlative",
+          "as … as possible (just like Latin quam + superl.!)"
+        ],
+        [
+          "ἐπικρύπτομαι",
+          "to conceal, act secretly"
+        ],
+        [
+          "ἀπαράσκευος, -ον",
+          "unprepared (ἀπαρασκευότατον = most unprepared)"
+        ],
+        [
+          "λάβοι (2nd aor. opt. of λαμβάνω)",
+          "he might catch / take"
+        ],
+        [
+          "τοὺς μὲν … τοὺς δέ",
+          "some … others"
+        ],
+        [
+          "ἐκβάλλω (ἐξέβαλεν)",
+          "to drive out, banish"
+        ],
+        [
+          "φυγάς, -άδος (ὁ)",
+          "exile, fugitive"
+        ],
+        [
+          "συγγίγνομαι (+ dat.)",
+          "to meet with, associate with"
+        ],
+        [
+          "ἄγαμαι (ἠγάσθη)",
+          "to admire, wonder at"
+        ],
+        [
+          "δίδωμι (δίδωσιν)",
+          "to give"
+        ],
+        [
+          "μύριοι, -αι, -α",
+          "ten thousand"
+        ],
+        [
+          "δαρεικός, -οῦ (ὁ)",
+          "daric (Persian gold coin)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "attic_vs_koine",
+          "label": "Attic Greek (Xenophon) vs. Koine Greek (John)",
+          "columns": [
+            "Attic Feature in Anabasis I.1",
+            "Example"
+          ],
+          "rows": [
+            [
+              "The Dual Number",
+              "τὼ παῖδε ἀμφοτέρω (both two sons)"
+            ],
+            [
+              "Optative Mood (-οι-)",
+              "ὡς ἐπιβουλεύοι · ὅπως λάβοι"
+            ],
+            [
+              "τυγχάνω + Participle",
+              "παρὼν ἐτύγχανε (happened to be present)"
+            ],
+            [
+              "Attic γίγνομαι / ἤν",
+              "γίγνονται (Koine γίνονται) · ἤν (Koine ἐάν)"
+            ]
+          ],
+          "note": "If you already read Koine Greek in Gallicantus Study Bible, these four features unlock Classical Attic prose!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "1. Attic Highlights Mastered in Chapter 1",
+          "rule": "The Dual (τὼ παῖδε), the Optative (ἐπιβουλεύοι, λάβοι), τυγχάνω + participle, and ὡς/ὅτι + superlative."
+        },
+        {
+          "title": "2. Narrative Pace in Xenophon",
+          "rule": "Historical presents (γίγνονται, διαβάλλει, δίδωσιν), μέν … δέ balance, and ὁ δέ subject-switches give Xenophon his famous clarity."
+        }
+      ],
+      "practiceTitle": "Review · Anabasis I.1",
+      "practice": [
+        {
+          "id": "x10_1",
+          "kind": "choose",
+          "ref": "Review 1.1",
+          "greek": "Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο.",
+          "prompt": "Translate into English:",
+          "options": [
+            "To Darius and Parysatis are born two sons.",
+            "Darius wished both sons to be present.",
+            "Artaxerxes was established in the kingdom.",
+            "Cyrus marched up with three hundred Greeks."
+          ],
+          "answer": "To Darius and Parysatis are born two sons.",
+          "yes": "Yes. Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο. = To Darius and Parysatis are born two sons.",
+          "no": "Check the Greek: Δαρείου καὶ Παρυσάτιδος γίγνονται παῖδες δύο. = To Darius and Parysatis are born two sons."
+        },
+        {
+          "id": "x10_2",
+          "kind": "choose",
+          "ref": "Review 1.2",
+          "greek": "ὁ μὲν οὖν πρεσβύτερος παρὼν ἐτύγχανε.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Now the elder happened to be present.",
+            "Now the elder became king.",
+            "Now Cyrus happened to be in Miletus.",
+            "Now Darius was sick."
+          ],
+          "answer": "Now the elder happened to be present.",
+          "yes": "Yes. ὁ μὲν οὖν πρεσβύτερος παρὼν ἐτύγχανε. = Now the elder happened to be present.",
+          "no": "Check the Greek: ὁ μὲν οὖν πρεσβύτερος παρὼν ἐτύγχανε. = Now the elder happened to be present."
+        },
+        {
+          "id": "x10_3",
+          "kind": "choose",
+          "ref": "Review 1.3",
+          "greek": "ὅπως ὅτι ἀπαρασκευότατον λάβοι βασιλέα.",
+          "prompt": "Translate into English:",
+          "options": [
+            "So that he might catch the King as unprepared as possible.",
+            "So that they might be more friendly to him than to the King.",
+            "So that he might never again be in his brother’s power.",
+            "Because Tissaphernes slandered him to the King."
+          ],
+          "answer": "So that he might catch the King as unprepared as possible.",
+          "yes": "Yes. ὅπως ὅτι ἀπαρασκευότατον λάβοι βασιλέα. = So that he might catch the King as unprepared as possible.",
+          "no": "Check the Greek: ὅπως ὅτι ἀπαρασκευότατον λάβοι βασιλέα. = So that he might catch the King as unprepared as possible."
+        },
+        {
+          "id": "x10_4",
+          "kind": "tiles",
+          "ref": "Review 2.1",
+          "english": "“He wished both sons to be present.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἐβούλετο",
+            "τὼ",
+            "παῖδε",
+            "ἀμφοτέρω",
+            "παρεῖναι"
+          ],
+          "target": [
+            "ἐβούλετο",
+            "τὼ",
+            "παῖδε",
+            "ἀμφοτέρω",
+            "παρεῖναι"
+          ],
+          "yes": "Yes. ἐβούλετο τὼ παῖδε ἀμφοτέρω παρεῖναι.",
+          "no": "Order: ἐβούλετο τὼ παῖδε ἀμφοτέρω παρεῖναι.",
+          "clauses": [
+            [
+              [
+                "ἐβούλετο"
+              ],
+              [
+                "τὼ",
+                "παῖδε",
+                "ἀμφοτέρω"
+              ],
+              [
+                "παρεῖναι"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "x10_5",
+          "kind": "tiles",
+          "ref": "Review 2.2",
+          "english": "“So Cyrus marches up-country.”",
+          "prompt": "Translate into Greek:",
+          "tiles": [
+            "ἀναβαίνει",
+            "οὖν",
+            "ὁ",
+            "Κῦρος"
+          ],
+          "target": [
+            "ἀναβαίνει",
+            "οὖν",
+            "ὁ",
+            "Κῦρος"
+          ],
+          "yes": "Yes. ἀναβαίνει οὖν ὁ Κῦρος.",
+          "no": "Order: ἀναβαίνει οὖν ὁ Κῦρος.",
+          "clauses": [
+            [
+              [
+                "ἀναβαίνει"
+              ],
+              [
+                "οὖν"
+              ],
+              [
+                "ὁ",
+                "Κῦρος"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "eimi": null,
+  "sources": {
+    "text": "Modeled on William Rainey Harper & William E. Waters, An Inductive Greek Method (1888, public domain). Greek text from Perseus Digital Library (CC BY-SA 4.0).",
+    "links": [
+      {
+        "title": "Harper & Waters — An Inductive Greek Method (1888)",
+        "href": "https://archive.org/details/aninductivegree00wategoog",
+        "site": "Internet Archive"
+      },
+      {
+        "title": "Perseus Digital Library — Xenophon, Anabasis",
+        "href": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0201",
+        "site": "Perseus"
+      }
+    ]
+  }
+}
