@@ -12,6 +12,7 @@
     cardTab: "dict",
     filterLang: localStorage.getItem("gc-flt-lang") || "all",
     filterLevel: localStorage.getItem("gc-flt-lvl") || "all",
+    filterCol: localStorage.getItem("gc-flt-col") || "all",
     onlyWorkbook: localStorage.getItem("gc-flt-wb") === "1",
   };
 
@@ -160,17 +161,33 @@
     },
   ];
 
-  function renderWorkCard(w) {
+  function renderWorkCard(w, shelfId) {
     const langLabel = w.lang === "latin" ? "Latin" : "Greek";
-    const lvlLabel = w.level === "beginner" ? "Beginner" : w.level === "intermediate" ? "Intermediate" : "Advanced";
+    const lvls = w.levels || [w.level];
+    const isMulti = lvls.length > 1;
+    const lvlLabel = isMulti
+      ? "Beginner → Intermediate"
+      : w.level === "beginner"
+        ? "Beginner"
+        : w.level === "intermediate"
+          ? "Intermediate"
+          : "Advanced";
+    const lvlClass = shelfId === "intermediate" ? "intermediate" : w.level;
     const wbBadge = w.workbook
       ? `<span class="badge wb">Workbook · ${w.workbookLessons} Lessons${w.workbookComplete ? " ✓" : ""}</span>`
       : "";
+    const jumpInter = shelfId === "intermediate" && w.workbook && w.intermediateLesson;
+    const wbHref = jumpInter
+      ? `workbook/?course=${w.workbook}&lesson=${w.intermediateLesson}`
+      : `workbook/?course=${w.workbook}`;
+    const wbBtnLabel = jumpInter
+      ? `Start Intermediate (L.${w.intermediateLesson}) →`
+      : "Open Workbook →";
     return `
       <article class="work-card">
         <div class="badge-row">
           <span class="badge ${w.lang}">${langLabel}</span>
-          <span class="badge ${w.level}">${lvlLabel}</span>
+          <span class="badge ${lvlClass}">${lvlLabel}</span>
           ${wbBadge}
         </div>
         <div class="work-era">${w.era}</div>
@@ -179,7 +196,7 @@
         <p class="work-blurb">${w.blurb}</p>
         <div class="work-actions">
           ${w.workbook
-            ? `<a class="btn primary" href="workbook/?course=${w.workbook}">Open Workbook →</a>
+            ? `<a class="btn primary" href="${wbHref}">${wbBtnLabel}</a>
                <a class="btn ghost" href="#/read/${w.id}/${w.chapters[0]}">Read Ch. 1</a>`
             : `<a class="btn primary" href="#/read/${w.id}/${w.chapters[0]}">Read Ch. 1 →</a>`}
         </div>
@@ -195,14 +212,24 @@
     $("#cardPane").hidden = true;
 
     const filtered = state.catalog.filter((w) => {
+      const lvls = w.levels || [w.level];
       if (state.filterLang !== "all" && w.lang !== state.filterLang) return false;
-      if (state.filterLevel !== "all" && w.level !== state.filterLevel) return false;
+      if (state.filterLevel !== "all" && !lvls.includes(state.filterLevel)) return false;
+      if (state.filterCol !== "all" && w.collection !== state.filterCol) return false;
       if (state.onlyWorkbook && !w.workbook) return false;
       return true;
     });
 
-    const shelvesHtml = SHELVES.map((sh) => {
-      const books = filtered.filter((w) => w.level === sh.id);
+    const shelvesToShow = state.filterLevel === "all"
+      ? SHELVES
+      : SHELVES.filter((sh) => sh.id === state.filterLevel);
+
+    const shelvesHtml = shelvesToShow.map((sh) => {
+      const books = filtered.filter((w) => {
+        const lvls = w.levels || [w.level];
+        if (state.filterLevel === "all") return w.level === sh.id;
+        return lvls.includes(sh.id);
+      });
       if (!books.length) return "";
       return `
         <section class="shelf-section">
@@ -213,7 +240,7 @@
             </div>
             <span class="shelf-count">${books.length} ${books.length === 1 ? "Title" : "Titles"}</span>
           </div>
-          <div class="shelf-grid">${books.map(renderWorkCard).join("")}</div>
+          <div class="shelf-grid">${books.map((w) => renderWorkCard(w, sh.id)).join("")}</div>
         </section>
       `;
     }).join("");
@@ -267,6 +294,12 @@
           <button type="button" class="filter-pill ${state.filterLevel === "intermediate" ? "on" : ""}" data-lvl="intermediate">Intermediate</button>
           <button type="button" class="filter-pill ${state.onlyWorkbook ? "on" : ""}" data-wb="1">Workbooks Only</button>
         </div>
+        <div class="filter-group">
+          <span class="filter-label">Shelf</span>
+          <button type="button" class="filter-pill ${state.filterCol === "all" ? "on" : ""}" data-col="all">All</button>
+          <button type="button" class="filter-pill ${state.filterCol === "christian" ? "on" : ""}" data-col="christian">Scripture &amp; Christian</button>
+          <button type="button" class="filter-pill ${state.filterCol === "classical" ? "on" : ""}" data-col="classical">Classical</button>
+        </div>
       </div>
 
       ${shelvesHtml || `<div class="lib-empty">No titles match these filters yet. Try switching to <strong>All Levels</strong> or turning off <strong>Workbooks Only</strong>.</div>`}
@@ -281,6 +314,11 @@
     $("#mainCol").querySelectorAll("button[data-lvl]").forEach((b) => b.addEventListener("click", () => {
       state.filterLevel = b.dataset.lvl;
       localStorage.setItem("gc-flt-lvl", state.filterLevel);
+      renderHome();
+    }));
+    $("#mainCol").querySelectorAll("button[data-col]").forEach((b) => b.addEventListener("click", () => {
+      state.filterCol = b.dataset.col;
+      localStorage.setItem("gc-flt-col", state.filterCol);
       renderHome();
     }));
     $("#mainCol").querySelectorAll("button[data-wb]").forEach((b) => b.addEventListener("click", () => {
@@ -483,7 +521,7 @@
   }
 
   window.addEventListener("hashchange", route);
-  getJSON("data/catalog.json?v=9").then((cat) => {
+  getJSON("data/catalog.json?v=12").then((cat) => {
     state.catalog = cat;
     renderDrawer();
     route();

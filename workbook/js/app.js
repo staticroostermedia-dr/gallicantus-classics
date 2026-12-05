@@ -132,55 +132,77 @@
       tabLabel: "John Gk · 50",
       shortTitle: "John (Greek)",
       pageTitle: "Reading John (Greek)",
-      file: "data/john_greek.json?v=9",
+      file: "data/john_greek.json?v=12",
       lead: "Harper & Weidner (1889) · Koine Greek",
-      blurb: "Complete 50-lesson inductive New Testament Greek workbook covering the Gospel of John — the foundational gateway to Koine Greek.",
+      blurb: "Complete 50-lesson inductive New Testament Greek workbook covering the Gospel of John — from Beginner Foundations through Intermediate Narrative & Fluency.",
       doneLead: "All 50 lessons complete!",
       doneBody: "You’ve finished the entire Gospel of John Greek Workbook (Harper & Weidner).",
+      units: [
+        { start: 1, title: "Unit 1 · Beginner — Foundations", sub: "Lessons I–XV · Article, cases, εἰμί, and the Prologue" },
+        { start: 16, title: "Unit 2 · Intermediate — Narrative & Clauses", sub: "Lessons XVI–XXXV · Aorist, participles, subjunctives, and indirect speech" },
+        { start: 36, title: "Unit 3 · Upper-Intermediate — Fluency", sub: "Lessons XXXVI–L · Extended passages, optatives, and full-chapter reading" },
+      ],
     },
     "john-lat": {
       id: "john-lat",
       tabLabel: "John Lat · 20",
       shortTitle: "John (Latin)",
       pageTitle: "Reading John (Latin)",
-      file: "data/john_latin.json?v=9",
+      file: "data/john_latin.json?v=12",
       lead: "Vulgate · Ecclesiastical Latin",
       blurb: "Lessons I–XX cover John 1:1–51 (the Prologue, John the Baptist, and the Calling of the First Disciples) in Vulgate Latin.",
       doneLead: "John Chapter 1 complete!",
       doneBody: "You’ve finished Lessons I–XX (all of John 1:1–51) in Vulgate Latin.",
+      units: [
+        { start: 1, title: "Unit 1 · Beginner — The Prologue", sub: "Lessons I–X · John 1:1–18" },
+        { start: 11, title: "Unit 2 · Beginner+ — John the Baptist & First Disciples", sub: "Lessons XI–XX · John 1:19–51" },
+      ],
     },
     caesar: {
       id: "caesar",
       tabLabel: "Caesar · 47",
       shortTitle: "Caesar",
       pageTitle: "Reading Caesar",
-      file: "data/caesar_unit1.json?v=9",
+      file: "data/caesar_unit1.json?v=12",
       lead: "Complete Helvetian War · B.G. I.1–29 (Harper & Burgess, 1888)",
-      blurb: "Lessons I–XLVII cover all 29 chapters of the Helvetian War in Julius Caesar’s De Bello Gallico (Book I): Gaul, Orgetorix, Geneva, the Arar, Dumnorix, the Battle of Bibracte, Surrender, and the Final Census.",
+      blurb: "Lessons I–XLVII cover all 29 chapters of the Helvetian War in Julius Caesar’s De Bello Gallico (Book I): from Beginner foundations to the Battle of Bibracte.",
       doneLead: "Helvetian War complete!",
       doneBody: "You’ve finished all 47 lessons covering the entire Helvetian War (De Bello Gallico I.1–29).",
+      units: [
+        { start: 1, title: "Unit 1 · Beginner — Gaul & Orgetorix", sub: "Lessons I–XV · B.G. I.1–3 · Cases, verbs, and basic syntax" },
+        { start: 16, title: "Unit 2 · Intermediate — Geneva, the Rhone & the Arar", sub: "Lessons XVI–XXXII · B.G. I.4–14 · Ablative absolutes, indirect discourse, gerundives" },
+        { start: 33, title: "Unit 3 · Upper-Intermediate — Dumnorix & Battle of Bibracte", sub: "Lessons XXXIII–XLVII · B.G. I.15–29 · Historical infinitives, fear clauses, and surrender" },
+      ],
     },
     xenophon: {
       id: "xenophon",
       tabLabel: "Xenophon · 20",
       shortTitle: "Xenophon",
       pageTitle: "Reading Xenophon",
-      file: "data/xenophon_unit1.json?v=9",
+      file: "data/xenophon_unit1.json?v=12",
       lead: "Harper & Waters (1888) · Attic Greek",
       blurb: "Lessons I–XX cover Book I, Chapters 1–3 of Xenophon’s Anabasis (Cyrus’s Preparations, the March Up-Country, and the Mutiny at Tarsus).",
       doneLead: "Anabasis I.1–3 complete!",
       doneBody: "You’ve finished Lessons I–XX of Xenophon’s Anabasis (Book I, Chapters 1–3).",
+      units: [
+        { start: 1, title: "Unit 1 · Beginner — Cyrus’s Preparations", sub: "Lessons I–X · Anabasis I.1 · Core Attic declensions & tenses" },
+        { start: 11, title: "Unit 2 · Intermediate — The March & Mutiny at Tarsus", sub: "Lessons XI–XX · Anabasis I.2–3 · Indirect discourse, participles, and Clearchus’s speech" },
+      ],
     },
     didache: {
       id: "didache",
       tabLabel: "Didache · 16",
       shortTitle: "Didache",
       pageTitle: "Reading the Didache",
-      file: "data/didache_unit1.json?v=9",
+      file: "data/didache_unit1.json?v=12",
       lead: "Complete Early Christian Greek · Ch. 1–16",
       blurb: "Lessons I–XVI cover the entire Didache (Chapters 1–16): the Two Ways, Baptism, Fasting, the Lord’s Prayer, Eucharist, Church Order, and the Apocalyptic Finale.",
       doneLead: "Complete Didache finished!",
       doneBody: "You’ve finished all 16 lessons covering the entire Didache (Chapters 1–16).",
+      units: [
+        { start: 1, title: "Unit 1 · Beginner — The Two Ways & Baptism", sub: "Lessons I–VIII · Didache Ch. 1–9" },
+        { start: 9, title: "Unit 2 · Beginner+ — Eucharist, Church Order & Finale", sub: "Lessons IX–XVI · Didache Ch. 10–16" },
+      ],
     },
   };
 
@@ -428,6 +450,19 @@
     if (progress.view === "lesson" && !lessonUnlocked(progress.lessonId)) {
       progress = { ...progress, view: "map", tab: "Lesson", lessonId: "1" };
     }
+
+    // Support direct ?lesson=N deep-linking (e.g. "Start Intermediate (L.16) →")
+    try {
+      const qLesson = new URLSearchParams(window.location.search).get("lesson");
+      if (qLesson && lessonUnlocked(qLesson)) {
+        const extra = data.lessons[qLesson].chartExtra || [];
+        chart = extra[0]?.value ?? "present";
+        progress = { ...progress, tab: "Lesson", view: "lesson", lessonId: String(qLesson) };
+        const url = new URL(window.location.href);
+        url.searchParams.delete("lesson");
+        window.history.replaceState(null, "", url.toString());
+      }
+    } catch {}
 
     function readyIds() {
       return E.readyLessonIds(data);
@@ -977,26 +1012,42 @@
       const freeIds = readyIds().filter((id) => Number(id) <= FREE_MAX_LESSON);
       const readyDone = freeIds.filter((id) => lessonPassed(id)).length;
       const nums = "0 I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII XXIII XXIV XXV XXVI XXVII XXVIII XXIX XXX XXXI XXXII XXXIII XXXIV XXXV XXXVI XXXVII XXXVIII XXXIX XL XLI XLII XLIII XLIV XLV XLVI XLVII XLVIII XLIX L".split(" ");
-      const items = data.unitMap.map((row) => {
-        const n = String(nums.indexOf(row.lesson));
+      const unitByStart = new Map((course.units || []).map((u) => [u.start, u]));
+      const items = [];
+      data.unitMap.forEach((row) => {
+        const nNum = nums.indexOf(row.lesson);
+        const n = String(nNum);
+        const u = unitByStart.get(nNum);
+        if (u) {
+          items.push(
+            el(
+              "div",
+              { class: "toc-unit-head" },
+              el("div", { class: "toc-unit-title" }, u.title),
+              u.sub ? el("div", { class: "toc-unit-sub" }, u.sub) : null,
+            ),
+          );
+        }
         const done = lessonPassed(n);
         const unlocked = lessonUnlocked(n);
-        return el(
-          "button",
-          {
-            type: "button",
-            class: "toc-row" + (done ? " done" : "") + (!unlocked ? " locked" : ""),
-            disabled: !unlocked,
-            onClick: () => unlocked && openLesson(n),
-          },
-          el("span", { class: "toc-num" }, row.lesson + (done ? " ✓" : "")),
+        items.push(
           el(
-            "span",
-            { class: "toc-main" },
-            el("span", { class: "toc-verses" }, row.verses),
-            el("span", { class: "toc-about" }, row.about),
+            "button",
+            {
+              type: "button",
+              class: "toc-row" + (done ? " done" : "") + (!unlocked ? " locked" : ""),
+              disabled: !unlocked,
+              onClick: () => unlocked && openLesson(n),
+            },
+            el("span", { class: "toc-num" }, row.lesson + (done ? " ✓" : "")),
+            el(
+              "span",
+              { class: "toc-main" },
+              el("span", { class: "toc-verses" }, row.verses),
+              el("span", { class: "toc-about" }, row.about),
+            ),
+            el("span", { class: "toc-go", "aria-hidden": "true" }, unlocked ? "›" : "🔒"),
           ),
-          el("span", { class: "toc-go", "aria-hidden": "true" }, unlocked ? "›" : "🔒"),
         );
       });
       return section({

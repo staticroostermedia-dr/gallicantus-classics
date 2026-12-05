@@ -34,7 +34,13 @@
     "genre": "Scripture",
     "workbook": "john-grc",
     "workbookLessons": 50,
-    "workbookComplete": true
+    "workbookComplete": true,
+    "levels": [
+      "beginner",
+      "intermediate"
+    ],
+    "intermediateLesson": 16,
+    "collection": "christian"
   },
   {
     "id": "john-lat",
@@ -71,7 +77,11 @@
     "genre": "Scripture",
     "workbook": "john-lat",
     "workbookLessons": 20,
-    "workbookComplete": false
+    "workbookComplete": false,
+    "levels": [
+      "beginner"
+    ],
+    "collection": "christian"
   },
   {
     "id": "caesar-bg1",
@@ -116,7 +126,13 @@
     "genre": "History",
     "workbook": "caesar",
     "workbookLessons": 47,
-    "workbookComplete": true
+    "workbookComplete": true,
+    "levels": [
+      "beginner",
+      "intermediate"
+    ],
+    "intermediateLesson": 16,
+    "collection": "classical"
   },
   {
     "id": "cicero-cat1",
@@ -136,7 +152,11 @@
     ],
     "blurb": "“Quo usque tandem abutere, Catilina, patientia nostra?” — Cicero’s iconic first oration against Catiline.",
     "level": "intermediate",
-    "genre": "Oratory"
+    "genre": "Oratory",
+    "levels": [
+      "intermediate"
+    ],
+    "collection": "classical"
   },
   {
     "id": "xenophon-anab1",
@@ -162,7 +182,13 @@
     "genre": "History",
     "workbook": "xenophon",
     "workbookLessons": 20,
-    "workbookComplete": false
+    "workbookComplete": false,
+    "levels": [
+      "beginner",
+      "intermediate"
+    ],
+    "intermediateLesson": 11,
+    "collection": "classical"
   },
   {
     "id": "plato-apol",
@@ -184,7 +210,11 @@
     ],
     "blurb": "Socrates’ courtroom defense before the Athenians — clear, vivid Attic prose and a cornerstone of Western philosophy.",
     "level": "intermediate",
-    "genre": "Philosophy"
+    "genre": "Philosophy",
+    "levels": [
+      "intermediate"
+    ],
+    "collection": "classical"
   },
   {
     "id": "didache",
@@ -216,7 +246,11 @@
     "genre": "Early Christian",
     "workbook": "didache",
     "workbookLessons": 16,
-    "workbookComplete": true
+    "workbookComplete": true,
+    "levels": [
+      "beginner"
+    ],
+    "collection": "christian"
   },
   {
     "id": "polycarp",
@@ -251,7 +285,11 @@
     ],
     "blurb": "The earliest surviving Christian martyrdom narrative — vivid, clear Koine Greek written by eyewitnesses in Smyrna.",
     "level": "beginner",
-    "genre": "Early Christian"
+    "genre": "Early Christian",
+    "levels": [
+      "beginner"
+    ],
+    "collection": "christian"
   },
   {
     "id": "ignatius-rom",
@@ -274,7 +312,11 @@
     ],
     "blurb": "Written in chains on the road to Rome — “I am the wheat of God, ground by the teeth of wild beasts.”",
     "level": "beginner",
-    "genre": "Early Christian"
+    "genre": "Early Christian",
+    "levels": [
+      "beginner"
+    ],
+    "collection": "christian"
   },
   {
     "id": "epictetus-ench",
@@ -298,7 +340,11 @@
     ],
     "blurb": "53 bite-sized Stoic chapters in crisp, memorable Koine Greek — paired with English translation.",
     "level": "beginner",
-    "genre": "Philosophy"
+    "genre": "Philosophy",
+    "levels": [
+      "beginner"
+    ],
+    "collection": "classical"
   },
   {
     "id": "diognetus",
@@ -323,7 +369,11 @@
     ],
     "blurb": "One of the finest jewels of early Christian Greek prose — “What the soul is in the body, Christians are in the world.”",
     "level": "intermediate",
-    "genre": "Early Christian"
+    "genre": "Early Christian",
+    "levels": [
+      "intermediate"
+    ],
+    "collection": "christian"
   },
   {
     "id": "augustine-conf1",
@@ -343,6 +393,10 @@
     ],
     "blurb": "“Fecisti nos ad te et inquietum est cor nostrum, donec requiescat in te” — Augustine’s spiritual autobiography in original Latin.",
     "level": "intermediate",
-    "genre": "Patristic"
+    "genre": "Patristic",
+    "levels": [
+      "intermediate"
+    ],
+    "collection": "christian"
   }
 ]
