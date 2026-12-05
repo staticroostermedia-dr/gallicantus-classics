@@ -107,6 +107,8 @@
       <div class="drawer-sec">Intermediate Shelf</div>
       ${inter.map(itemHtml).join("")}
       <div class="drawer-sec">Workbooks</div>
+      <a class="drawer-link" href="workbook/?course=john-grc"><span>Reading John (Greek)</span><small>Gk · 50</small></a>
+      <a class="drawer-link" href="workbook/?course=john-lat"><span>Reading John (Latin)</span><small>Lat · 20</small></a>
       <a class="drawer-link" href="workbook/?course=caesar"><span>Reading Caesar</span><small>Lat · 47</small></a>
       <a class="drawer-link" href="workbook/?course=xenophon"><span>Reading Xenophon</span><small>Gk · 20</small></a>
       <a class="drawer-link" href="workbook/?course=didache"><span>Reading the Didache</span><small>Gk · 16</small></a>
@@ -481,7 +483,7 @@
   }
 
   window.addEventListener("hashchange", route);
-  getJSON("data/catalog.json?v=8").then((cat) => {
+  getJSON("data/catalog.json?v=9").then((cat) => {
     state.catalog = cat;
     renderDrawer();
     route();
