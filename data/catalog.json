@@ -37,8 +37,12 @@
       28,
       29
     ],
-    "blurb": "The Helvetian campaign — paired directly with Harper & Burgess’s Inductive Latin Workbook.",
-    "workbook": "caesar"
+    "blurb": "The entire Helvetian War (Ch. 1–29) — paired with all 47 lessons of Harper & Burgess’s Inductive Latin Workbook.",
+    "level": "beginner",
+    "genre": "History",
+    "workbook": "caesar",
+    "workbookLessons": 47,
+    "workbookComplete": true
   },
   {
     "id": "cicero-cat1",
@@ -56,7 +60,9 @@
       6,
       7
     ],
-    "blurb": "“Quo usque tandem abutere, Catilina, patientia nostra?” — Cicero’s iconic first oration against Catiline."
+    "blurb": "“Quo usque tandem abutere, Catilina, patientia nostra?” — Cicero’s iconic first oration against Catiline.",
+    "level": "intermediate",
+    "genre": "Oratory"
   },
   {
     "id": "xenophon-anab1",
@@ -77,8 +83,12 @@
       9,
       10
     ],
-    "blurb": "The march of the Ten Thousand up-country — paired with Harper & Waters’s Inductive Greek Workbook.",
-    "workbook": "xenophon"
+    "blurb": "The march of the Ten Thousand up-country — paired with 20 lessons of Harper & Waters’s Inductive Attic Greek Workbook.",
+    "level": "beginner",
+    "genre": "History",
+    "workbook": "xenophon",
+    "workbookLessons": 20,
+    "workbookComplete": false
   },
   {
     "id": "plato-apol",
@@ -98,7 +108,9 @@
       8,
       9
     ],
-    "blurb": "Socrates’ courtroom defense before the Athenians — clear, vivid Attic prose and a cornerstone of Western philosophy."
+    "blurb": "Socrates’ courtroom defense before the Athenians — clear, vivid Attic prose and a cornerstone of Western philosophy.",
+    "level": "intermediate",
+    "genre": "Philosophy"
   },
   {
     "id": "didache",
@@ -125,7 +137,11 @@
       15,
       16
     ],
-    "blurb": "The earliest surviving Christian church manual — paired with an inductive Early Christian Greek Workbook.",
-    "workbook": "didache"
+    "blurb": "The earliest surviving Christian church manual — paired with a complete 16-lesson inductive Greek Workbook (Ch. 1–16).",
+    "level": "beginner",
+    "genre": "Early Christian",
+    "workbook": "didache",
+    "workbookLessons": 16,
+    "workbookComplete": true
   }
 ]

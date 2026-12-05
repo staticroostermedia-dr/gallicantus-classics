@@ -10,6 +10,9 @@
     forms: { latin: null, greek: null },
     activeWord: null,
     cardTab: "dict",
+    filterLang: localStorage.getItem("gc-flt-lang") || "all",
+    filterLevel: localStorage.getItem("gc-flt-lvl") || "all",
+    onlyWorkbook: localStorage.getItem("gc-flt-wb") === "1",
   };
 
   const cache = {};
@@ -93,19 +96,93 @@
 
   function renderDrawer() {
     const nav = $("#drawerNav");
+    const beginners = state.catalog.filter((w) => w.level === "beginner");
+    const inter = state.catalog.filter((w) => w.level !== "beginner");
+    const itemHtml = (w) =>
+      `<a class="drawer-link" href="#/read/${w.id}/${w.chapters[0]}"><span>${w.title}</span><small>${w.lang === "latin" ? "Lat" : "Gk"}${w.workbookLessons ? ` · ${w.workbookLessons}L` : ""}</small></a>`;
     nav.innerHTML = `
-      <a class="drawer-link" href="#/">Home &amp; Library</a>
-      <div class="drawer-sec">Inductive Workbooks</div>
+      <a class="drawer-link" href="#/">Home &amp; Bookstore</a>
+      <div class="drawer-sec">Beginner Shelf</div>
+      ${beginners.map(itemHtml).join("")}
+      <div class="drawer-sec">Intermediate Shelf</div>
+      ${inter.map(itemHtml).join("")}
+      <div class="drawer-sec">Workbooks</div>
       <a class="drawer-link" href="workbook/?course=caesar"><span>Reading Caesar</span><small>Lat · 47</small></a>
       <a class="drawer-link" href="workbook/?course=xenophon"><span>Reading Xenophon</span><small>Gk · 20</small></a>
       <a class="drawer-link" href="workbook/?course=didache"><span>Reading the Didache</span><small>Gk · 16</small></a>
-      <div class="drawer-sec">Classical &amp; Ecclesiastical Texts</div>
-      ${state.catalog.map((w) => `<a class="drawer-link" href="#/read/${w.id}/${w.chapters[0]}"><span>${w.title}</span><small>${w.lang === "latin" ? "Lat" : "Gk"}</small></a>`).join("")}
       <div class="drawer-sec">Info</div>
       <a class="drawer-link" href="#/about">About &amp; Licences</a>
       <a class="drawer-link" href="https://gallicantus.staticroostermedia.com" target="_blank" rel="noopener">Gallicantus Study Bible ↗</a>
     `;
     nav.querySelectorAll("a[href^='#']").forEach((a) => a.addEventListener("click", () => toggleDrawer(false)));
+  }
+
+  const SHELVES = [
+    {
+      id: "beginner",
+      title: "Beginner — Foundations & Guided Reading",
+      sub: "Start here. Clear prose paired with step-by-step inductive workbooks (Lesson · Forms · Words · Practice).",
+    },
+    {
+      id: "intermediate",
+      title: "Intermediate — Rhetoric & Philosophy",
+      sub: "Richer classical syntax, courtroom speeches, and philosophical dialogue in tap-to-parse bilingual editions.",
+    },
+  ];
+
+  const UPCOMING = [
+    {
+      title: "Fables (Graded Reader)",
+      author: "Aesop",
+      lang: "greek",
+      level: "beginner",
+      era: "Classical Greek · Graded",
+      blurb: "Short 3–6 sentence stories — ideal first Greek reading practice.",
+    },
+    {
+      title: "Enchiridion (Handbook)",
+      author: "Epictetus",
+      lang: "greek",
+      level: "beginner",
+      era: "Koine Greek · c. 125 AD",
+      blurb: "53 bite-sized Stoic chapters in clear, memorable Koine Greek.",
+    },
+    {
+      title: "Iliad (Book I)",
+      author: "Homer",
+      lang: "advanced",
+      langReal: "greek",
+      level: "advanced",
+      era: "Homeric Greek · c. 750 BC",
+      blurb: "Paired with Clyde Pharr’s classic Homeric Greek inductive workbook.",
+    },
+  ];
+
+  function renderWorkCard(w) {
+    const langLabel = w.lang === "latin" ? "Latin" : "Greek";
+    const lvlLabel = w.level === "beginner" ? "Beginner" : w.level === "intermediate" ? "Intermediate" : "Advanced";
+    const wbBadge = w.workbook
+      ? `<span class="badge wb">Workbook · ${w.workbookLessons} Lessons${w.workbookComplete ? " ✓" : ""}</span>`
+      : "";
+    return `
+      <article class="work-card">
+        <div class="badge-row">
+          <span class="badge ${w.lang}">${langLabel}</span>
+          <span class="badge ${w.level}">${lvlLabel}</span>
+          ${wbBadge}
+        </div>
+        <div class="work-era">${w.era}</div>
+        <h2 class="work-title">${w.title}</h2>
+        <p class="work-author">${w.author}</p>
+        <p class="work-blurb">${w.blurb}</p>
+        <div class="work-actions">
+          ${w.workbook
+            ? `<a class="btn primary" href="workbook/?course=${w.workbook}">Open Workbook →</a>
+               <a class="btn ghost" href="#/read/${w.id}/${w.chapters[0]}">Read Ch. 1</a>`
+            : `<a class="btn primary" href="#/read/${w.id}/${w.chapters[0]}">Read Ch. 1 →</a>`}
+        </div>
+      </article>
+    `;
   }
 
   function renderHome() {
@@ -115,60 +192,100 @@
     $("#sizeBtn").hidden = true;
     $("#cardPane").hidden = true;
 
+    const filtered = state.catalog.filter((w) => {
+      if (state.filterLang !== "all" && w.lang !== state.filterLang) return false;
+      if (state.filterLevel !== "all" && w.level !== state.filterLevel) return false;
+      if (state.onlyWorkbook && !w.workbook) return false;
+      return true;
+    });
+
+    const shelvesHtml = SHELVES.map((sh) => {
+      const books = filtered.filter((w) => w.level === sh.id);
+      if (!books.length) return "";
+      return `
+        <section class="shelf-section">
+          <div class="shelf-head">
+            <div>
+              <h2 class="shelf-title">${sh.title}</h2>
+              <p class="shelf-sub">${sh.sub}</p>
+            </div>
+            <span class="shelf-count">${books.length} ${books.length === 1 ? "Title" : "Titles"}</span>
+          </div>
+          <div class="shelf-grid">${books.map(renderWorkCard).join("")}</div>
+        </section>
+      `;
+    }).join("");
+
+    const showUpcoming = !state.onlyWorkbook && (state.filterLevel === "all" || state.filterLevel === "advanced");
+    const upFiltered = UPCOMING.filter((u) => state.filterLang === "all" || (u.langReal || u.lang) === state.filterLang);
+    const upcomingHtml = showUpcoming && upFiltered.length ? `
+      <section class="shelf-section">
+        <div class="shelf-head">
+          <div>
+            <h2 class="shelf-title">On the Roadmap — Expanding the Shelves</h2>
+            <p class="shelf-sub">Next public-domain texts &amp; inductive workbooks planned for the library.</p>
+          </div>
+          <span class="shelf-count">Coming Soon</span>
+        </div>
+        <div class="shelf-grid">
+          ${upFiltered.map((u) => `
+            <article class="work-card upcoming">
+              <div class="badge-row">
+                <span class="badge ${u.langReal || u.lang}">${(u.langReal || u.lang) === "latin" ? "Latin" : "Greek"}</span>
+                <span class="badge ${u.level}">${u.level}</span>
+              </div>
+              <div class="work-era">${u.era}</div>
+              <h2 class="work-title">${u.title}</h2>
+              <p class="work-author">${u.author}</p>
+              <p class="work-blurb">${u.blurb}</p>
+            </article>
+          `).join("")}
+        </div>
+      </section>
+    ` : "";
+
     $("#mainCol").innerHTML = `
       <section class="hero-banner">
-        <div class="hero-eyebrow">Static Rooster Media · Prototype</div>
+        <div class="hero-eyebrow">Static Rooster Media · Classical Library</div>
         <h1 class="hero-title">Gallicantus Classics</h1>
-        <p class="hero-sub">Classical &amp; Ecclesiastical Greek and Latin — tap any word for meaning, grammar, etymology, and forms.</p>
+        <p class="hero-sub">Browse by language and level — tap any word for meaning &amp; grammar, or study step-by-step with inductive workbooks.</p>
       </section>
 
-      <div class="sec-h">Inductive Workbooks</div>
-      <div class="shelf-grid">
-        <article class="work-card">
-          <div class="work-era">Classical Latin · 47 Lessons (Complete)</div>
-          <h2 class="work-title">Reading Caesar</h2>
-          <p class="work-author">Harper &amp; Burgess (1888)</p>
-          <p class="work-blurb">Read all 29 chapters of the Helvetian War (<em>De Bello Gallico</em> I.1–29) — from Gaul and Orgetorix to the Battle of Bibracte and the final census.</p>
-          <div class="work-actions">
-            <a class="btn primary" href="workbook/?course=caesar">Open Workbook →</a>
-          </div>
-        </article>
-        <article class="work-card">
-          <div class="work-era">Attic Greek · 20 Lessons</div>
-          <h2 class="work-title">Reading Xenophon</h2>
-          <p class="work-author">Harper &amp; Waters (1888)</p>
-          <p class="work-blurb">Learn Classical Attic Greek inductively from <em>Anabasis</em> I.1–3 (Cyrus’s Preparations, the March Up-Country, and Mutiny at Tarsus).</p>
-          <div class="work-actions">
-            <a class="btn primary" href="workbook/?course=xenophon">Open Workbook →</a>
-          </div>
-        </article>
-        <article class="work-card">
-          <div class="work-era">Early Christian Greek · 16 Lessons (Complete)</div>
-          <h2 class="work-title">Reading the Didache</h2>
-          <p class="work-author">Inductive Koine Method</p>
-          <p class="work-blurb">Read the entire <em>Didache</em> (Chapters 1–16): the Two Ways, Baptism, the Lord’s Prayer, Eucharist, Church Order, and Apocalyptic Finale.</p>
-          <div class="work-actions">
-            <a class="btn primary" href="workbook/?course=didache">Open Workbook →</a>
-          </div>
-        </article>
+      <div class="lib-filters" role="region" aria-label="Filter library">
+        <div class="filter-group">
+          <span class="filter-label">Language</span>
+          <button type="button" class="filter-pill ${state.filterLang === "all" ? "on" : ""}" data-lang="all">All</button>
+          <button type="button" class="filter-pill ${state.filterLang === "greek" ? "on" : ""}" data-lang="greek">Greek</button>
+          <button type="button" class="filter-pill ${state.filterLang === "latin" ? "on" : ""}" data-lang="latin">Latin</button>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">Level</span>
+          <button type="button" class="filter-pill ${state.filterLevel === "all" ? "on" : ""}" data-lvl="all">All Levels</button>
+          <button type="button" class="filter-pill ${state.filterLevel === "beginner" ? "on" : ""}" data-lvl="beginner">Beginner</button>
+          <button type="button" class="filter-pill ${state.filterLevel === "intermediate" ? "on" : ""}" data-lvl="intermediate">Intermediate</button>
+          <button type="button" class="filter-pill ${state.onlyWorkbook ? "on" : ""}" data-wb="1">Workbooks Only</button>
+        </div>
       </div>
 
-      <div class="sec-h">Starter Library</div>
-      <div class="shelf-grid">
-        ${state.catalog.map((w) => `
-          <article class="work-card">
-            <div class="work-era">${w.era}</div>
-            <h2 class="work-title">${w.title}</h2>
-            <p class="work-author">${w.author}</p>
-            <p class="work-blurb">${w.blurb}</p>
-            <div class="work-actions">
-              <a class="btn primary" href="#/read/${w.id}/${w.chapters[0]}">Read Ch. 1</a>
-              ${w.workbook ? `<a class="btn ghost" href="workbook/?course=${w.workbook}">Workbook</a>` : ""}
-            </div>
-          </article>
-        `).join("")}
-      </div>
+      ${shelvesHtml || `<div class="lib-empty">No titles match these filters yet. Try switching to <strong>All Levels</strong> or turning off <strong>Workbooks Only</strong>.</div>`}
+      ${upcomingHtml}
     `;
+
+    $("#mainCol").querySelectorAll("button[data-lang]").forEach((b) => b.addEventListener("click", () => {
+      state.filterLang = b.dataset.lang;
+      localStorage.setItem("gc-flt-lang", state.filterLang);
+      renderHome();
+    }));
+    $("#mainCol").querySelectorAll("button[data-lvl]").forEach((b) => b.addEventListener("click", () => {
+      state.filterLevel = b.dataset.lvl;
+      localStorage.setItem("gc-flt-lvl", state.filterLevel);
+      renderHome();
+    }));
+    $("#mainCol").querySelectorAll("button[data-wb]").forEach((b) => b.addEventListener("click", () => {
+      state.onlyWorkbook = !state.onlyWorkbook;
+      localStorage.setItem("gc-flt-wb", state.onlyWorkbook ? "1" : "0");
+      renderHome();
+    }));
   }
 
   function renderAbout() {
@@ -364,7 +481,7 @@
   }
 
   window.addEventListener("hashchange", route);
-  getJSON("data/catalog.json?v=4").then((cat) => {
+  getJSON("data/catalog.json?v=7").then((cat) => {
     state.catalog = cat;
     renderDrawer();
     route();
