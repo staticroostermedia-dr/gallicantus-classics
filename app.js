@@ -437,6 +437,28 @@
     return `<table><thead><tr><th>Form</th><th>Freq.</th></tr></thead><tbody>${f.map((r) => `<tr><td>${r[0]}</td><td>${r[1]}×</td></tr>`).join("")}</tbody></table>`;
   }
 
+  function openFallbackCard(wordEl, surface, lang) {
+    document.querySelectorAll(".w.on").forEach((el) => el.classList.remove("on"));
+    wordEl.classList.add("on");
+    state.activeWord = null;
+    $("#cardLem").textContent = surface;
+    $("#cardTr").textContent = "";
+    $("#cardGloss").textContent = "Not in local lexicon yet";
+    $("#cardParse").textContent = `${lang === "latin" ? "Latin" : lang === "ang" ? "Old English" : "Greek"} · lookup online`;
+    $("#cardTabs").innerHTML = "";
+    const q = encodeURIComponent(surface.replace(/[^\p{L}]/gu, ""));
+    const wiktLang = lang === "latin" ? "Latin" : lang === "ang" ? "Old_English" : "Ancient_Greek";
+    $("#cardBody").innerHTML = `
+      <p>This form (often a proper name or rare classical inflection) isn’t in our offline dictionary yet. Look it up directly:</p>
+      <div class="ext-links">
+        ${lang !== "ang" ? `<a href="https://logeion.uchicago.edu/${q}" target="_blank" rel="noopener">Logeion ↗</a>` : ""}
+        ${lang !== "ang" ? `<a href="https://www.perseus.tufts.edu/hopper/morph?l=${q}&la=${lang === "latin" ? "la" : "greek"}" target="_blank" rel="noopener">Perseus Morph ↗</a>` : ""}
+        <a href="https://en.wiktionary.org/wiki/${q}#${wiktLang}" target="_blank" rel="noopener">Wiktionary ↗</a>
+      </div>
+    `;
+    $("#cardPane").hidden = false;
+  }
+
   async function renderChapter(workId, chNum) {
     const work = state.catalog.find((w) => w.id === workId);
     if (!work) { renderHome(); return; }
@@ -468,7 +490,7 @@
       $("#modeStrip").hidden = true;
     }
 
-    const rows = await getJSON(`data/works/${work.id}/${state.ch}.json?v=14`);
+    const rows = await getJSON(`data/works/${work.id}/${state.ch}.json?v=16`);
     const showBi = work.hasEnglish && state.mode === "bi";
     const col = $("#mainCol");
     col.innerHTML = `
@@ -497,6 +519,7 @@
           span.addEventListener("click", () => openCard(span, t[0], t[2], t[3], work.lang));
         } else {
           span.className = "w untagged";
+          span.addEventListener("click", () => openFallbackCard(span, t[0], work.lang));
         }
         src.appendChild(span);
         if (t[1]) src.appendChild(document.createTextNode(t[1]));
