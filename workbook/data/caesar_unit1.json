@@ -4,7 +4,7 @@
   "langLabel": "Latin",
   "storageKey": "gc-wb-caesar-unit1",
   "title": "Reading Caesar · Harper & Burgess (1888)",
-  "summary": "Prototype Lessons I–V covering Chapter 1 of Caesar’s De Bello Gallico.",
+  "summary": "Lessons I–XV covering Chapters 1–3 of Julius Caesar’s De Bello Gallico.",
   "lessonSteps": 1,
   "eimiSteps": 0,
   "lessonQuiz": [],
@@ -14,7 +14,17 @@
     "2",
     "3",
     "4",
-    "5"
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15"
   ],
   "unitMap": [
     {
@@ -45,6 +55,66 @@
       "lesson": "V",
       "verses": "B.G. I.1.3b",
       "about": "quibuscum bellum gerunt — dative with proximus, enclitics -que & -cum, bellum gerere",
+      "status": "Ready"
+    },
+    {
+      "lesson": "VI",
+      "verses": "B.G. I.1.4",
+      "about": "virtute praecedunt — ablative of respect & separation, suis vs. eorum",
+      "status": "Ready"
+    },
+    {
+      "lesson": "VII",
+      "verses": "B.G. I.1.5–7",
+      "about": "initium capit — passive continetur, 3rd decl. flumen, deponent oriuntur",
+      "status": "Ready"
+    },
+    {
+      "lesson": "VIII",
+      "verses": "B.G. I.2.1",
+      "about": "Orgetorix — Ablative Absolute (consulibus), persuadeo + dat. + ut",
+      "status": "Ready"
+    },
+    {
+      "lesson": "IX",
+      "verses": "B.G. I.2.2",
+      "about": "totius Galliae imperio potiri — indirect statement, cum causal, potior + abl.",
+      "status": "Ready"
+    },
+    {
+      "lesson": "X",
+      "verses": "B.G. I.2.3",
+      "about": "undique continentur — superlatives (latissimo, altissimo), 4th decl. lacu",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XI",
+      "verses": "B.G. I.2.4–6",
+      "about": "magno dolore adficiebantur — result clause (fiebat ut), gerund bellandi, 5th decl. res",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XII",
+      "verses": "B.G. I.3.1–2",
+      "about": "pacem confirmare — quam + superlative, ad + gerundive (conficiendas)",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XIII",
+      "verses": "B.G. I.3.3–4",
+      "about": "Orgetorix deligitur — historical present, pluperfect, duration (multos annos)",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XIV",
+      "verses": "B.G. I.3.5–7",
+      "about": "fidem et ius iurandum dant — supine factu, Ablative Absolute regno occupato",
+      "status": "Ready"
+    },
+    {
+      "lesson": "XV",
+      "verses": "B.G. I.1–3",
+      "about": "Review of Chapters 1–3 (Geography of Gaul & Orgetorix’s Conspiracy)",
       "status": "Ready"
     }
   ],
@@ -1608,6 +1678,4219 @@
               [
                 "bellum",
                 "gerunt"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "6": {
+      "id": "6",
+      "title": "virtute praecedunt",
+      "verses": "B.G. I.1.4",
+      "passages": [
+        {
+          "ref": "B.G. I.1.4",
+          "tokens": [
+            {
+              "word": "Qua",
+              "gloss": "which (abl. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "de",
+              "gloss": "for, from (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "causa",
+              "gloss": "reason (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Helvetii",
+              "gloss": "the Helvetii (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "quoque",
+              "gloss": "also",
+              "after": " "
+            },
+            {
+              "word": "reliquos",
+              "gloss": "the rest of (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "Gallos",
+              "gloss": "the Gauls (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "virtute",
+              "gloss": "in valor / courage (abl. of respect)",
+              "after": " "
+            },
+            {
+              "word": "praecedunt",
+              "gloss": "surpass (3rd pl. pres.)",
+              "after": ", "
+            },
+            {
+              "word": "quod",
+              "gloss": "because",
+              "after": " "
+            },
+            {
+              "word": "fere",
+              "gloss": "almost",
+              "after": " "
+            },
+            {
+              "word": "cotidianis",
+              "gloss": "daily (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "proeliis",
+              "gloss": "in battles (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "cum",
+              "gloss": "with (+ abl.)",
+              "after": " "
+            },
+            {
+              "word": "Germanis",
+              "gloss": "the Germans (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "contendunt",
+              "gloss": "they contend / fight",
+              "after": ", "
+            },
+            {
+              "word": "cum",
+              "gloss": "when",
+              "after": " "
+            },
+            {
+              "word": "aut",
+              "gloss": "either",
+              "after": " "
+            },
+            {
+              "word": "suis",
+              "gloss": "their own (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "finibus",
+              "gloss": "from [their] territory (abl. of separation)",
+              "after": " "
+            },
+            {
+              "word": "eos",
+              "gloss": "them (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "prohibent",
+              "gloss": "they keep off",
+              "after": " "
+            },
+            {
+              "word": "aut",
+              "gloss": "or",
+              "after": " "
+            },
+            {
+              "word": "ipsi",
+              "gloss": "they themselves",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "eorum",
+              "gloss": "their (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "finibus",
+              "gloss": "territory (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "bellum",
+              "gloss": "war",
+              "after": " "
+            },
+            {
+              "word": "gerunt",
+              "gloss": "they wage",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "quā dē causā",
+          "for this reason, wherefore"
+        ],
+        [
+          "Helvētiī, -ōrum (m. pl.)",
+          "the Helvetii (Swiss Celtic tribe)"
+        ],
+        [
+          "quoque",
+          "also, too (placed after the word it emphasizes)"
+        ],
+        [
+          "reliquus, -a, -um",
+          "remaining, the rest of"
+        ],
+        [
+          "virtūs, virtūtis (f.)",
+          "courage, valor, manliness"
+        ],
+        [
+          "praecēdō, -ere",
+          "to surpass, go before"
+        ],
+        [
+          "cotīdiānus, -a, -um",
+          "daily"
+        ],
+        [
+          "proelium, -ī (n.)",
+          "battle"
+        ],
+        [
+          "contendō, -ere",
+          "to fight, contend, hasten"
+        ],
+        [
+          "fīnis, -is (m.)",
+          "end, border; (pl. fīnēs) territory"
+        ],
+        [
+          "prohibeō, -ēre",
+          "to keep off, prevent, restrain"
+        ],
+        [
+          "aut … aut",
+          "either … or"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "abl_types_bg1",
+          "label": "Three Uses of the Ablative in B.G. I.1.4",
+          "columns": [
+            "Phrase in Caesar",
+            "Ablative Type & Meaning"
+          ],
+          "rows": [
+            [
+              "virtūte praecēdunt",
+              "Respect — surpass in valor"
+            ],
+            [
+              "cotīdiānīs proeliīs",
+              "Means — by/in daily battles"
+            ],
+            [
+              "suīs fīnibus prohibent",
+              "Separation — keep off from their territory"
+            ]
+          ],
+          "note": "Notice how fīnis (sg. “border”) means “territory” in the plural (fīnēs / fīnibus)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Connecting Relative (Qua de causa = “For this reason”)",
+          "rule": "Latin loves opening a new sentence with a relative pronoun referring back to the previous sentence: Quā dē causā = “And for this reason.”"
+        },
+        {
+          "title": "Ablative of Separation (suis finibus eos prohibent)",
+          "rule": "Verbs of keeping away (prohibeō) take the bare ablative of separation: suīs fīnibus eōs prohibent (“they keep them out of their own territory”)."
+        },
+        {
+          "title": "Reflexive suis vs. Non-Reflexive eorum",
+          "rule": "suīs fīnibus = “their own territory” (the Helvetii’s); eōrum fīnibus = “their territory” (the Germans’!)."
+        }
+      ],
+      "practiceTitle": "B.G. I.1.4",
+      "practice": [
+        {
+          "id": "c6_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Qua de causa Helvetii quoque reliquos Gallos virtute praecedunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "For this reason the Helvetii also surpass the rest of the Gauls in valor.",
+            "For this reason the Belgae are the bravest of all Gauls.",
+            "Because the Helvetii inhabit the mountains near the Germans.",
+            "Therefore the Gauls wage war with the Helvetii."
+          ],
+          "answer": "For this reason the Helvetii also surpass the rest of the Gauls in valor.",
+          "yes": "Yes. Qua de causa Helvetii quoque reliquos Gallos virtute praecedunt. = For this reason the Helvetii also surpass the rest of the Gauls in valor.",
+          "no": "Check the Latin: Qua de causa Helvetii quoque reliquos Gallos virtute praecedunt. = For this reason the Helvetii also surpass the rest of the Gauls in valor."
+        },
+        {
+          "id": "c6_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Quod fere cotidianis proeliis cum Germanis contendunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Because they contend with the Germans in almost daily battles.",
+            "Because they dwell across the Rhine near the Germans.",
+            "Because they are farthest from the Roman Province.",
+            "Because they differ from the Germans in laws."
+          ],
+          "answer": "Because they contend with the Germans in almost daily battles.",
+          "yes": "Yes. Quod fere cotidianis proeliis cum Germanis contendunt. = Because they contend with the Germans in almost daily battles.",
+          "no": "Check the Latin: Quod fere cotidianis proeliis cum Germanis contendunt. = Because they contend with the Germans in almost daily battles."
+        },
+        {
+          "id": "c6_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Aut suis finibus eos prohibent aut ipsi in eorum finibus bellum gerunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Either they keep them from their own territory, or they themselves wage war in theirs.",
+            "Either they cross the Rhine, or the Germans invade Gaul.",
+            "They both defend their borders and make peace with the Germans.",
+            "Neither the Gauls nor the Germans cross the borders."
+          ],
+          "answer": "Either they keep them from their own territory, or they themselves wage war in theirs.",
+          "yes": "Yes. Aut suis finibus eos prohibent aut ipsi in eorum finibus bellum gerunt. = Either they keep them from their own territory, or they themselves wage war in theirs.",
+          "no": "Check the Latin: Aut suis finibus eos prohibent aut ipsi in eorum finibus bellum gerunt. = Either they keep them from their own territory, or they themselves wage war in theirs."
+        },
+        {
+          "id": "c6_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“The Helvetii surpass the rest of the Gauls in valor.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Helvetii",
+            "reliquos",
+            "Gallos",
+            "virtute",
+            "praecedunt"
+          ],
+          "target": [
+            "Helvetii",
+            "reliquos",
+            "Gallos",
+            "virtute",
+            "praecedunt"
+          ],
+          "yes": "Yes. Helvetii reliquos Gallos virtute praecedunt.",
+          "no": "Order: Helvetii reliquos Gallos virtute praecedunt.",
+          "clauses": [
+            [
+              [
+                "Helvetii"
+              ],
+              [
+                "reliquos",
+                "Gallos"
+              ],
+              [
+                "virtute"
+              ],
+              [
+                "praecedunt"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c6_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“They contend with the Germans in daily battles.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "cotidianis",
+            "proeliis",
+            "cum",
+            "Germanis",
+            "contendunt"
+          ],
+          "target": [
+            "cotidianis",
+            "proeliis",
+            "cum",
+            "Germanis",
+            "contendunt"
+          ],
+          "yes": "Yes. cotidianis proeliis cum Germanis contendunt.",
+          "no": "Order: cotidianis proeliis cum Germanis contendunt.",
+          "clauses": [
+            [
+              [
+                "cotidianis",
+                "proeliis"
+              ],
+              [
+                "cum",
+                "Germanis"
+              ],
+              [
+                "contendunt"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c6_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“They keep them from their own territory.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "suis",
+            "finibus",
+            "eos",
+            "prohibent"
+          ],
+          "target": [
+            "suis",
+            "finibus",
+            "eos",
+            "prohibent"
+          ],
+          "yes": "Yes. suis finibus eos prohibent.",
+          "no": "Order: suis finibus eos prohibent.",
+          "clauses": [
+            [
+              [
+                "suis",
+                "finibus"
+              ],
+              [
+                "eos"
+              ],
+              [
+                "prohibent"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "7": {
+      "id": "7",
+      "title": "initium capit “takes its beginning”",
+      "verses": "B.G. I.1.5–7",
+      "passages": [
+        {
+          "ref": "B.G. I.1.5",
+          "tokens": [
+            {
+              "word": "Eorum",
+              "gloss": "of them (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "una",
+              "gloss": "one",
+              "after": " "
+            },
+            {
+              "word": "pars",
+              "gloss": "part",
+              "after": ", "
+            },
+            {
+              "word": "quam",
+              "gloss": "which (acc. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "Gallos",
+              "gloss": "the Gauls (acc. subj. of inf.)",
+              "after": " "
+            },
+            {
+              "word": "obtinere",
+              "gloss": "to hold / occupy (pres. inf.)",
+              "after": " "
+            },
+            {
+              "word": "dictum",
+              "gloss": "said",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "has been",
+              "after": ", "
+            },
+            {
+              "word": "initium",
+              "gloss": "beginning (acc. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "capit",
+              "gloss": "takes (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "a",
+              "gloss": "from",
+              "after": " "
+            },
+            {
+              "word": "flumine",
+              "gloss": "the river (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Rhodano",
+              "gloss": "Rhone",
+              "after": ", "
+            },
+            {
+              "word": "continetur",
+              "gloss": "is bounded (3rd sg. pres. pass.)",
+              "after": " "
+            },
+            {
+              "word": "Garumna",
+              "gloss": "Garonne",
+              "after": " "
+            },
+            {
+              "word": "flumine",
+              "gloss": "by the river",
+              "after": ", "
+            },
+            {
+              "word": "Oceano",
+              "gloss": "by the Ocean",
+              "after": ", "
+            },
+            {
+              "word": "finibus",
+              "gloss": "by the borders",
+              "after": " "
+            },
+            {
+              "word": "Belgarum",
+              "gloss": "of the Belgae",
+              "after": "."
+            }
+          ]
+        },
+        {
+          "ref": "B.G. I.1.6–7",
+          "tokens": [
+            {
+              "word": "Belgae",
+              "gloss": "the Belgae",
+              "after": " "
+            },
+            {
+              "word": "ab",
+              "gloss": "from",
+              "after": " "
+            },
+            {
+              "word": "extremis",
+              "gloss": "the farthest (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "Galliae",
+              "gloss": "of Gaul",
+              "after": " "
+            },
+            {
+              "word": "finibus",
+              "gloss": "borders",
+              "after": " "
+            },
+            {
+              "word": "oriuntur",
+              "gloss": "rise / begin (3rd pl. deponent)",
+              "after": "; "
+            },
+            {
+              "word": "Aquitania",
+              "gloss": "Aquitania",
+              "after": " "
+            },
+            {
+              "word": "a",
+              "gloss": "from",
+              "after": " "
+            },
+            {
+              "word": "Garumna",
+              "gloss": "Garonne",
+              "after": " "
+            },
+            {
+              "word": "flumine",
+              "gloss": "river",
+              "after": " "
+            },
+            {
+              "word": "ad",
+              "gloss": "to",
+              "after": " "
+            },
+            {
+              "word": "Pyrenaeos",
+              "gloss": "Pyrenees",
+              "after": " "
+            },
+            {
+              "word": "montes",
+              "gloss": "mountains (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "pertinet",
+              "gloss": "extends",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "obtineō, -ēre",
+          "to hold, occupy, possess"
+        ],
+        [
+          "initium, -ī (n.)",
+          "beginning (initium capere = begin)"
+        ],
+        [
+          "capiō, capere, cēpī",
+          "to take, seize, capture"
+        ],
+        [
+          "contineō, -ēre",
+          "to hold together, bound, hem in"
+        ],
+        [
+          "extrēmus, -a, -um",
+          "outermost, farthest, end of"
+        ],
+        [
+          "orior, orīrī, ortus sum",
+          "to rise, begin (deponent)"
+        ],
+        [
+          "mōns, montis (m.)",
+          "mountain"
+        ],
+        [
+          "pertineō, -ēre",
+          "to extend, reach, pertain to"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "flumen_decl3",
+          "label": "Third Declension Neuter (flūmen, “river”)",
+          "columns": [
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Nom. flūmen",
+              "flūmin-a"
+            ],
+            [
+              "Gen. flūmin-is",
+              "flūmin-um"
+            ],
+            [
+              "Dat. flūmin-ī",
+              "flūmin-ibus"
+            ],
+            [
+              "Acc. flūmen",
+              "flūmin-a"
+            ],
+            [
+              "Abl. flūmin-e (ā flūmine Rhodanō)",
+              "flūmin-ibus"
+            ]
+          ],
+          "note": "Exact same pattern as nōmen (name) and lūmen (light): nom. = acc., plural in -a."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Passive continetur (“is bounded by”) + Ablative of Means",
+          "rule": "continetur (3rd sg. pres. pass. of contineō) takes the bare ablative of the boundaries: Garumnā flūmine, Ōceanō, fīnibus Belgārum."
+        },
+        {
+          "title": "First Taste of Accusative + Infinitive (quam Gallos obtinere dictum est)",
+          "rule": "Literally “which it has been said that the Gauls hold.” In indirect statement, the subject of the infinitive (Gallōs) goes into the accusative!"
+        },
+        {
+          "title": "Deponent orior (Belgae … oriuntur)",
+          "rule": "oriuntur looks passive (-ntur) but is deponent: “the Belgae begin / rise from the farthest borders of Gaul.”"
+        }
+      ],
+      "practiceTitle": "B.G. I.1.5–7",
+      "practice": [
+        {
+          "id": "c7_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Una pars initium capit a flumine Rhodano.",
+          "prompt": "Translate into English:",
+          "options": [
+            "One part begins at the river Rhone.",
+            "One part is divided by the river Rhone.",
+            "The Rhone flows into the Ocean.",
+            "The Belgae inhabit the river Rhone."
+          ],
+          "answer": "One part begins at the river Rhone.",
+          "yes": "Yes. Una pars initium capit a flumine Rhodano. = One part begins at the river Rhone.",
+          "no": "Check the Latin: Una pars initium capit a flumine Rhodano. = One part begins at the river Rhone."
+        },
+        {
+          "id": "c7_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Continetur Garumna flumine, Oceano, finibus Belgarum.",
+          "prompt": "Translate into English:",
+          "options": [
+            "It is bounded by the river Garonne, the Ocean, and the borders of the Belgae.",
+            "It extends from the Garonne to the Pyrenees.",
+            "The Belgae hold the borders of the Ocean.",
+            "The Garonne separates the Belgae from the Ocean."
+          ],
+          "answer": "It is bounded by the river Garonne, the Ocean, and the borders of the Belgae.",
+          "yes": "Yes. Continetur Garumna flumine, Oceano, finibus Belgarum. = It is bounded by the river Garonne, the Ocean, and the borders of the Belgae.",
+          "no": "Check the Latin: Continetur Garumna flumine, Oceano, finibus Belgarum. = It is bounded by the river Garonne, the Ocean, and the borders of the Belgae."
+        },
+        {
+          "id": "c7_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Aquitania a Garumna flumine ad Pyrenaeos montes pertinet.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Aquitania extends from the river Garonne to the Pyrenees mountains.",
+            "Aquitania is bounded by the Rhine and the Ocean.",
+            "The Pyrenees separate the Belgae from Spain.",
+            "Aquitania begins at the borders of Gaul."
+          ],
+          "answer": "Aquitania extends from the river Garonne to the Pyrenees mountains.",
+          "yes": "Yes. Aquitania a Garumna flumine ad Pyrenaeos montes pertinet. = Aquitania extends from the river Garonne to the Pyrenees mountains.",
+          "no": "Check the Latin: Aquitania a Garumna flumine ad Pyrenaeos montes pertinet. = Aquitania extends from the river Garonne to the Pyrenees mountains."
+        },
+        {
+          "id": "c7_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“One part begins at the river Rhone.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "una",
+            "pars",
+            "initium",
+            "capit",
+            "a",
+            "flumine",
+            "Rhodano"
+          ],
+          "target": [
+            "una",
+            "pars",
+            "initium",
+            "capit",
+            "a",
+            "flumine",
+            "Rhodano"
+          ],
+          "yes": "Yes. una pars initium capit a flumine Rhodano.",
+          "no": "Order: una pars initium capit a flumine Rhodano.",
+          "clauses": [
+            [
+              [
+                "una",
+                "pars"
+              ],
+              [
+                "initium",
+                "capit"
+              ],
+              [
+                "a",
+                "flumine",
+                "Rhodano"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c7_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Aquitania extends to the Pyrenees mountains.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Aquitania",
+            "ad",
+            "Pyrenaeos",
+            "montes",
+            "pertinet"
+          ],
+          "target": [
+            "Aquitania",
+            "ad",
+            "Pyrenaeos",
+            "montes",
+            "pertinet"
+          ],
+          "yes": "Yes. Aquitania ad Pyrenaeos montes pertinet.",
+          "no": "Order: Aquitania ad Pyrenaeos montes pertinet.",
+          "clauses": [
+            [
+              [
+                "Aquitania"
+              ],
+              [
+                "ad",
+                "Pyrenaeos",
+                "montes"
+              ],
+              [
+                "pertinet"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "8": {
+      "id": "8",
+      "title": "Orgetorix · Ablative Absolute",
+      "verses": "B.G. I.2.1",
+      "passages": [
+        {
+          "ref": "B.G. I.2.1",
+          "tokens": [
+            {
+              "word": "Apud",
+              "gloss": "among (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "Helvetios",
+              "gloss": "the Helvetii",
+              "after": " "
+            },
+            {
+              "word": "longe",
+              "gloss": "by far (adv.)",
+              "after": " "
+            },
+            {
+              "word": "nobilissimus",
+              "gloss": "most noble (superl.)",
+              "after": " "
+            },
+            {
+              "word": "fuit",
+              "gloss": "was (perf. of sum)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ditissimus",
+              "gloss": "richest (superl. of dīves)",
+              "after": " "
+            },
+            {
+              "word": "Orgetorix",
+              "gloss": "Orgetorix",
+              "after": ". "
+            },
+            {
+              "word": "Is",
+              "gloss": "he (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Messala",
+              "gloss": "Messala (abl.)",
+              "after": ", "
+            },
+            {
+              "word": "Pisone",
+              "gloss": "Piso (abl.)",
+              "after": " "
+            },
+            {
+              "word": "consulibus",
+              "gloss": "being consuls (abl. pl. — Ablative Absolute!)",
+              "after": " "
+            },
+            {
+              "word": "regni",
+              "gloss": "of royal power (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "cupiditate",
+              "gloss": "by desire (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "inductus",
+              "gloss": "led on / induced (perf. pass. part.)",
+              "after": " "
+            },
+            {
+              "word": "coniurationem",
+              "gloss": "a conspiracy (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "nobilitatis",
+              "gloss": "of the nobility (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "fecit",
+              "gloss": "made (3rd sg. perf. of faciō)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "civitati",
+              "gloss": "the state (dat. sg.)",
+              "after": " "
+            },
+            {
+              "word": "persuasit",
+              "gloss": "persuaded (3rd sg. perf.)",
+              "after": " "
+            },
+            {
+              "word": "ut",
+              "gloss": "that (+ subj.)",
+              "after": " "
+            },
+            {
+              "word": "de",
+              "gloss": "from",
+              "after": " "
+            },
+            {
+              "word": "finibus",
+              "gloss": "borders / territory",
+              "after": " "
+            },
+            {
+              "word": "suis",
+              "gloss": "their own",
+              "after": " "
+            },
+            {
+              "word": "cum",
+              "gloss": "with",
+              "after": " "
+            },
+            {
+              "word": "omnibus",
+              "gloss": "all",
+              "after": " "
+            },
+            {
+              "word": "copiis",
+              "gloss": "forces / resources (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "exirent",
+              "gloss": "they should go forth (3rd pl. impf. subj.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "apud (+ acc.)",
+          "among, with"
+        ],
+        [
+          "longē",
+          "by far"
+        ],
+        [
+          "nōbilis, -e",
+          "noble, high-born (nōbilissimus = noblest)"
+        ],
+        [
+          "dīves (dītissimus)",
+          "rich, wealthy (richest)"
+        ],
+        [
+          "cōnsul, cōnsulis (m.)",
+          "consul (chief Roman magistrate)"
+        ],
+        [
+          "rēgnum, -ī (n.)",
+          "kingdom, royal power"
+        ],
+        [
+          "cupiditās, -tātis (f.)",
+          "desire, eagerness"
+        ],
+        [
+          "indūcō, -ere, -dūxī, -ductus",
+          "to lead on, induce"
+        ],
+        [
+          "coniūrātiō, -ōnis (f.)",
+          "conspiracy, plot"
+        ],
+        [
+          "cīvitās, -tātis (f.)",
+          "state, tribe, citizenship"
+        ],
+        [
+          "persuādeō, -ēre, -suāsī (+ dat.)",
+          "to persuade"
+        ],
+        [
+          "cōpiae, -ārum (f. pl.)",
+          "troops, forces, supplies"
+        ],
+        [
+          "exeō, exīre, exiī",
+          "to go out, march forth"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "abl_abs",
+          "label": "The Ablative Absolute (Caesar’s Signature Construction)",
+          "columns": [
+            "Latin Example",
+            "Literal",
+            "Natural English"
+          ],
+          "rows": [
+            [
+              "Messālā, Pīsōne cōnsulibus",
+              "Messala & Piso [being] consuls",
+              "in the consulship of Messala and Piso (61 BC)"
+            ],
+            [
+              "rēgnō occupātō (I.3.7)",
+              "royal power having been seized",
+              "once they have seized royal power"
+            ]
+          ],
+          "note": "Allen & Greenough §419. Two words in the ablative (noun + noun/participle) set the time or circumstance of the main clause!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Ablative Absolute for Roman Dates (Messala, Pisone consulibus)",
+          "rule": "Romans named years by their two consuls using an Ablative Absolute (no participle needed with sum): “in the consulship of Messala and Piso” (61 BC)."
+        },
+        {
+          "title": "persuadeo + Dative + ut + Subjunctive",
+          "rule": "persuādeō governs the dative of the person (cīvitātī persuāsit) followed by ut + imperfect subjunctive (ut … exīrent, “that they should march out”)."
+        },
+        {
+          "title": "copia (sg. “supply”) vs. copiae (pl. “troops / resources”)",
+          "rule": "Just like fīnis/fīnēs, cōpia changes meaning in the plural: cum omnibus cōpiīs = “with all their forces / resources.”"
+        }
+      ],
+      "practiceTitle": "B.G. I.2.1",
+      "practice": [
+        {
+          "id": "c8_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Apud Helvetios longe nobilissimus fuit et ditissimus Orgetorix.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Among the Helvetii, Orgetorix was by far the noblest and richest.",
+            "Orgetorix was chosen consul among the Helvetii.",
+            "The Helvetii were the bravest of all the Gauls.",
+            "Orgetorix waged war against the Helvetii."
+          ],
+          "answer": "Among the Helvetii, Orgetorix was by far the noblest and richest.",
+          "yes": "Yes. Apud Helvetios longe nobilissimus fuit et ditissimus Orgetorix. = Among the Helvetii, Orgetorix was by far the noblest and richest.",
+          "no": "Check the Latin: Apud Helvetios longe nobilissimus fuit et ditissimus Orgetorix. = Among the Helvetii, Orgetorix was by far the noblest and richest."
+        },
+        {
+          "id": "c8_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Regni cupiditate inductus coniurationem nobilitatis fecit.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Induced by desire for royal power, he formed a conspiracy of the nobility.",
+            "He persuaded the nobility to defend the kingdom.",
+            "He seized royal power among the Sequani.",
+            "Driven from his kingdom, he fled to Gaul."
+          ],
+          "answer": "Induced by desire for royal power, he formed a conspiracy of the nobility.",
+          "yes": "Yes. Regni cupiditate inductus coniurationem nobilitatis fecit. = Induced by desire for royal power, he formed a conspiracy of the nobility.",
+          "no": "Check the Latin: Regni cupiditate inductus coniurationem nobilitatis fecit. = Induced by desire for royal power, he formed a conspiracy of the nobility."
+        },
+        {
+          "id": "c8_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Et civitati persuasit ut de finibus suis cum omnibus copiis exirent.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And he persuaded the state to march out of their territory with all their forces.",
+            "And he ordered the state to remain within their borders.",
+            "And the state persuaded Orgetorix to lead the troops.",
+            "And they marched out against the Roman Province."
+          ],
+          "answer": "And he persuaded the state to march out of their territory with all their forces.",
+          "yes": "Yes. Et civitati persuasit ut de finibus suis cum omnibus copiis exirent. = And he persuaded the state to march out of their territory with all their forces.",
+          "no": "Check the Latin: Et civitati persuasit ut de finibus suis cum omnibus copiis exirent. = And he persuaded the state to march out of their territory with all their forces."
+        },
+        {
+          "id": "c8_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“He formed a conspiracy of the nobility.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "coniurationem",
+            "nobilitatis",
+            "fecit"
+          ],
+          "target": [
+            "coniurationem",
+            "nobilitatis",
+            "fecit"
+          ],
+          "yes": "Yes. coniurationem nobilitatis fecit.",
+          "no": "Order: coniurationem nobilitatis fecit.",
+          "clauses": [
+            [
+              [
+                "coniurationem",
+                "nobilitatis"
+              ],
+              [
+                "fecit"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c8_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“He persuaded the state to march out.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "civitati",
+            "persuasit",
+            "ut",
+            "exirent"
+          ],
+          "target": [
+            "civitati",
+            "persuasit",
+            "ut",
+            "exirent"
+          ],
+          "yes": "Yes. civitati persuasit ut exirent.",
+          "no": "Order: civitati persuasit ut exirent.",
+          "clauses": [
+            [
+              [
+                "civitati"
+              ],
+              [
+                "persuasit"
+              ],
+              [
+                "ut",
+                "exirent"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c8_6",
+          "kind": "tiles",
+          "ref": "Exercise 2.3",
+          "english": "“From their own territory with all their forces.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "de",
+            "finibus",
+            "suis",
+            "cum",
+            "omnibus",
+            "copiis"
+          ],
+          "target": [
+            "de",
+            "finibus",
+            "suis",
+            "cum",
+            "omnibus",
+            "copiis"
+          ],
+          "yes": "Yes. de finibus suis cum omnibus copiis.",
+          "no": "Order: de finibus suis cum omnibus copiis.",
+          "clauses": [
+            [
+              [
+                "de",
+                "finibus",
+                "suis"
+              ],
+              [
+                "cum",
+                "omnibus",
+                "copiis"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "9": {
+      "id": "9",
+      "title": "totius Galliae imperio potiri",
+      "verses": "B.G. I.2.2",
+      "passages": [
+        {
+          "ref": "B.G. I.2.2",
+          "tokens": [
+            {
+              "word": "perfacile",
+              "gloss": "very easy (nom./acc. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "esse",
+              "gloss": "to be (pres. inf. — indirect speech!)",
+              "after": ", "
+            },
+            {
+              "word": "cum",
+              "gloss": "since, because (+ subj.)",
+              "after": " "
+            },
+            {
+              "word": "virtute",
+              "gloss": "in valor (abl. of respect)",
+              "after": " "
+            },
+            {
+              "word": "omnibus",
+              "gloss": "all (dat. pl. with praestō)",
+              "after": " "
+            },
+            {
+              "word": "praestarent",
+              "gloss": "they excelled (3rd pl. impf. subj.)",
+              "after": ", "
+            },
+            {
+              "word": "totius",
+              "gloss": "of all / the whole (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Galliae",
+              "gloss": "of Gaul (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "imperio",
+              "gloss": "command / sovereignty (abl. sg. with potior)",
+              "after": " "
+            },
+            {
+              "word": "potiri",
+              "gloss": "to gain possession of (deponent pres. inf.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "perfacilis, -e",
+          "very easy (per- intensifies adjectives)"
+        ],
+        [
+          "cum (+ subj.)",
+          "since, because; when; although"
+        ],
+        [
+          "praestō, -āre (+ dat.)",
+          "to excel, surpass, stand before"
+        ],
+        [
+          "tōtus, -a, -um (gen. tōtīus)",
+          "whole, entire, all"
+        ],
+        [
+          "imperium, -ī (n.)",
+          "command, rule, supreme power, empire"
+        ],
+        [
+          "potior, potīrī (+ abl.)",
+          "to gain possession of, master (deponent)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "ius_genitive",
+          "label": "Irregular -īus Genitive Adjectives (tōtus, ūnus, alius)",
+          "columns": [
+            "Nom. sg.",
+            "Gen. sg. (-īus)",
+            "Dat. sg. (-ī)"
+          ],
+          "rows": [
+            [
+              "tōtus, -a, -um (whole)",
+              "tōtīus (tōtīus Galliae)",
+              "tōtī"
+            ],
+            [
+              "ūnus, -a, -um (one)",
+              "ūnīus",
+              "ūnī"
+            ],
+            [
+              "alius, -a, -ud (other)",
+              "alterīus",
+              "aliī"
+            ]
+          ],
+          "note": "Allen & Greenough §113. Nine common pronominal adjectives take -īus in the genitive and -ī in the dative across all genders!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Indirect Statement (Oratio Obliqua): perfacile esse … potiri",
+          "rule": "Caesar reports Orgetorix’s pitch without a verb of saying: “[saying that] it was very easy (perfacile esse) to gain sovereignty over all Gaul (totius Galliae imperio potiri).”"
+        },
+        {
+          "title": "cum Causal + Subjunctive (cum virtute omnibus praestarent)",
+          "rule": "cum (“since”) always takes the subjunctive: “since they excelled everyone in valor.” Note that praestō takes the dative (omnibus)."
+        },
+        {
+          "title": "Deponent potior + Ablative (imperio potiri)",
+          "rule": "Five common deponent verbs (ūtor, fruor, fungor, potior, vescor) take their direct object in the ablative: imperiō potīrī = “to gain control of sovereignty.”"
+        }
+      ],
+      "practiceTitle": "B.G. I.2.2",
+      "practice": [
+        {
+          "id": "c9_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Perfacile esse totius Galliae imperio potiri.",
+          "prompt": "Translate into English:",
+          "options": [
+            "That it was very easy to gain sovereignty over all Gaul.",
+            "That all Gaul was divided into three parts.",
+            "That the Helvetii were bounded by the Rhine.",
+            "That Orgetorix had seized the kingdom."
+          ],
+          "answer": "That it was very easy to gain sovereignty over all Gaul.",
+          "yes": "Yes. Perfacile esse totius Galliae imperio potiri. = That it was very easy to gain sovereignty over all Gaul.",
+          "no": "Check the Latin: Perfacile esse totius Galliae imperio potiri. = That it was very easy to gain sovereignty over all Gaul."
+        },
+        {
+          "id": "c9_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Cum virtute omnibus praestarent.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Since they excelled everyone in valor.",
+            "When they fought with the Germans.",
+            "Although they were hemmed in by mountains.",
+            "Because they were farthest from the Province."
+          ],
+          "answer": "Since they excelled everyone in valor.",
+          "yes": "Yes. Cum virtute omnibus praestarent. = Since they excelled everyone in valor.",
+          "no": "Check the Latin: Cum virtute omnibus praestarent. = Since they excelled everyone in valor."
+        },
+        {
+          "id": "c9_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Since they excelled everyone in valor.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "cum",
+            "virtute",
+            "omnibus",
+            "praestarent"
+          ],
+          "target": [
+            "cum",
+            "virtute",
+            "omnibus",
+            "praestarent"
+          ],
+          "yes": "Yes. cum virtute omnibus praestarent.",
+          "no": "Order: cum virtute omnibus praestarent.",
+          "clauses": [
+            [
+              [
+                "cum"
+              ],
+              [
+                "virtute"
+              ],
+              [
+                "omnibus"
+              ],
+              [
+                "praestarent"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c9_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“To gain sovereignty over all Gaul.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "totius",
+            "Galliae",
+            "imperio",
+            "potiri"
+          ],
+          "target": [
+            "totius",
+            "Galliae",
+            "imperio",
+            "potiri"
+          ],
+          "yes": "Yes. totius Galliae imperio potiri.",
+          "no": "Order: totius Galliae imperio potiri.",
+          "clauses": [
+            [
+              [
+                "totius",
+                "Galliae"
+              ],
+              [
+                "imperio"
+              ],
+              [
+                "potiri"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "10": {
+      "id": "10",
+      "title": "undique loci natura continentur",
+      "verses": "B.G. I.2.3",
+      "passages": [
+        {
+          "ref": "B.G. I.2.3",
+          "tokens": [
+            {
+              "word": "Id",
+              "gloss": "this (acc. sg. neut.)",
+              "after": " "
+            },
+            {
+              "word": "hoc",
+              "gloss": "on this account (abl. of cause)",
+              "after": " "
+            },
+            {
+              "word": "facilius",
+              "gloss": "more easily (comp. adv.)",
+              "after": " "
+            },
+            {
+              "word": "iis",
+              "gloss": "them (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "persuasit",
+              "gloss": "he persuaded",
+              "after": ", "
+            },
+            {
+              "word": "quod",
+              "gloss": "because",
+              "after": " "
+            },
+            {
+              "word": "undique",
+              "gloss": "on all sides",
+              "after": " "
+            },
+            {
+              "word": "loci",
+              "gloss": "of the place (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "natura",
+              "gloss": "by the nature (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Helvetii",
+              "gloss": "the Helvetii",
+              "after": " "
+            },
+            {
+              "word": "continentur",
+              "gloss": "are hemmed in",
+              "after": ": "
+            },
+            {
+              "word": "una",
+              "gloss": "one",
+              "after": " "
+            },
+            {
+              "word": "ex",
+              "gloss": "on / from",
+              "after": " "
+            },
+            {
+              "word": "parte",
+              "gloss": "side (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "flumine",
+              "gloss": "by the river",
+              "after": " "
+            },
+            {
+              "word": "Rheno",
+              "gloss": "Rhine",
+              "after": " "
+            },
+            {
+              "word": "latissimo",
+              "gloss": "very wide (superl.)",
+              "after": " "
+            },
+            {
+              "word": "atque",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "altissimo",
+              "gloss": "very deep (superl.)",
+              "after": ", "
+            },
+            {
+              "word": "altera",
+              "gloss": "on a second",
+              "after": " "
+            },
+            {
+              "word": "ex",
+              "gloss": "from / on",
+              "after": " "
+            },
+            {
+              "word": "parte",
+              "gloss": "side",
+              "after": " "
+            },
+            {
+              "word": "monte",
+              "gloss": "by mountain (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Iura",
+              "gloss": "Jura",
+              "after": " "
+            },
+            {
+              "word": "altissimo",
+              "gloss": "very high",
+              "after": "; "
+            },
+            {
+              "word": "tertia",
+              "gloss": "on the third",
+              "after": " "
+            },
+            {
+              "word": "lacu",
+              "gloss": "by Lake (abl. sg. 4th decl.)",
+              "after": " "
+            },
+            {
+              "word": "Lemanno",
+              "gloss": "Geneva / Leman",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "flumine",
+              "gloss": "river",
+              "after": " "
+            },
+            {
+              "word": "Rhodano",
+              "gloss": "Rhone",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "facilius (comp. adv.)",
+          "more easily"
+        ],
+        [
+          "undique",
+          "on all sides, from everywhere"
+        ],
+        [
+          "locus, -ī (m.)",
+          "place, position"
+        ],
+        [
+          "nātūra, -ae (f.)",
+          "nature, character"
+        ],
+        [
+          "lātus, -a, -um",
+          "wide, broad (lātissimus = very wide)"
+        ],
+        [
+          "altus, -a, -um",
+          "high, deep (altissimus = very deep / very high)"
+        ],
+        [
+          "lacus, -ūs (m., 4th decl.)",
+          "lake (lacū Lemannō = Lake Geneva)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "altus_meaning",
+          "label": "Superlative Intensives in Caesar (“very …”)",
+          "columns": [
+            "Form",
+            "Two Meanings of Superlative"
+          ],
+          "rows": [
+            [
+              "lātissimus",
+              "widest OR very wide"
+            ],
+            [
+              "altissimus",
+              "highest/deepest OR very high / very deep"
+            ],
+            [
+              "fortissimus",
+              "bravest OR very brave"
+            ]
+          ],
+          "note": "In Latin, superlatives without a comparison group mean “very …” (flūmine lātissimō atque altissimō = “a very wide and very deep river”)."
+        }
+      ],
+      "rules": [
+        {
+          "title": "altus Means Both “High” and “Deep”!",
+          "rule": "In the same sentence, Caesar calls the Rhine altissimō (“very deep”) and Mount Jura altissimō (“very high”) — Latin views vertical distance in either direction as altus."
+        },
+        {
+          "title": "Preposition Between Adjective & Noun (una ex parte)",
+          "rule": "Latin regularly tucks a monosyllabic preposition between an adjective and its noun: ūnā ex parte (“on one side”), quā dē causā (“for which reason”)."
+        },
+        {
+          "title": "Fourth Declension lacu Lemanno",
+          "rule": "lacus, -ūs (“lake”) is 4th declension, giving ablative singular lacū (matching cultū in Lesson 4)."
+        }
+      ],
+      "practiceTitle": "B.G. I.2.3",
+      "practice": [
+        {
+          "id": "c10_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Id hoc facilius iis persuasit, quod undique loci natura Helvetii continentur.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He persuaded them of this the more easily because the Helvetii are hemmed in on all sides by the nature of the place.",
+            "He persuaded them to cross the Rhine because it was very narrow.",
+            "The Helvetii hemmed in the Germans on all sides.",
+            "Because the terrain was open, they marched out easily."
+          ],
+          "answer": "He persuaded them of this the more easily because the Helvetii are hemmed in on all sides by the nature of the place.",
+          "yes": "Yes. Id hoc facilius iis persuasit, quod undique loci natura Helvetii continentur. = He persuaded them of this the more easily because the Helvetii are hemmed in on all sides by the nature of the place.",
+          "no": "Check the Latin: Id hoc facilius iis persuasit, quod undique loci natura Helvetii continentur. = He persuaded them of this the more easily because the Helvetii are hemmed in on all sides by the nature of the place."
+        },
+        {
+          "id": "c10_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Una ex parte flumine Rheno latissimo atque altissimo.",
+          "prompt": "Translate into English:",
+          "options": [
+            "On one side by the very wide and very deep river Rhine.",
+            "On the third side by Lake Geneva and the Rhone.",
+            "On the other side by the very high Jura mountain.",
+            "Across the Rhine where the Germans dwell."
+          ],
+          "answer": "On one side by the very wide and very deep river Rhine.",
+          "yes": "Yes. Una ex parte flumine Rheno latissimo atque altissimo. = On one side by the very wide and very deep river Rhine.",
+          "no": "Check the Latin: Una ex parte flumine Rheno latissimo atque altissimo. = On one side by the very wide and very deep river Rhine."
+        },
+        {
+          "id": "c10_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“The Helvetii are hemmed in on all sides by the nature of the place.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "undique",
+            "loci",
+            "natura",
+            "Helvetii",
+            "continentur"
+          ],
+          "target": [
+            "undique",
+            "loci",
+            "natura",
+            "Helvetii",
+            "continentur"
+          ],
+          "yes": "Yes. undique loci natura Helvetii continentur.",
+          "no": "Order: undique loci natura Helvetii continentur.",
+          "clauses": [
+            [
+              [
+                "undique"
+              ],
+              [
+                "loci",
+                "natura"
+              ],
+              [
+                "Helvetii"
+              ],
+              [
+                "continentur"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c10_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“On one side by the river Rhine.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "una",
+            "ex",
+            "parte",
+            "flumine",
+            "Rheno"
+          ],
+          "target": [
+            "una",
+            "ex",
+            "parte",
+            "flumine",
+            "Rheno"
+          ],
+          "yes": "Yes. una ex parte flumine Rheno.",
+          "no": "Order: una ex parte flumine Rheno.",
+          "clauses": [
+            [
+              [
+                "una",
+                "ex",
+                "parte"
+              ],
+              [
+                "flumine",
+                "Rheno"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "11": {
+      "id": "11",
+      "title": "magno dolore adficiebantur",
+      "verses": "B.G. I.2.4–6",
+      "passages": [
+        {
+          "ref": "B.G. I.2.4–5",
+          "tokens": [
+            {
+              "word": "His",
+              "gloss": "by these",
+              "after": " "
+            },
+            {
+              "word": "rebus",
+              "gloss": "things (abl. pl. 5th decl.)",
+              "after": " "
+            },
+            {
+              "word": "fiebat",
+              "gloss": "it came about (3rd sg. impf. of fīō)",
+              "after": " "
+            },
+            {
+              "word": "ut",
+              "gloss": "that (+ subj. — result clause)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "both",
+              "after": " "
+            },
+            {
+              "word": "minus",
+              "gloss": "less",
+              "after": " "
+            },
+            {
+              "word": "late",
+              "gloss": "widely",
+              "after": " "
+            },
+            {
+              "word": "vagarentur",
+              "gloss": "they could roam (3rd pl. impf. subj. dep.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "minus",
+              "gloss": "less",
+              "after": " "
+            },
+            {
+              "word": "facile",
+              "gloss": "easily",
+              "after": " "
+            },
+            {
+              "word": "finitimis",
+              "gloss": "upon their neighbors (dat. pl.)",
+              "after": " "
+            },
+            {
+              "word": "bellum",
+              "gloss": "war",
+              "after": " "
+            },
+            {
+              "word": "inferre",
+              "gloss": "to bring / wage (pres. inf.)",
+              "after": " "
+            },
+            {
+              "word": "possent",
+              "gloss": "they could (3rd pl. impf. subj.)",
+              "after": "; "
+            },
+            {
+              "word": "qua",
+              "gloss": "on which",
+              "after": " "
+            },
+            {
+              "word": "ex",
+              "gloss": "from",
+              "after": " "
+            },
+            {
+              "word": "parte",
+              "gloss": "score / account",
+              "after": " "
+            },
+            {
+              "word": "homines",
+              "gloss": "men",
+              "after": " "
+            },
+            {
+              "word": "bellandi",
+              "gloss": "of waging war (gen. gerund)",
+              "after": " "
+            },
+            {
+              "word": "cupidi",
+              "gloss": "desirous, eager (nom. pl.)",
+              "after": " "
+            },
+            {
+              "word": "magno",
+              "gloss": "with great",
+              "after": " "
+            },
+            {
+              "word": "dolore",
+              "gloss": "grief / vexation (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "adficiebantur",
+              "gloss": "they were afflicted (3rd pl. impf. pass.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "rēs, reī (f., 5th decl.)",
+          "thing, matter, affair (hīs rēbus = by these things)"
+        ],
+        [
+          "fīō, fierī (fīēbat)",
+          "to happen, come about, be made"
+        ],
+        [
+          "minus",
+          "less"
+        ],
+        [
+          "vagor, -ārī",
+          "to roam, wander (deponent)"
+        ],
+        [
+          "fīnitimus, -a, -um",
+          "neighboring (fīnitimī = neighbors)"
+        ],
+        [
+          "īnferō, īnferre (+ dat.)",
+          "to bring upon, wage (war) against"
+        ],
+        [
+          "possum, posse",
+          "to be able (possent = they could)"
+        ],
+        [
+          "bellō, -āre",
+          "to wage war (bellandī = of waging war, gerund)"
+        ],
+        [
+          "cupidus, -a, -um (+ gen.)",
+          "eager for, desirous of"
+        ],
+        [
+          "dolor, dolōris (m.)",
+          "pain, grief, vexation"
+        ],
+        [
+          "adficiō, -ere",
+          "to affect, afflict (adficiēbantur = were afflicted)"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "decl5_res",
+          "label": "Fifth Declension (rēs, “thing, matter”)",
+          "columns": [
+            "Singular",
+            "Plural"
+          ],
+          "rows": [
+            [
+              "Nom. rēs",
+              "rēs"
+            ],
+            [
+              "Gen. reī",
+              "rērum"
+            ],
+            [
+              "Dat. reī",
+              "rēbus"
+            ],
+            [
+              "Acc. rem",
+              "rēs"
+            ],
+            [
+              "Abl. rē",
+              "rēbus (hīs rēbus)"
+            ]
+          ],
+          "note": "rēs and diēs are the two 5th-declension workhorses of Latin — master them and you know 90% of all 5th-declension occurrences!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "Substantive Result Clause (His rebus fiebat ut … possent)",
+          "rule": "After fīēbat (“it happened / came about”), ut + imperfect subjunctive expresses the result: “from these circumstances it came about that they could roam less widely.”"
+        },
+        {
+          "title": "The Gerund (homines bellandi cupidi)",
+          "rule": "A gerund is a verbal noun in -nd- (“-ing”): bellandī (genitive) depends on cupidī (“men eager for waging war”)."
+        },
+        {
+          "title": "Imperfect Passive (-bātur / -bantur: adficiebantur)",
+          "rule": "Combine the imperfect marker -ba- with passive -ntur: adficiēbantur = “they were continually afflicted / vexed.”"
+        }
+      ],
+      "practiceTitle": "B.G. I.2.4–5",
+      "practice": [
+        {
+          "id": "c11_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "His rebus fiebat ut minus late vagarentur.",
+          "prompt": "Translate into English:",
+          "options": [
+            "From these things it came about that they could roam less widely.",
+            "Because of these things they decided to stay at home.",
+            "They wandered far and wide across Gaul.",
+            "They waged war easily upon their neighbors."
+          ],
+          "answer": "From these things it came about that they could roam less widely.",
+          "yes": "Yes. His rebus fiebat ut minus late vagarentur. = From these things it came about that they could roam less widely.",
+          "no": "Check the Latin: His rebus fiebat ut minus late vagarentur. = From these things it came about that they could roam less widely."
+        },
+        {
+          "id": "c11_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Homines bellandi cupidi magno dolore adficiebantur.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Men eager for waging war were afflicted with great vexation.",
+            "Men eager for peace persuaded the neighbors.",
+            "The Helvetii afflicted their neighbors with great grief.",
+            "They had narrow borders for their multitude."
+          ],
+          "answer": "Men eager for waging war were afflicted with great vexation.",
+          "yes": "Yes. Homines bellandi cupidi magno dolore adficiebantur. = Men eager for waging war were afflicted with great vexation.",
+          "no": "Check the Latin: Homines bellandi cupidi magno dolore adficiebantur. = Men eager for waging war were afflicted with great vexation."
+        },
+        {
+          "id": "c11_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Men eager for waging war.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "homines",
+            "bellandi",
+            "cupidi"
+          ],
+          "target": [
+            "homines",
+            "bellandi",
+            "cupidi"
+          ],
+          "yes": "Yes. homines bellandi cupidi.",
+          "no": "Order: homines bellandi cupidi.",
+          "clauses": [
+            [
+              [
+                "homines"
+              ],
+              [
+                "bellandi",
+                "cupidi"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c11_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“They were afflicted with great grief.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "magno",
+            "dolore",
+            "adficiebantur"
+          ],
+          "target": [
+            "magno",
+            "dolore",
+            "adficiebantur"
+          ],
+          "yes": "Yes. magno dolore adficiebantur.",
+          "no": "Order: magno dolore adficiebantur.",
+          "clauses": [
+            [
+              [
+                "magno",
+                "dolore"
+              ],
+              [
+                "adficiebantur"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "12": {
+      "id": "12",
+      "title": "pacem et amicitiam confirmare",
+      "verses": "B.G. I.3.1–2",
+      "passages": [
+        {
+          "ref": "B.G. I.3.1–2",
+          "tokens": [
+            {
+              "word": "His",
+              "gloss": "by these",
+              "after": " "
+            },
+            {
+              "word": "rebus",
+              "gloss": "things",
+              "after": " "
+            },
+            {
+              "word": "adducti",
+              "gloss": "led on / influenced (perf. part.)",
+              "after": " "
+            },
+            {
+              "word": "constituerunt",
+              "gloss": "they decided (3rd pl. perf.)",
+              "after": " "
+            },
+            {
+              "word": "iumentorum",
+              "gloss": "of pack-animals (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "carrorum",
+              "gloss": "of wagons (gen. pl.)",
+              "after": " "
+            },
+            {
+              "word": "quam",
+              "gloss": "as … as possible",
+              "after": " "
+            },
+            {
+              "word": "maximum",
+              "gloss": "greatest (superl.)",
+              "after": " "
+            },
+            {
+              "word": "numerum",
+              "gloss": "number (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "coemere",
+              "gloss": "to buy up (pres. inf.)",
+              "after": ", "
+            },
+            {
+              "word": "cum",
+              "gloss": "with",
+              "after": " "
+            },
+            {
+              "word": "proximis",
+              "gloss": "nearest",
+              "after": " "
+            },
+            {
+              "word": "civitatibus",
+              "gloss": "states (abl. pl.)",
+              "after": " "
+            },
+            {
+              "word": "pacem",
+              "gloss": "peace (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "amicitiam",
+              "gloss": "friendship (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "confirmare",
+              "gloss": "to establish (pres. inf.)",
+              "after": ". "
+            },
+            {
+              "word": "Ad",
+              "gloss": "for (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "eas",
+              "gloss": "these",
+              "after": " "
+            },
+            {
+              "word": "res",
+              "gloss": "things",
+              "after": " "
+            },
+            {
+              "word": "conficiendas",
+              "gloss": "to be accomplished (gerundive!)",
+              "after": " "
+            },
+            {
+              "word": "biennium",
+              "gloss": "two years (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "sibi",
+              "gloss": "for themselves (dat.)",
+              "after": " "
+            },
+            {
+              "word": "satis",
+              "gloss": "enough",
+              "after": " "
+            },
+            {
+              "word": "esse",
+              "gloss": "to be",
+              "after": " "
+            },
+            {
+              "word": "duxerunt",
+              "gloss": "they reckoned / thought (3rd pl. perf.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "addūcō, -ere, -dūxī, -ductus",
+          "to lead on, influence"
+        ],
+        [
+          "cōnstituō, -ere, -stituī",
+          "to decide, determine"
+        ],
+        [
+          "iūmentum, -ī (n.)",
+          "pack-animal, beast of burden"
+        ],
+        [
+          "carrus, -ī (m.)",
+          "wagon, cart"
+        ],
+        [
+          "quam + superlative",
+          "as … as possible (quam maximum = as great as possible)"
+        ],
+        [
+          "coemō, -ere",
+          "to buy up"
+        ],
+        [
+          "pāx, pācis (f.)",
+          "peace"
+        ],
+        [
+          "amīcitia, -ae (f.)",
+          "friendship"
+        ],
+        [
+          "cōnfirmō, -āre",
+          "to establish, strengthen, confirm"
+        ],
+        [
+          "cōnficiō, -ere",
+          "to finish, accomplish"
+        ],
+        [
+          "biennium, -ī (n.)",
+          "a period of two years"
+        ],
+        [
+          "dūcō, -ere, dūxī",
+          "to lead; to consider, reckon"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "ad_gerundive",
+          "label": "ad + Gerundive = Purpose (“for doing X”)",
+          "columns": [
+            "Phrase in Caesar",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "ad eās rēs cōnficiendās",
+              "for accomplishing these things"
+            ],
+            [
+              "ad effēminandōs animōs (I.1.3)",
+              "for weakening minds / spirits"
+            ],
+            [
+              "ad proficīscendum (I.3.1, gerund)",
+              "for setting out"
+            ]
+          ],
+          "note": "One of Caesar’s favorite shortcuts for purpose: ad + accusative noun + gerundive (-ndus, -nda, -ndum) agreeing with it!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "quam + Superlative (quam maximum numerum)",
+          "rule": "quam before a superlative means “as … as possible”: quam maximum numerum = “as large a number as possible.”"
+        },
+        {
+          "title": "ad + Gerundive of Purpose (Ad eas res conficiendas)",
+          "rule": "cōnficiendās is a gerundive (verbal adjective in -nd-) agreeing with eās rēs: “for accomplishing these things.”"
+        },
+        {
+          "title": "duco = “consider / reckon” + Indirect Statement",
+          "rule": "dūxērunt here means “they considered” (not “led”), introducing indirect statement: biennium sibi satis esse (“that two years was enough for them”)."
+        }
+      ],
+      "practiceTitle": "B.G. I.3.1–2",
+      "practice": [
+        {
+          "id": "c12_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Cum proximis civitatibus pacem et amicitiam confirmare constituerunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "They decided to establish peace and friendship with the nearest states.",
+            "They decided to wage war against the nearest states.",
+            "The nearest states established peace with Orgetorix.",
+            "They bought up wagons from the nearest states."
+          ],
+          "answer": "They decided to establish peace and friendship with the nearest states.",
+          "yes": "Yes. Cum proximis civitatibus pacem et amicitiam confirmare constituerunt. = They decided to establish peace and friendship with the nearest states.",
+          "no": "Check the Latin: Cum proximis civitatibus pacem et amicitiam confirmare constituerunt. = They decided to establish peace and friendship with the nearest states."
+        },
+        {
+          "id": "c12_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Ad eas res conficiendas biennium sibi satis esse duxerunt.",
+          "prompt": "Translate into English:",
+          "options": [
+            "They considered two years enough for themselves to accomplish these things.",
+            "They accomplished all these things in two years.",
+            "They led their troops out for two years.",
+            "In the third year they confirmed the departure by law."
+          ],
+          "answer": "They considered two years enough for themselves to accomplish these things.",
+          "yes": "Yes. Ad eas res conficiendas biennium sibi satis esse duxerunt. = They considered two years enough for themselves to accomplish these things.",
+          "no": "Check the Latin: Ad eas res conficiendas biennium sibi satis esse duxerunt. = They considered two years enough for themselves to accomplish these things."
+        },
+        {
+          "id": "c12_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“To establish peace and friendship.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "pacem",
+            "et",
+            "amicitiam",
+            "confirmare"
+          ],
+          "target": [
+            "pacem",
+            "et",
+            "amicitiam",
+            "confirmare"
+          ],
+          "yes": "Yes. pacem et amicitiam confirmare.",
+          "no": "Order: pacem et amicitiam confirmare.",
+          "clauses": [
+            [
+              [
+                "pacem",
+                "et",
+                "amicitiam"
+              ],
+              [
+                "confirmare"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c12_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“For accomplishing these things.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "ad",
+            "eas",
+            "res",
+            "conficiendas"
+          ],
+          "target": [
+            "ad",
+            "eas",
+            "res",
+            "conficiendas"
+          ],
+          "yes": "Yes. ad eas res conficiendas.",
+          "no": "Order: ad eas res conficiendas.",
+          "clauses": [
+            [
+              [
+                "ad",
+                "eas",
+                "res",
+                "conficiendas"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "13": {
+      "id": "13",
+      "title": "Orgetorix deligitur",
+      "verses": "B.G. I.3.3–4",
+      "passages": [
+        {
+          "ref": "B.G. I.3.3–4",
+          "tokens": [
+            {
+              "word": "Ad",
+              "gloss": "for",
+              "after": " "
+            },
+            {
+              "word": "eas",
+              "gloss": "these",
+              "after": " "
+            },
+            {
+              "word": "res",
+              "gloss": "things",
+              "after": " "
+            },
+            {
+              "word": "conficiendas",
+              "gloss": "to be accomplished",
+              "after": " "
+            },
+            {
+              "word": "Orgetorix",
+              "gloss": "Orgetorix",
+              "after": " "
+            },
+            {
+              "word": "deligitur",
+              "gloss": "is chosen (hist. pres. pass.)",
+              "after": ". "
+            },
+            {
+              "word": "Is",
+              "gloss": "he",
+              "after": " "
+            },
+            {
+              "word": "sibi",
+              "gloss": "upon himself (dat.)",
+              "after": " "
+            },
+            {
+              "word": "legationem",
+              "gloss": "an embassy (acc. sg.)",
+              "after": " "
+            },
+            {
+              "word": "ad",
+              "gloss": "to",
+              "after": " "
+            },
+            {
+              "word": "civitates",
+              "gloss": "the states (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "suscipit",
+              "gloss": "undertakes (hist. pres.)",
+              "after": ". "
+            },
+            {
+              "word": "In",
+              "gloss": "on",
+              "after": " "
+            },
+            {
+              "word": "eo",
+              "gloss": "that",
+              "after": " "
+            },
+            {
+              "word": "itinere",
+              "gloss": "journey (abl. sg. of iter)",
+              "after": " "
+            },
+            {
+              "word": "persuadet",
+              "gloss": "he persuades",
+              "after": " "
+            },
+            {
+              "word": "Castico",
+              "gloss": "Casticus (dat.)",
+              "after": ", "
+            },
+            {
+              "word": "cujus",
+              "gloss": "whose",
+              "after": " "
+            },
+            {
+              "word": "pater",
+              "gloss": "father",
+              "after": " "
+            },
+            {
+              "word": "regnum",
+              "gloss": "royal power",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "among",
+              "after": " "
+            },
+            {
+              "word": "Sequanis",
+              "gloss": "the Sequani",
+              "after": " "
+            },
+            {
+              "word": "multos",
+              "gloss": "for many (acc. of duration)",
+              "after": " "
+            },
+            {
+              "word": "annos",
+              "gloss": "years (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "obtinuerat",
+              "gloss": "had held (3rd sg. plupf.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "a",
+              "gloss": "by",
+              "after": " "
+            },
+            {
+              "word": "senatu",
+              "gloss": "the Senate (abl. sg. 4th decl.)",
+              "after": " "
+            },
+            {
+              "word": "populi",
+              "gloss": "of the people",
+              "after": " "
+            },
+            {
+              "word": "Romani",
+              "gloss": "Roman",
+              "after": " "
+            },
+            {
+              "word": "amicus",
+              "gloss": "friend (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "appellatus",
+              "gloss": "called",
+              "after": " "
+            },
+            {
+              "word": "erat",
+              "gloss": "had been (plupf. pass.)",
+              "after": ", "
+            },
+            {
+              "word": "ut",
+              "gloss": "that",
+              "after": " "
+            },
+            {
+              "word": "regnum",
+              "gloss": "royal power",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "in",
+              "after": " "
+            },
+            {
+              "word": "civitate",
+              "gloss": "state",
+              "after": " "
+            },
+            {
+              "word": "sua",
+              "gloss": "his own",
+              "after": " "
+            },
+            {
+              "word": "occuparet",
+              "gloss": "he should seize (impf. subj.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "dēligō, -ere",
+          "to choose, select (dēligitur = is chosen)"
+        ],
+        [
+          "lēgātiō, -ōnis (f.)",
+          "embassy, diplomatic mission"
+        ],
+        [
+          "suscipiō, -ere",
+          "to undertake, take up"
+        ],
+        [
+          "iter, itineris (n.)",
+          "journey, march, road (itinere = abl. sg.)"
+        ],
+        [
+          "annus, -ī (m.)",
+          "year (multōs annōs = for many years)"
+        ],
+        [
+          "senātus, -ūs (m., 4th decl.)",
+          "the Senate"
+        ],
+        [
+          "populus, -ī (m.)",
+          "people, nation"
+        ],
+        [
+          "amīcus, -ī (m.)",
+          "friend, ally"
+        ],
+        [
+          "occupō, -āre",
+          "to seize, take possession of"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "plupf_act_pass",
+          "label": "Pluperfect Active vs. Pluperfect Passive",
+          "columns": [
+            "Active (had …ed)",
+            "Passive (had been …ed)"
+          ],
+          "rows": [
+            [
+              "obtinuerat — he had held",
+              "appellātus erat — he had been called"
+            ],
+            [
+              "fēcerat — he had made",
+              "dēlēctus erat — he had been chosen"
+            ]
+          ],
+          "note": "Perfect stem + erat = Pluperfect Active; Perfect Passive Participle + erat = Pluperfect Passive."
+        }
+      ],
+      "rules": [
+        {
+          "title": "Historical Present (deligitur, suscipit, persuadet)",
+          "rule": "Caesar switches to present-tense verbs right in the middle of past narrative to make the action vivid — translate them in the past (“was chosen, undertook, persuaded”)."
+        },
+        {
+          "title": "Accusative of Duration of Time (multos annos)",
+          "rule": "While “time when” uses the ablative, “how long” uses the bare accusative: multōs annōs obtinuerat = “he had held for many years” (Allen & Greenough §423)."
+        },
+        {
+          "title": "Irregular Third Declension iter, itineris",
+          "rule": "iter (“journey, march”) looks short in the nominative, but its stem is itiner-: in eō itinere (“on that journey”)."
+        }
+      ],
+      "practiceTitle": "B.G. I.3.3–4",
+      "practice": [
+        {
+          "id": "c13_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Ad eas res conficiendas Orgetorix deligitur.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Orgetorix is chosen to accomplish these things.",
+            "Orgetorix chooses two years to accomplish these things.",
+            "The Senate chooses Orgetorix as a friend.",
+            "Orgetorix persuades the states to choose him."
+          ],
+          "answer": "Orgetorix is chosen to accomplish these things.",
+          "yes": "Yes. Ad eas res conficiendas Orgetorix deligitur. = Orgetorix is chosen to accomplish these things.",
+          "no": "Check the Latin: Ad eas res conficiendas Orgetorix deligitur. = Orgetorix is chosen to accomplish these things."
+        },
+        {
+          "id": "c13_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Cujus pater regnum in Sequanis multos annos obtinuerat.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Whose father had held royal power among the Sequani for many years.",
+            "Whose father seized royal power from the Sequani.",
+            "Who had been called a friend by the Sequani.",
+            "Whose brother held leadership in the state."
+          ],
+          "answer": "Whose father had held royal power among the Sequani for many years.",
+          "yes": "Yes. Cujus pater regnum in Sequanis multos annos obtinuerat. = Whose father had held royal power among the Sequani for many years.",
+          "no": "Check the Latin: Cujus pater regnum in Sequanis multos annos obtinuerat. = Whose father had held royal power among the Sequani for many years."
+        },
+        {
+          "id": "c13_3",
+          "kind": "choose",
+          "ref": "Exercise 1.3",
+          "greek": "Et a senatu populi Romani amicus appellatus erat.",
+          "prompt": "Translate into English:",
+          "options": [
+            "And had been called a friend by the Senate of the Roman people.",
+            "And persuaded the Senate of the Roman people.",
+            "And undertook an embassy to the Roman Senate.",
+            "And waged war against the Roman people."
+          ],
+          "answer": "And had been called a friend by the Senate of the Roman people.",
+          "yes": "Yes. Et a senatu populi Romani amicus appellatus erat. = And had been called a friend by the Senate of the Roman people.",
+          "no": "Check the Latin: Et a senatu populi Romani amicus appellatus erat. = And had been called a friend by the Senate of the Roman people."
+        },
+        {
+          "id": "c13_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“Orgetorix is chosen for accomplishing these things.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "ad",
+            "eas",
+            "res",
+            "conficiendas",
+            "Orgetorix",
+            "deligitur"
+          ],
+          "target": [
+            "ad",
+            "eas",
+            "res",
+            "conficiendas",
+            "Orgetorix",
+            "deligitur"
+          ],
+          "yes": "Yes. ad eas res conficiendas Orgetorix deligitur.",
+          "no": "Order: ad eas res conficiendas Orgetorix deligitur.",
+          "clauses": [
+            [
+              [
+                "ad",
+                "eas",
+                "res",
+                "conficiendas"
+              ],
+              [
+                "Orgetorix"
+              ],
+              [
+                "deligitur"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c13_5",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“He had been called a friend by the Senate.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "a",
+            "senatu",
+            "amicus",
+            "appellatus",
+            "erat"
+          ],
+          "target": [
+            "a",
+            "senatu",
+            "amicus",
+            "appellatus",
+            "erat"
+          ],
+          "yes": "Yes. a senatu amicus appellatus erat.",
+          "no": "Order: a senatu amicus appellatus erat.",
+          "clauses": [
+            [
+              [
+                "a",
+                "senatu"
+              ],
+              [
+                "amicus"
+              ],
+              [
+                "appellatus",
+                "erat"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "14": {
+      "id": "14",
+      "title": "fidem et ius iurandum dant",
+      "verses": "B.G. I.3.5–7",
+      "passages": [
+        {
+          "ref": "B.G. I.3.5–7",
+          "tokens": [
+            {
+              "word": "Perfacile",
+              "gloss": "very easy",
+              "after": " "
+            },
+            {
+              "word": "factu",
+              "gloss": "to do (supine in -ū!)",
+              "after": " "
+            },
+            {
+              "word": "esse",
+              "gloss": "to be",
+              "after": " "
+            },
+            {
+              "word": "illis",
+              "gloss": "to them (dat.)",
+              "after": " "
+            },
+            {
+              "word": "probat",
+              "gloss": "he proves / shows",
+              "after": " "
+            },
+            {
+              "word": "conata",
+              "gloss": "attempts (acc. pl. neut.)",
+              "after": " "
+            },
+            {
+              "word": "perficere",
+              "gloss": "to complete (pres. inf.)",
+              "after": ". "
+            },
+            {
+              "word": "Hac",
+              "gloss": "by this",
+              "after": " "
+            },
+            {
+              "word": "oratione",
+              "gloss": "speech (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "adducti",
+              "gloss": "won over (perf. part.)",
+              "after": " "
+            },
+            {
+              "word": "inter",
+              "gloss": "among",
+              "after": " "
+            },
+            {
+              "word": "se",
+              "gloss": "themselves",
+              "after": " "
+            },
+            {
+              "word": "fidem",
+              "gloss": "pledge of loyalty (acc. sg. 5th decl.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ius",
+              "gloss": "oath (lit. right)",
+              "after": " "
+            },
+            {
+              "word": "iurandum",
+              "gloss": "to be sworn (iūs iūrandum = oath)",
+              "after": " "
+            },
+            {
+              "word": "dant",
+              "gloss": "they give (3rd pl. pres.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "regno",
+              "gloss": "royal power (abl.)",
+              "after": " "
+            },
+            {
+              "word": "occupato",
+              "gloss": "having been seized (Abl. Abs.!)",
+              "after": " "
+            },
+            {
+              "word": "per",
+              "gloss": "through",
+              "after": " "
+            },
+            {
+              "word": "tres",
+              "gloss": "three",
+              "after": " "
+            },
+            {
+              "word": "potentissimos",
+              "gloss": "most powerful (superl.)",
+              "after": " "
+            },
+            {
+              "word": "populos",
+              "gloss": "peoples (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "totius",
+              "gloss": "of all",
+              "after": " "
+            },
+            {
+              "word": "Galliae",
+              "gloss": "Gaul",
+              "after": " "
+            },
+            {
+              "word": "sese",
+              "gloss": "themselves (emphatic sē)",
+              "after": " "
+            },
+            {
+              "word": "potiri",
+              "gloss": "to gain control",
+              "after": " "
+            },
+            {
+              "word": "posse",
+              "gloss": "to be able",
+              "after": " "
+            },
+            {
+              "word": "sperant",
+              "gloss": "they hope (3rd pl. pres.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "factū (supine of faciō)",
+          "to do (perfacile factū = very easy to do)"
+        ],
+        [
+          "probō, -āre",
+          "to prove, show, approve"
+        ],
+        [
+          "cōnātum, -ī (n.)",
+          "attempt, undertaking"
+        ],
+        [
+          "perficiō, -ere",
+          "to finish, carry through"
+        ],
+        [
+          "ōrātiō, -ōnis (f.)",
+          "speech, address"
+        ],
+        [
+          "fidēs, fideī (f., 5th decl.)",
+          "faith, pledge, loyalty"
+        ],
+        [
+          "iūs iūrandum (n.)",
+          "oath (lit. right to be sworn)"
+        ],
+        [
+          "potēns, -entis",
+          "powerful (potentissimus = most powerful)"
+        ],
+        [
+          "spērō, -āre",
+          "to hope, expect"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "bg_ch3_idioms",
+          "label": "High-Frequency Caesar Idioms (B.G. I.1–3)",
+          "columns": [
+            "Latin Idiom",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "bellum gerere / īnferre",
+              "to wage war / to make war upon (+ dat.)"
+            ],
+            [
+              "fidem et iūs iūrandum dare",
+              "to exchange a pledge and oath"
+            ],
+            [
+              "perfacile factū",
+              "very easy to do (ablative supine)"
+            ],
+            [
+              "inter sē",
+              "with / from one another"
+            ]
+          ],
+          "note": "Memorize these four idioms and you’ll recognize them dozens of times across all eight books of Caesar!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "The Ablative Supine in -u (perfacile factu)",
+          "rule": "After adjectives like facilis (“easy”) or mīrābilis (“wonderful”), Latin uses a tiny verbal noun ending in -ū: perfacile factū = “very easy to do” (Allen & Greenough §510)."
+        },
+        {
+          "title": "Ablative Absolute with a Participle (regno occupato)",
+          "rule": "rēgnō occupātō (lit. “royal power having been seized”) translates smoothly as “once they have seized royal power.”"
+        },
+        {
+          "title": "Indirect Statement After sperant (sese potiri posse sperant)",
+          "rule": "spērō (“hope”) takes accusative + infinitive: “they hope that they themselves (sēsē) can (posse) gain mastery (potīrī) over all Gaul.”"
+        }
+      ],
+      "practiceTitle": "B.G. I.3.5–7",
+      "practice": [
+        {
+          "id": "c14_1",
+          "kind": "choose",
+          "ref": "Exercise 1.1",
+          "greek": "Hac oratione adducti inter se fidem et ius iurandum dant.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Won over by this speech, they exchange a pledge and oath with one another.",
+            "Because of this speech, they chose Orgetorix as king.",
+            "They gave an oath to the Roman Senate.",
+            "They differed from one another in speech and laws."
+          ],
+          "answer": "Won over by this speech, they exchange a pledge and oath with one another.",
+          "yes": "Yes. Hac oratione adducti inter se fidem et ius iurandum dant. = Won over by this speech, they exchange a pledge and oath with one another.",
+          "no": "Check the Latin: Hac oratione adducti inter se fidem et ius iurandum dant. = Won over by this speech, they exchange a pledge and oath with one another."
+        },
+        {
+          "id": "c14_2",
+          "kind": "choose",
+          "ref": "Exercise 1.2",
+          "greek": "Regno occupato totius Galliae sese potiri posse sperant.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Once royal power is seized, they hope they can gain mastery over all Gaul.",
+            "After seizing royal power, they marched across the Rhine.",
+            "They hope to establish peace across all Gaul.",
+            "They feared that Orgetorix would seize royal power."
+          ],
+          "answer": "Once royal power is seized, they hope they can gain mastery over all Gaul.",
+          "yes": "Yes. Regno occupato totius Galliae sese potiri posse sperant. = Once royal power is seized, they hope they can gain mastery over all Gaul.",
+          "no": "Check the Latin: Regno occupato totius Galliae sese potiri posse sperant. = Once royal power is seized, they hope they can gain mastery over all Gaul."
+        },
+        {
+          "id": "c14_3",
+          "kind": "tiles",
+          "ref": "Exercise 2.1",
+          "english": "“They exchange a pledge and oath with one another.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "inter",
+            "se",
+            "fidem",
+            "et",
+            "ius",
+            "iurandum",
+            "dant"
+          ],
+          "target": [
+            "inter",
+            "se",
+            "fidem",
+            "et",
+            "ius",
+            "iurandum",
+            "dant"
+          ],
+          "yes": "Yes. inter se fidem et ius iurandum dant.",
+          "no": "Order: inter se fidem et ius iurandum dant.",
+          "clauses": [
+            [
+              [
+                "inter",
+                "se"
+              ],
+              [
+                "fidem",
+                "et",
+                "ius",
+                "iurandum"
+              ],
+              [
+                "dant"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c14_4",
+          "kind": "tiles",
+          "ref": "Exercise 2.2",
+          "english": "“Once royal power is seized.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "regno",
+            "occupato"
+          ],
+          "target": [
+            "regno",
+            "occupato"
+          ],
+          "yes": "Yes. regno occupato.",
+          "no": "Order: regno occupato.",
+          "clauses": [
+            [
+              [
+                "regno",
+                "occupato"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "15": {
+      "id": "15",
+      "title": "Review of B.G. I.1–3",
+      "verses": "B.G. I.1–3",
+      "passages": [
+        {
+          "ref": "B.G. I.1.1",
+          "tokens": [
+            {
+              "word": "Gallia",
+              "gloss": "Gaul (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "est",
+              "gloss": "is (3rd sg. pres.)",
+              "after": " "
+            },
+            {
+              "word": "omnis",
+              "gloss": "as a whole, all (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "divisa",
+              "gloss": "divided (nom. sg. fem.)",
+              "after": " "
+            },
+            {
+              "word": "in",
+              "gloss": "into (+ accusative)",
+              "after": " "
+            },
+            {
+              "word": "partes",
+              "gloss": "parts (acc. pl. fem.)",
+              "after": " "
+            },
+            {
+              "word": "tres",
+              "gloss": "three (acc. pl. fem.)",
+              "after": ","
+            }
+          ]
+        },
+        {
+          "ref": "B.G. I.2.1",
+          "tokens": [
+            {
+              "word": "Apud",
+              "gloss": "among (+ acc.)",
+              "after": " "
+            },
+            {
+              "word": "Helvetios",
+              "gloss": "the Helvetii",
+              "after": " "
+            },
+            {
+              "word": "longe",
+              "gloss": "by far (adv.)",
+              "after": " "
+            },
+            {
+              "word": "nobilissimus",
+              "gloss": "most noble (superl.)",
+              "after": " "
+            },
+            {
+              "word": "fuit",
+              "gloss": "was (perf. of sum)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ditissimus",
+              "gloss": "richest (superl. of dīves)",
+              "after": " "
+            },
+            {
+              "word": "Orgetorix",
+              "gloss": "Orgetorix",
+              "after": ". "
+            },
+            {
+              "word": "Is",
+              "gloss": "he (nom. sg.)",
+              "after": " "
+            },
+            {
+              "word": "Messala",
+              "gloss": "Messala (abl.)",
+              "after": ", "
+            },
+            {
+              "word": "Pisone",
+              "gloss": "Piso (abl.)",
+              "after": " "
+            },
+            {
+              "word": "consulibus",
+              "gloss": "being consuls (abl. pl. — Ablative Absolute!)",
+              "after": " "
+            },
+            {
+              "word": "regni",
+              "gloss": "of royal power (gen. sg.)",
+              "after": " "
+            },
+            {
+              "word": "cupiditate",
+              "gloss": "by desire (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "inductus",
+              "gloss": "led on / induced (perf. pass. part.)",
+              "after": " "
+            }
+          ]
+        },
+        {
+          "ref": "B.G. I.3.7",
+          "tokens": [
+            {
+              "word": "Hac",
+              "gloss": "by this",
+              "after": " "
+            },
+            {
+              "word": "oratione",
+              "gloss": "speech (abl. sg.)",
+              "after": " "
+            },
+            {
+              "word": "adducti",
+              "gloss": "won over (perf. part.)",
+              "after": " "
+            },
+            {
+              "word": "inter",
+              "gloss": "among",
+              "after": " "
+            },
+            {
+              "word": "se",
+              "gloss": "themselves",
+              "after": " "
+            },
+            {
+              "word": "fidem",
+              "gloss": "pledge of loyalty (acc. sg. 5th decl.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "ius",
+              "gloss": "oath (lit. right)",
+              "after": " "
+            },
+            {
+              "word": "iurandum",
+              "gloss": "to be sworn (iūs iūrandum = oath)",
+              "after": " "
+            },
+            {
+              "word": "dant",
+              "gloss": "they give (3rd pl. pres.)",
+              "after": " "
+            },
+            {
+              "word": "et",
+              "gloss": "and",
+              "after": " "
+            },
+            {
+              "word": "regno",
+              "gloss": "royal power (abl.)",
+              "after": " "
+            },
+            {
+              "word": "occupato",
+              "gloss": "having been seized (Abl. Abs.!)",
+              "after": " "
+            },
+            {
+              "word": "per",
+              "gloss": "through",
+              "after": " "
+            },
+            {
+              "word": "tres",
+              "gloss": "three",
+              "after": " "
+            },
+            {
+              "word": "potentissimos",
+              "gloss": "most powerful (superl.)",
+              "after": " "
+            },
+            {
+              "word": "populos",
+              "gloss": "peoples (acc. pl.)",
+              "after": " "
+            },
+            {
+              "word": "totius",
+              "gloss": "of all",
+              "after": " "
+            },
+            {
+              "word": "Galliae",
+              "gloss": "Gaul",
+              "after": " "
+            },
+            {
+              "word": "sese",
+              "gloss": "themselves (emphatic sē)",
+              "after": " "
+            },
+            {
+              "word": "potiri",
+              "gloss": "to gain control",
+              "after": " "
+            },
+            {
+              "word": "posse",
+              "gloss": "to be able",
+              "after": " "
+            },
+            {
+              "word": "sperant",
+              "gloss": "they hope (3rd pl. pres.)",
+              "after": "."
+            }
+          ]
+        }
+      ],
+      "words": [
+        [
+          "Gallia, -ae (f.)",
+          "Gaul"
+        ],
+        [
+          "sum, esse, fuī",
+          "to be (est = is)"
+        ],
+        [
+          "omnis, omne",
+          "all, as a whole, every"
+        ],
+        [
+          "dīvīsus, -a, -um",
+          "divided"
+        ],
+        [
+          "in (+ acc.)",
+          "into, onto"
+        ],
+        [
+          "pars, partis (f.)",
+          "part, region"
+        ],
+        [
+          "trēs, tria",
+          "three"
+        ],
+        [
+          "quī, quae, quod",
+          "who, which (quarum = of which, fem. pl.)"
+        ],
+        [
+          "ūnus, -a, -um",
+          "one"
+        ],
+        [
+          "incolō, -ere, -uī",
+          "to inhabit, dwell in"
+        ],
+        [
+          "Belgae, -ārum (m. pl.)",
+          "the Belgae"
+        ],
+        [
+          "alius, -a, -ud",
+          "another, other"
+        ],
+        [
+          "Aquītānī, -ōrum (m. pl.)",
+          "the Aquitani"
+        ],
+        [
+          "tertius, -a, -um",
+          "third"
+        ],
+        [
+          "lingua, -ae (f.)",
+          "tongue, language"
+        ],
+        [
+          "noster, nostra, nostrum",
+          "our, ours"
+        ],
+        [
+          "appellō, -āre",
+          "to call, name (appellantur = are called)"
+        ],
+        [
+          "hī (nom. pl. of hic)",
+          "these"
+        ],
+        [
+          "īnstitūtum, -ī (n.)",
+          "custom, institution, practice"
+        ],
+        [
+          "lēx, lēgis (f.)",
+          "law"
+        ],
+        [
+          "inter sē",
+          "from one another, among themselves"
+        ],
+        [
+          "differō, differre",
+          "to differ"
+        ],
+        [
+          "ā / ab (+ abl.)",
+          "from, away from"
+        ],
+        [
+          "flūmen, flūminis (n.)",
+          "river"
+        ],
+        [
+          "dīvidō, -ere, dīvīsī",
+          "to divide, separate"
+        ],
+        [
+          "hōrum (gen. pl. of hic)",
+          "of these"
+        ],
+        [
+          "fortis, forte",
+          "brave, strong (fortissimus = bravest)"
+        ],
+        [
+          "proptereā quod",
+          "because, for the reason that"
+        ],
+        [
+          "cultus, -ūs (m., 4th decl.)",
+          "civilization, way of life"
+        ],
+        [
+          "atque",
+          "and, and also"
+        ],
+        [
+          "hūmānitās, -tātis (f.)",
+          "refinement, culture"
+        ],
+        [
+          "prōvincia, -ae (f.)",
+          "the Province (Roman Southern Gaul)"
+        ],
+        [
+          "longissimē",
+          "farthest, most distantly"
+        ],
+        [
+          "absum, abesse",
+          "to be away, be distant"
+        ],
+        [
+          "proximus, -a, -um (+ dat.)",
+          "nearest, closest to"
+        ],
+        [
+          "-que (enclitic)",
+          "and (attached to the end of a word)"
+        ],
+        [
+          "Germānī, -ōrum (m. pl.)",
+          "the Germans"
+        ],
+        [
+          "trāns (+ acc.)",
+          "across, beyond"
+        ],
+        [
+          "Rhēnus, -ī (m.)",
+          "the Rhine"
+        ],
+        [
+          "quibuscum",
+          "with whom (abl. pl. + enclitic cum)"
+        ],
+        [
+          "continenter",
+          "continually, without interruption"
+        ],
+        [
+          "bellum, -ī (n.)",
+          "war"
+        ],
+        [
+          "gerō, gerere, gessī",
+          "to wage, carry on (bellum gerere = wage war)"
+        ],
+        [
+          "quā dē causā",
+          "for this reason, wherefore"
+        ],
+        [
+          "Helvētiī, -ōrum (m. pl.)",
+          "the Helvetii (Swiss Celtic tribe)"
+        ],
+        [
+          "quoque",
+          "also, too (placed after the word it emphasizes)"
+        ],
+        [
+          "reliquus, -a, -um",
+          "remaining, the rest of"
+        ],
+        [
+          "virtūs, virtūtis (f.)",
+          "courage, valor, manliness"
+        ],
+        [
+          "praecēdō, -ere",
+          "to surpass, go before"
+        ],
+        [
+          "cotīdiānus, -a, -um",
+          "daily"
+        ],
+        [
+          "proelium, -ī (n.)",
+          "battle"
+        ],
+        [
+          "contendō, -ere",
+          "to fight, contend, hasten"
+        ],
+        [
+          "fīnis, -is (m.)",
+          "end, border; (pl. fīnēs) territory"
+        ],
+        [
+          "prohibeō, -ēre",
+          "to keep off, prevent, restrain"
+        ],
+        [
+          "aut … aut",
+          "either … or"
+        ],
+        [
+          "obtineō, -ēre",
+          "to hold, occupy, possess"
+        ],
+        [
+          "initium, -ī (n.)",
+          "beginning (initium capere = begin)"
+        ],
+        [
+          "capiō, capere, cēpī",
+          "to take, seize, capture"
+        ],
+        [
+          "contineō, -ēre",
+          "to hold together, bound, hem in"
+        ],
+        [
+          "extrēmus, -a, -um",
+          "outermost, farthest, end of"
+        ],
+        [
+          "orior, orīrī, ortus sum",
+          "to rise, begin (deponent)"
+        ],
+        [
+          "mōns, montis (m.)",
+          "mountain"
+        ],
+        [
+          "pertineō, -ēre",
+          "to extend, reach, pertain to"
+        ],
+        [
+          "apud (+ acc.)",
+          "among, with"
+        ],
+        [
+          "longē",
+          "by far"
+        ],
+        [
+          "nōbilis, -e",
+          "noble, high-born (nōbilissimus = noblest)"
+        ],
+        [
+          "dīves (dītissimus)",
+          "rich, wealthy (richest)"
+        ],
+        [
+          "cōnsul, cōnsulis (m.)",
+          "consul (chief Roman magistrate)"
+        ],
+        [
+          "rēgnum, -ī (n.)",
+          "kingdom, royal power"
+        ],
+        [
+          "cupiditās, -tātis (f.)",
+          "desire, eagerness"
+        ],
+        [
+          "indūcō, -ere, -dūxī, -ductus",
+          "to lead on, induce"
+        ],
+        [
+          "coniūrātiō, -ōnis (f.)",
+          "conspiracy, plot"
+        ],
+        [
+          "cīvitās, -tātis (f.)",
+          "state, tribe, citizenship"
+        ],
+        [
+          "persuādeō, -ēre, -suāsī (+ dat.)",
+          "to persuade"
+        ],
+        [
+          "cōpiae, -ārum (f. pl.)",
+          "troops, forces, supplies"
+        ],
+        [
+          "exeō, exīre, exiī",
+          "to go out, march forth"
+        ],
+        [
+          "perfacilis, -e",
+          "very easy (per- intensifies adjectives)"
+        ],
+        [
+          "cum (+ subj.)",
+          "since, because; when; although"
+        ],
+        [
+          "praestō, -āre (+ dat.)",
+          "to excel, surpass, stand before"
+        ],
+        [
+          "tōtus, -a, -um (gen. tōtīus)",
+          "whole, entire, all"
+        ],
+        [
+          "imperium, -ī (n.)",
+          "command, rule, supreme power, empire"
+        ],
+        [
+          "potior, potīrī (+ abl.)",
+          "to gain possession of, master (deponent)"
+        ],
+        [
+          "facilius (comp. adv.)",
+          "more easily"
+        ],
+        [
+          "undique",
+          "on all sides, from everywhere"
+        ],
+        [
+          "locus, -ī (m.)",
+          "place, position"
+        ],
+        [
+          "nātūra, -ae (f.)",
+          "nature, character"
+        ],
+        [
+          "lātus, -a, -um",
+          "wide, broad (lātissimus = very wide)"
+        ],
+        [
+          "altus, -a, -um",
+          "high, deep (altissimus = very deep / very high)"
+        ],
+        [
+          "lacus, -ūs (m., 4th decl.)",
+          "lake (lacū Lemannō = Lake Geneva)"
+        ],
+        [
+          "rēs, reī (f., 5th decl.)",
+          "thing, matter, affair (hīs rēbus = by these things)"
+        ],
+        [
+          "fīō, fierī (fīēbat)",
+          "to happen, come about, be made"
+        ],
+        [
+          "minus",
+          "less"
+        ],
+        [
+          "vagor, -ārī",
+          "to roam, wander (deponent)"
+        ],
+        [
+          "fīnitimus, -a, -um",
+          "neighboring (fīnitimī = neighbors)"
+        ],
+        [
+          "īnferō, īnferre (+ dat.)",
+          "to bring upon, wage (war) against"
+        ],
+        [
+          "possum, posse",
+          "to be able (possent = they could)"
+        ],
+        [
+          "bellō, -āre",
+          "to wage war (bellandī = of waging war, gerund)"
+        ],
+        [
+          "cupidus, -a, -um (+ gen.)",
+          "eager for, desirous of"
+        ],
+        [
+          "dolor, dolōris (m.)",
+          "pain, grief, vexation"
+        ],
+        [
+          "adficiō, -ere",
+          "to affect, afflict (adficiēbantur = were afflicted)"
+        ],
+        [
+          "addūcō, -ere, -dūxī, -ductus",
+          "to lead on, influence"
+        ],
+        [
+          "cōnstituō, -ere, -stituī",
+          "to decide, determine"
+        ],
+        [
+          "iūmentum, -ī (n.)",
+          "pack-animal, beast of burden"
+        ],
+        [
+          "carrus, -ī (m.)",
+          "wagon, cart"
+        ],
+        [
+          "quam + superlative",
+          "as … as possible (quam maximum = as great as possible)"
+        ],
+        [
+          "coemō, -ere",
+          "to buy up"
+        ],
+        [
+          "pāx, pācis (f.)",
+          "peace"
+        ],
+        [
+          "amīcitia, -ae (f.)",
+          "friendship"
+        ],
+        [
+          "cōnfirmō, -āre",
+          "to establish, strengthen, confirm"
+        ],
+        [
+          "cōnficiō, -ere",
+          "to finish, accomplish"
+        ],
+        [
+          "biennium, -ī (n.)",
+          "a period of two years"
+        ],
+        [
+          "dūcō, -ere, dūxī",
+          "to lead; to consider, reckon"
+        ],
+        [
+          "dēligō, -ere",
+          "to choose, select (dēligitur = is chosen)"
+        ],
+        [
+          "lēgātiō, -ōnis (f.)",
+          "embassy, diplomatic mission"
+        ],
+        [
+          "suscipiō, -ere",
+          "to undertake, take up"
+        ],
+        [
+          "iter, itineris (n.)",
+          "journey, march, road (itinere = abl. sg.)"
+        ],
+        [
+          "annus, -ī (m.)",
+          "year (multōs annōs = for many years)"
+        ],
+        [
+          "senātus, -ūs (m., 4th decl.)",
+          "the Senate"
+        ],
+        [
+          "populus, -ī (m.)",
+          "people, nation"
+        ],
+        [
+          "amīcus, -ī (m.)",
+          "friend, ally"
+        ],
+        [
+          "occupō, -āre",
+          "to seize, take possession of"
+        ],
+        [
+          "factū (supine of faciō)",
+          "to do (perfacile factū = very easy to do)"
+        ],
+        [
+          "probō, -āre",
+          "to prove, show, approve"
+        ],
+        [
+          "cōnātum, -ī (n.)",
+          "attempt, undertaking"
+        ],
+        [
+          "perficiō, -ere",
+          "to finish, carry through"
+        ],
+        [
+          "ōrātiō, -ōnis (f.)",
+          "speech, address"
+        ],
+        [
+          "fidēs, fideī (f., 5th decl.)",
+          "faith, pledge, loyalty"
+        ],
+        [
+          "iūs iūrandum (n.)",
+          "oath (lit. right to be sworn)"
+        ],
+        [
+          "potēns, -entis",
+          "powerful (potentissimus = most powerful)"
+        ],
+        [
+          "spērō, -āre",
+          "to hope, expect"
+        ]
+      ],
+      "chartExtra": [
+        {
+          "value": "caesar_syntax_summary",
+          "label": "Caesar B.G. I.1–3 Syntax Toolkit",
+          "columns": [
+            "Construction",
+            "Signature Example from B.G. I.1–3"
+          ],
+          "rows": [
+            [
+              "Ablative Absolute",
+              "Messālā, Pīsōne cōnsulibus · rēgnō occupātō"
+            ],
+            [
+              "Indirect Statement (Acc. + Inf.)",
+              "perfacile esse … potīrī · sēsē potīrī posse spērant"
+            ],
+            [
+              "Purpose & Result (ut + Subj.)",
+              "persuāsit ut exīrent · fīēbat ut vagārentur"
+            ],
+            [
+              "ad + Gerundive (Purpose)",
+              "ad eās rēs cōnficiendās"
+            ],
+            [
+              "Deponent Verbs",
+              "oriuntur · potīrī · vagārentur"
+            ]
+          ],
+          "note": "You have now mastered the core grammar of Julius Caesar’s De Bello Gallico — keep reading Chapter 4+ in the main Classics Reader!"
+        }
+      ],
+      "rules": [
+        {
+          "title": "1. All Five Declensions in Action",
+          "rule": "1st (Gallia, lingua), 2nd (rēgnum, proelium, populus), 3rd (lēx, flūmen, cīvitās, iter), 4th (cultus, lacus, senātus), 5th (rēs, fidēs)."
+        },
+        {
+          "title": "2. Caesar’s Top Four Clause Patterns",
+          "rule": "Ablative Absolute (rēgnō occupātō), Indirect Statement (Acc. + Inf.), ut + Subjunctive (purpose & result), and ad + Gerundive (ad eās rēs cōnficiendās)."
+        },
+        {
+          "title": "3. Ready for Continuous Reading",
+          "rule": "Return to the main Classics Reader to read Chapters 4–29 of De Bello Gallico Book I with tap-to-parse Lewis & Short definitions!"
+        }
+      ],
+      "practiceTitle": "Review · B.G. I.1–3",
+      "practice": [
+        {
+          "id": "c15_1",
+          "kind": "choose",
+          "ref": "Review 1.1",
+          "greek": "Gallia est omnis divisa in partes tres.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Gaul as a whole is divided into three parts.",
+            "All Gaul differs in language and laws.",
+            "Three rivers divide Gaul.",
+            "Gaul extends to the Rhine."
+          ],
+          "answer": "Gaul as a whole is divided into three parts.",
+          "yes": "Yes. Gallia est omnis divisa in partes tres. = Gaul as a whole is divided into three parts.",
+          "no": "Check the Latin: Gallia est omnis divisa in partes tres. = Gaul as a whole is divided into three parts."
+        },
+        {
+          "id": "c15_2",
+          "kind": "choose",
+          "ref": "Review 1.2",
+          "greek": "Horum omnium fortissimi sunt Belgae.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Of all these, the Belgae are the bravest.",
+            "The Helvetii surpass all in valor.",
+            "The Belgae are nearest to the Province.",
+            "The Aquitani inhabit the third part."
+          ],
+          "answer": "Of all these, the Belgae are the bravest.",
+          "yes": "Yes. Horum omnium fortissimi sunt Belgae. = Of all these, the Belgae are the bravest.",
+          "no": "Check the Latin: Horum omnium fortissimi sunt Belgae. = Of all these, the Belgae are the bravest."
+        },
+        {
+          "id": "c15_3",
+          "kind": "choose",
+          "ref": "Review 1.3",
+          "greek": "Civitati persuasit ut de finibus suis cum omnibus copiis exirent.",
+          "prompt": "Translate into English:",
+          "options": [
+            "He persuaded the state to march out of their territory with all their forces.",
+            "They decided to establish peace with the nearest states.",
+            "They were hemmed in on all sides by the nature of the place.",
+            "He formed a conspiracy of the nobility."
+          ],
+          "answer": "He persuaded the state to march out of their territory with all their forces.",
+          "yes": "Yes. Civitati persuasit ut de finibus suis cum omnibus copiis exirent. = He persuaded the state to march out of their territory with all their forces.",
+          "no": "Check the Latin: Civitati persuasit ut de finibus suis cum omnibus copiis exirent. = He persuaded the state to march out of their territory with all their forces."
+        },
+        {
+          "id": "c15_4",
+          "kind": "choose",
+          "ref": "Review 1.4",
+          "greek": "Ad eas res conficiendas Orgetorix deligitur.",
+          "prompt": "Translate into English:",
+          "options": [
+            "Orgetorix is chosen to accomplish these things.",
+            "Two years was considered enough to accomplish these things.",
+            "Orgetorix undertook an embassy to the Roman Senate.",
+            "Orgetorix proved it was very easy to do."
+          ],
+          "answer": "Orgetorix is chosen to accomplish these things.",
+          "yes": "Yes. Ad eas res conficiendas Orgetorix deligitur. = Orgetorix is chosen to accomplish these things.",
+          "no": "Check the Latin: Ad eas res conficiendas Orgetorix deligitur. = Orgetorix is chosen to accomplish these things."
+        },
+        {
+          "id": "c15_5",
+          "kind": "tiles",
+          "ref": "Review 2.1",
+          "english": "“Gaul as a whole is divided into three parts.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "Gallia",
+            "est",
+            "omnis",
+            "divisa",
+            "in",
+            "partes",
+            "tres"
+          ],
+          "target": [
+            "Gallia",
+            "est",
+            "omnis",
+            "divisa",
+            "in",
+            "partes",
+            "tres"
+          ],
+          "yes": "Yes. Gallia est omnis divisa in partes tres.",
+          "no": "Order: Gallia est omnis divisa in partes tres.",
+          "clauses": [
+            [
+              [
+                "Gallia"
+              ],
+              [
+                "est"
+              ],
+              [
+                "omnis"
+              ],
+              [
+                "divisa"
+              ],
+              [
+                "in",
+                "partes",
+                "tres"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c15_6",
+          "kind": "tiles",
+          "ref": "Review 2.2",
+          "english": "“For accomplishing these things.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "ad",
+            "eas",
+            "res",
+            "conficiendas"
+          ],
+          "target": [
+            "ad",
+            "eas",
+            "res",
+            "conficiendas"
+          ],
+          "yes": "Yes. ad eas res conficiendas.",
+          "no": "Order: ad eas res conficiendas.",
+          "clauses": [
+            [
+              [
+                "ad",
+                "eas",
+                "res",
+                "conficiendas"
+              ]
+            ]
+          ]
+        },
+        {
+          "id": "c15_7",
+          "kind": "tiles",
+          "ref": "Review 2.3",
+          "english": "“They exchange a pledge and oath with one another.”",
+          "prompt": "Translate into Latin:",
+          "tiles": [
+            "inter",
+            "se",
+            "fidem",
+            "et",
+            "ius",
+            "iurandum",
+            "dant"
+          ],
+          "target": [
+            "inter",
+            "se",
+            "fidem",
+            "et",
+            "ius",
+            "iurandum",
+            "dant"
+          ],
+          "yes": "Yes. inter se fidem et ius iurandum dant.",
+          "no": "Order: inter se fidem et ius iurandum dant.",
+          "clauses": [
+            [
+              [
+                "inter",
+                "se"
+              ],
+              [
+                "fidem",
+                "et",
+                "ius",
+                "iurandum"
+              ],
+              [
+                "dant"
               ]
             ]
           ]

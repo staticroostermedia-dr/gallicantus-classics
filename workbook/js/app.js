@@ -772,7 +772,7 @@
         children: [
           callout(
             "Prototype · Harper & Burgess (1888)",
-            "Lessons I–V cover Chapter 1 of Julius Caesar’s De Bello Gallico (“Gallia est omnis divisa in partes tres…”) using the exact inductive method of Harper & Burgess’s An Inductive Latin Method (1888, public domain).",
+            "Lessons I–XV cover Chapters 1–3 of Julius Caesar’s De Bello Gallico (the Geography of Gaul & Orgetorix’s Conspiracy) using the inductive method of Harper & Burgess’s An Inductive Latin Method (1888, public domain).",
           ),
           readyDone > 0 ? status("success", `${readyDone} of ${freeIds.length} lessons complete.`) : null,
           el("div", { class: "toc-list" }, ...items),
