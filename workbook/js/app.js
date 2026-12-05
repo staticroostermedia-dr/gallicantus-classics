@@ -341,10 +341,26 @@
       return out;
     }
 
+    function firstLessonForTerm(termKey) {
+      const re = new RegExp(`\\b${termKey.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}s?\\b`, "i");
+      const ids = Object.keys(data.lessons || {}).sort((a, b) => Number(a) - Number(b));
+      for (const id of ids) {
+        const les = data.lessons[id];
+        const titles = [
+          ...(les.rules || []).map((r) => r.title || ""),
+          ...(les.chartExtra || []).map((c) => c.label || ""),
+        ].join(" ");
+        if (re.test(titles)) return id;
+      }
+      return null;
+    }
+
     function termCard() {
       if (!openedTerm) return null;
       const entry = GRAMMAR_MAP.get(openedTerm);
       if (!entry) return null;
+      const refId = firstLessonForTerm(entry.key);
+      const canJump = refId && refId !== progress.lessonId && lessonUnlocked(refId);
       return el(
         "div",
         { class: "gram-card", role: "note" },
@@ -359,6 +375,17 @@
           ),
           el("div", { class: "gram-def" }, entry.def),
           entry.ex ? el("div", { class: "gram-ex" }, entry.ex) : null,
+          canJump
+            ? el(
+                "div",
+                { class: "gram-jump" },
+                button({
+                  label: `Review in Lesson ${refId} →`,
+                  variant: "quiet",
+                  onClick: () => openLesson(refId),
+                }),
+              )
+            : null,
         ),
         button({ label: "×", variant: "quiet", onClick: () => { openedTerm = null; render(); } }),
       );
