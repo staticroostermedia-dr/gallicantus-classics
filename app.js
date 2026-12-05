@@ -249,19 +249,8 @@
   }
 
   function renderFormsHtml(f) {
-    if (!f) return "<p>No forms table.</p>";
-    if (Array.isArray(f)) {
-      return `<table><tbody>${f.map((r) => `<tr>${(Array.isArray(r) ? r : [r]).map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
-    }
-    if (typeof f === "object") {
-      return Object.entries(f).slice(0, 6).map(([k, v]) => {
-        if (Array.isArray(v)) {
-          return `<h4>${k}</h4><table><tbody>${v.map((r) => `<tr>${(Array.isArray(r) ? r : [r]).map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
-        }
-        return `<p><strong>${k}:</strong> ${JSON.stringify(v)}</p>`;
-      }).join("");
-    }
-    return `<p>${String(f)}</p>`;
+    if (!f || !Array.isArray(f) || !f.length) return "<p>No attested forms available.</p>";
+    return `<table><thead><tr><th>Form</th><th>Freq.</th></tr></thead><tbody>${f.map((r) => `<tr><td>${r[0]}</td><td>${r[1]}×</td></tr>`).join("")}</tbody></table>`;
   }
 
   async function renderChapter(workId, chNum) {

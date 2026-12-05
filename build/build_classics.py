@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
 """
-Build Gallicantus Classics data/ from Perseus & Open Greek and Latin TEI XML files,
-reusing Gallicantus's verified Latin (Lewis & Short, Whitaker, Wiktionary) and
-Greek (LSJ, Abbott-Smith, Dodson, Wiktionary) lexicons, forms, and etymologies.
+Build Gallicantus Classics data/ from Perseus & Open Greek and Latin TEI XML files:
+1. Julius Caesar — De Bello Gallico (Book I, Ch. 1–29, Latin + English)
+2. Marcus Tullius Cicero — In Catilinam I (Speech I, Sec. 1–33, Latin + English)
+3. Xenophon — Anabasis (Book I, Ch. 1–10, Greek + English)
+4. Plato — Apology (Stephanus 17–42, Greek + English)
+5. The Didache (Ch. 1–16, Early Christian Greek)
+
+Tags words using Gallicantus's complete Latin & Greek form indices (lforms + forms),
+lexicon headwords (Lewis & Short, Whitaker, LSJ, Abbott-Smith), enclitic stripping,
+and conservative Classical suffix-stem matching.
 """
 import glob
 import json
@@ -35,7 +42,6 @@ def clean_ws(s: str) -> str:
 
 
 def elem_text(el) -> str:
-    """Extract clean text from a TEI element, skipping <note>, <bibl>, <head>, <milestone>."""
     parts = []
     if el.text:
         parts.append(el.text)
@@ -49,10 +55,8 @@ def elem_text(el) -> str:
 
 
 def parse_caesar(lat_xml: str, eng_xml: str, max_ch: int = 29):
-    """Parse Book 1, Chapters 1..max_ch of Caesar De Bello Gallico (Latin + English)."""
     def read_book1(path):
-        tree = ET.parse(path)
-        root = tree.getroot()
+        root = ET.parse(path).getroot()
         chaps = {}
         for div in root.iter():
             if div.tag.split("}")[-1] == "div" and div.attrib.get("subtype") == "book" and div.attrib.get("n") == "1":
@@ -82,7 +86,6 @@ def parse_caesar(lat_xml: str, eng_xml: str, max_ch: int = 29):
     for ch in sorted(lat_ch.keys()):
         lat_secs = lat_ch[ch]
         eng_map = dict(eng_ch.get(ch, []))
-        # If English isn't section-split, attach full chapter English to section 1
         eng_full = " ".join(t for _, t in eng_ch.get(ch, []))
         rows = []
         for idx, (sn, ltxt) in enumerate(lat_secs):
@@ -92,11 +95,34 @@ def parse_caesar(lat_xml: str, eng_xml: str, max_ch: int = 29):
     return out
 
 
+def parse_cicero_cat1(lat_xml: str, eng_xml: str):
+    """Parse Speech 1 of Cicero's In Catilinam, grouped into 7 readable chapters (~5 sections each)."""
+    def read_speech1(path):
+        root = ET.parse(path).getroot()
+        secs = []
+        for div in root.iter():
+            if div.tag.split("}")[-1] == "div" and div.attrib.get("subtype") == "speech" and div.attrib.get("n") == "1":
+                for sdiv in div:
+                    if sdiv.tag.split("}")[-1] == "div" and sdiv.attrib.get("subtype") == "section":
+                        sn = sdiv.attrib.get("n", str(len(secs) + 1))
+                        txt = elem_text(sdiv)
+                        if txt:
+                            secs.append((sn, txt))
+                break
+        return secs
+
+    lat_secs = read_speech1(lat_xml)
+    eng_map = dict(read_speech1(eng_xml))
+    out = {}
+    for idx, (sn, ltxt) in enumerate(lat_secs):
+        ch = (idx // 5) + 1
+        out.setdefault(ch, []).append([sn, ltxt, eng_map.get(sn, "")])
+    return out
+
+
 def parse_xenophon(grc_xml: str, eng_xml: str, max_ch: int = 10):
-    """Parse Book 1, Chapters 1..max_ch of Xenophon Anabasis (Greek + English)."""
     def read_book1(path):
-        tree = ET.parse(path)
-        root = tree.getroot()
+        root = ET.parse(path).getroot()
         chaps = {}
         for div in root.iter():
             if div.tag.split("}")[-1] == "div" and div.attrib.get("subtype") == "book" and div.attrib.get("n") == "1":
@@ -121,17 +147,35 @@ def parse_xenophon(grc_xml: str, eng_xml: str, max_ch: int = 10):
     out = {}
     for ch in sorted(grc_ch.keys()):
         eng_map = dict(eng_ch.get(ch, []))
-        rows = []
-        for sn, gtxt in grc_ch[ch]:
-            rows.append([sn, gtxt, eng_map.get(sn, "")])
-        out[ch] = rows
+        out[ch] = [[sn, gtxt, eng_map.get(sn, "")] for sn, gtxt in grc_ch[ch]]
+    return out
+
+
+def parse_plato_apology(grc_xml: str, eng_xml: str):
+    """Parse Plato's Apology (Stephanus sections 17..42), grouped into 9 readable chapters (~3 Stephanus pages each)."""
+    def read_secs(path):
+        root = ET.parse(path).getroot()
+        secs = []
+        for div in root.iter():
+            if div.tag.split("}")[-1] == "div" and div.attrib.get("subtype") == "section":
+                sn = div.attrib.get("n", "")
+                if sn.isdigit():
+                    txt = elem_text(div)
+                    if txt:
+                        secs.append((sn, txt))
+        return secs
+
+    grc_secs = read_secs(grc_xml)
+    eng_map = dict(read_secs(eng_xml))
+    out = {}
+    for idx, (sn, gtxt) in enumerate(grc_secs):
+        ch = (idx // 3) + 1
+        out.setdefault(ch, []).append([sn, gtxt, eng_map.get(sn, "")])
     return out
 
 
 def parse_didache(grc_xml: str):
-    """Parse Chapters 1..16 of The Didache (Greek)."""
-    tree = ET.parse(grc_xml)
-    root = tree.getroot()
+    root = ET.parse(grc_xml).getroot()
     chaps = {}
     for div in root.iter():
         if div.tag.split("}")[-1] == "div" and div.attrib.get("subtype") == "chapter":
@@ -166,16 +210,19 @@ def build_latin_tagger():
     for p in glob.glob(f"{GAL_DATA}/lforms/*.json"):
         lforms.update(json.load(open(p, encoding="utf-8")))
 
-    # Index Vulgate tagged forms -> most common (li, mi)
-    form_counts = defaultdict(Counter)
-    for p in glob.glob(f"{GAL_DATA}/vul/*/*.json"):
-        for row in json.load(open(p, encoding="utf-8")):
-            for t in row[3] or ():
-                if len(t) >= 3:
-                    k = lnorm(t[0])
-                    if k:
-                        form_counts[k][(t[1], t[2])] += 1
-    vul_best = {k: cnt.most_common(1)[0][0] for k, cnt in form_counts.items()}
+    # Index ALL attested Latin forms from lforms (full Vulgate!) by highest count
+    form_best = {}  # norm -> (count, li, mi)
+    for li_s, rows in lforms.items():
+        li = int(li_s)
+        if not isinstance(rows, list):
+            continue
+        for row in rows:
+            if not isinstance(row, list) or len(row) < 3:
+                continue
+            k = lnorm(row[0])
+            mi, cnt = row[1], row[2]
+            if k and (k not in form_best or cnt > form_best[k][0]):
+                form_best[k] = (cnt, li, mi)
 
     lem_to_li = {}
     for li, (lem, pos, lsid) in enumerate(latlex):
@@ -189,29 +236,62 @@ def build_latin_tagger():
             if hk and hk not in lem_to_li:
                 lem_to_li[hk] = li
 
+    # Build conservative stem -> li index from non-PROPN latlex lemmas (min stem len 4)
+    stem_to_li = {}
+    for li, (lem, pos, lsid) in enumerate(latlex):
+        if pos == "PROPN":
+            continue
+        k = lnorm(lem)
+        if len(k) < 5:
+            continue
+        for suf in ("us", "um", "a", "is", "es", "or", "o", "er", "e"):
+            if k.endswith(suf) and len(k) - len(suf) >= 4:
+                st = k[:-len(suf)]
+                if st not in stem_to_li:
+                    stem_to_li[st] = li
+                break
+
     pos_default_mi = {}
     for mi, code in enumerate(latmorph):
         pos = code.split("|")[0]
         if pos not in pos_default_mi or len(code) < len(latmorph[pos_default_mi[pos]]):
             pos_default_mi[pos] = mi
 
+    LAT_ENDINGS = (
+        "issimis", "issimos", "issimas", "issimo", "issima", "issimum", "issimus", "issime",
+        "erunt", "issent", "isset", "bantur", "batur", "bamus", "batis", "bant", "bat",
+        "ntur", "mini", "mur", "tur", "mus", "tis", "nt", "re", "ri",
+        "orum", "arum", "ibus", "ium", "um", "os", "as", "is", "es", "ae", "am", "em", "us", "a", "o", "i", "e",
+    )
+
+    def lookup_k(k: str):
+        if k in form_best:
+            _, li, mi = form_best[k]
+            return (li, mi)
+        if k in lem_to_li:
+            li = lem_to_li[k]
+            return (li, pos_default_mi.get(latlex[li][1], 0))
+        # Conservative stem fallback
+        for suf in LAT_ENDINGS:
+            if k.endswith(suf) and len(k) - len(suf) >= 4:
+                st = k[:-len(suf)]
+                if st in stem_to_li:
+                    li = stem_to_li[st]
+                    return (li, pos_default_mi.get(latlex[li][1], 0))
+        return None
+
     def tag_word(w: str):
         k = lnorm(w)
         if not k:
             return None
-        if k in vul_best:
-            return vul_best[k]
-        if k in lem_to_li:
-            li = lem_to_li[k]
-            return (li, pos_default_mi.get(latlex[li][1], 0))
-        for enc in ("que", "ue", "ne"):
+        res = lookup_k(k)
+        if res is not None:
+            return res
+        for enc in ("que", "ue", "ne", "cum"):
             if len(k) > len(enc) + 2 and k.endswith(enc):
-                base = k[:-len(enc)]
-                if base in vul_best:
-                    return vul_best[base]
-                if base in lem_to_li:
-                    li = lem_to_li[base]
-                    return (li, pos_default_mi.get(latlex[li][1], 0))
+                res = lookup_k(k[:-len(enc)])
+                if res is not None:
+                    return res
         return None
 
     return latlex, latmorph, ls, letym, ldesc, lforms, tag_word
@@ -236,48 +316,70 @@ def build_greek_tagger():
     for p in glob.glob(f"{GAL_DATA}/forms/*.json"):
         forms.update(json.load(open(p, encoding="utf-8")))
 
-    # Index NT + LXX books for form -> (li, mi)
-    form_counts = defaultdict(Counter)
-    for book in ("John", "Matt", "Mark", "Luke", "Acts", "Rom", "1Cor", "2Cor", "Heb", "Gen", "Exod", "Ps", "Isa", "1Macc", "2Macc", "3Macc", "4Macc", "Wis", "Sir"):
-        for p in glob.glob(f"{GAL_DATA}/{book}/*.json"):
-            d = json.load(open(p, encoding="utf-8"))
-            if not isinstance(d, list):
+    # Index ALL attested Greek forms from data/forms/*.json (entire LXX + NT!) by highest count
+    form_best = {}  # gnorm -> (count, li, mi)
+    for li_s, obj in forms.items():
+        li = int(li_s)
+        rows = obj.get("f", []) if isinstance(obj, dict) else (obj if isinstance(obj, list) else [])
+        for row in rows:
+            if not isinstance(row, list) or len(row) < 3:
                 continue
-            for row in d:
-                if not isinstance(row, list) or len(row) < 2 or not isinstance(row[1], list):
-                    continue
-                for t in row[1]:
-                    if isinstance(t, list) and len(t) >= 3 and isinstance(t[1], int):
-                        k = gnorm(t[0])
-                        if k:
-                            form_counts[k][(t[1], t[2])] += 1
-    grc_best = {k: cnt.most_common(1)[0][0] for k, cnt in form_counts.items()}
+            k = gnorm(row[0])
+            mi, cnt = row[1], row[2]
+            if k and (k not in form_best or cnt > form_best[k][0]):
+                form_best[k] = (cnt, li, mi)
 
     lem_to_li = {}
+    stem_to_li = {}
     for li_s, row in lexicon.items():
+        li = int(li_s)
         k = gnorm(row[0])
-        if k and k not in lem_to_li:
-            lem_to_li[k] = int(li_s)
+        if not k:
+            continue
+        if k not in lem_to_li:
+            lem_to_li[k] = li
+        if len(k) >= 5:
+            for suf in ("ομαι", "ω", "ος", "ον", "ης", "η", "α"):
+                if k.endswith(suf) and len(k) - len(suf) >= 4:
+                    st = k[:-len(suf)]
+                    if st not in stem_to_li:
+                        stem_to_li[st] = li
+                    break
+
+    GRC_ENDINGS = (
+        "εσθαι", "ονται", "εται", "ομαι", "ομεθα", "ουσιν", "ουσι", "ομεν", "ετε", "ειν", "εις", "ει",
+        "ατων", "ασιν", "οις", "αις", "ους", "ας", "ων", "ου", "ον", "ος", "οι", "αι", "αν", "ην", "ης", "α", "η", "ω",
+    )
 
     def tag_word(w: str):
         k = gnorm(w)
         if not k:
             return None
-        if k in grc_best:
-            return grc_best[k]
+        if k in form_best:
+            _, li, mi = form_best[k]
+            return (li, mi)
+        # Attic ττ -> Koine σσ (e.g. θάλαττα -> θάλασσα, πράττω -> πράσσω)
+        if "ττ" in k:
+            k2 = k.replace("ττ", "σσ")
+            if k2 in form_best:
+                _, li, mi = form_best[k2]
+                return (li, mi)
         if k in lem_to_li:
             return (lem_to_li[k], 0)
+        for suf in GRC_ENDINGS:
+            if k.endswith(suf) and len(k) - len(suf) >= 4:
+                st = k[:-len(suf)]
+                if st in stem_to_li:
+                    return (stem_to_li[st], 0)
         return None
 
     return lexicon, morph, gdict, lsj, etym, desc, forms, tag_word
 
 
 def tokenize_text(txt: str, is_greek: bool):
-    """Split text into [(surface_word, after_punct_ws), ...] preserving exact punctuation."""
     pat = r"([α-ωΑ-Ωἀ-῿ά-ώΆ-Ώ]+)" if is_greek else r"([A-Za-zÀ-ÿæœÆŒ]+)"
     parts = re.split(pat, txt)
     out = []
-    # Leading punctuation before first word
     lead = parts[0] if parts else ""
     i = 1
     while i < len(parts):
@@ -293,7 +395,7 @@ def tokenize_text(txt: str, is_greek: bool):
 
 def main():
     os.makedirs(OUT_DATA, exist_ok=True)
-    print("Loading Gallicantus Latin & Greek lexicons...")
+    print("Loading full Gallicantus Latin & Greek form indices...")
     latlex, latmorph, ls, letym, ldesc, lforms, tag_lat = build_latin_tagger()
     lexicon, morph, gdict, lsj, etym, desc, forms, tag_grc = build_greek_tagger()
 
@@ -325,15 +427,16 @@ def main():
                 out_rows.append([sn, toks, eng_txt])
             json.dump(out_rows, open(f"{wdir}/{ch}.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         pct = 100 * tagged_w / max(total_w, 1)
-        print(f"  {work_id}: {len(chaps)} chapters, {tagged_w}/{total_w} words tagged ({pct:.1f}%)")
+        print(f"  {work_id:16s}: {len(chaps):2d} chapters, {tagged_w:5d}/{total_w:5d} words tagged ({pct:.1f}%)")
         return sorted(chaps.keys())
 
-    print("Parsing & tagging works...")
+    print("Parsing & tagging all 5 works...")
     caesar_ch = build_work("caesar-bg1", parse_caesar("/tmp/caesar_bg_lat.xml", "/tmp/caesar_bg_eng.xml", 29), is_greek=False)
+    cicero_ch = build_work("cicero-cat1", parse_cicero_cat1("/tmp/cicero_cat_lat.xml", "/tmp/cicero_cat_eng.xml"), is_greek=False)
     xeno_ch = build_work("xenophon-anab1", parse_xenophon("/tmp/xenophon_anab_grc.xml", "/tmp/xenophon_anab_eng.xml", 10), is_greek=True)
+    plato_ch = build_work("plato-apol", parse_plato_apology("/tmp/plato_apol_grc.xml", "/tmp/plato_apol_eng.xml"), is_greek=True)
     didache_ch = build_work("didache", parse_didache("/tmp/didache_grc.xml"), is_greek=True)
 
-    # Export compact library catalog
     catalog = [
         {
             "id": "caesar-bg1",
@@ -347,6 +450,16 @@ def main():
             "workbook": "caesar",
         },
         {
+            "id": "cicero-cat1",
+            "title": "In Catilinam I",
+            "author": "Marcus Tullius Cicero",
+            "lang": "latin",
+            "era": "Classical Latin · 63 BC",
+            "hasEnglish": True,
+            "chapters": cicero_ch,
+            "blurb": "“Quo usque tandem abutere, Catilina, patientia nostra?” — Cicero’s iconic first oration against Catiline.",
+        },
+        {
             "id": "xenophon-anab1",
             "title": "Anabasis (Book I)",
             "author": "Xenophon",
@@ -355,6 +468,16 @@ def main():
             "hasEnglish": True,
             "chapters": xeno_ch,
             "blurb": "The march of the Ten Thousand up-country — the classic Attic prose gateway.",
+        },
+        {
+            "id": "plato-apol",
+            "title": "Apology of Socrates",
+            "author": "Plato",
+            "lang": "greek",
+            "era": "Classical Greek · c. 399 BC",
+            "hasEnglish": True,
+            "chapters": plato_ch,
+            "blurb": "Socrates’ courtroom defense before the Athenians — clear, vivid Attic prose and a cornerstone of Western philosophy.",
         },
         {
             "id": "didache",
@@ -369,7 +492,6 @@ def main():
     ]
     json.dump(catalog, open(f"{OUT_DATA}/catalog.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 
-    # Export compact referenced Latin lexicon + forms
     out_latlex = {}
     out_lforms = {}
     for li in sorted(used_lat_li):
@@ -382,11 +504,11 @@ def main():
         de = ldesc.get(str(li), [])
         out_latlex[str(li)] = {"l": lem, "h": head, "p": pos, "g": gloss, "e": et_txt, "d": de[:8] if isinstance(de, list) else []}
         if str(li) in lforms:
-            out_lforms[str(li)] = lforms[str(li)]
+            # Keep top 14 attested forms [form, count] for compact display
+            out_lforms[str(li)] = [[r[0], r[2]] for r in lforms[str(li)][:14]]
     json.dump({"lex": out_latlex, "morph": latmorph}, open(f"{OUT_DATA}/lex_lat.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     json.dump(out_lforms, open(f"{OUT_DATA}/forms_lat.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
-    # Export compact referenced Greek lexicon + forms
     out_grclex = {}
     out_gforms = {}
     for li in sorted(used_grc_li):
@@ -413,7 +535,9 @@ def main():
             "d": de[:8] if isinstance(de, list) else [],
         }
         if str(li) in forms:
-            out_gforms[str(li)] = forms[str(li)]
+            frows = forms[str(li)].get("f", []) if isinstance(forms[str(li)], dict) else []
+            if frows:
+                out_gforms[str(li)] = [[r[0], r[2]] for r in frows[:14]]
     json.dump({"lex": out_grclex, "morph": morph}, open(f"{OUT_DATA}/lex_grc.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     json.dump(out_gforms, open(f"{OUT_DATA}/forms_grc.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 

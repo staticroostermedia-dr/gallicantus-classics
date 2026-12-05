@@ -41,6 +41,24 @@
     "workbook": "caesar"
   },
   {
+    "id": "cicero-cat1",
+    "title": "In Catilinam I",
+    "author": "Marcus Tullius Cicero",
+    "lang": "latin",
+    "era": "Classical Latin · 63 BC",
+    "hasEnglish": true,
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "blurb": "“Quo usque tandem abutere, Catilina, patientia nostra?” — Cicero’s iconic first oration against Catiline."
+  },
+  {
     "id": "xenophon-anab1",
     "title": "Anabasis (Book I)",
     "author": "Xenophon",
@@ -60,6 +78,26 @@
       10
     ],
     "blurb": "The march of the Ten Thousand up-country — the classic Attic prose gateway."
+  },
+  {
+    "id": "plato-apol",
+    "title": "Apology of Socrates",
+    "author": "Plato",
+    "lang": "greek",
+    "era": "Classical Greek · c. 399 BC",
+    "hasEnglish": true,
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "blurb": "Socrates’ courtroom defense before the Athenians — clear, vivid Attic prose and a cornerstone of Western philosophy."
   },
   {
     "id": "didache",
