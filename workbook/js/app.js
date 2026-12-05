@@ -206,16 +206,17 @@
     },
     "old-english": {
       id: "old-english",
-      tabLabel: "Old English · 5",
+      tabLabel: "Old English · 12",
       shortTitle: "Old English",
       pageTitle: "Reading Old English",
-      file: "data/old_english_unit1.json?v=15",
+      file: "data/old_english_unit1.json?v=18",
       lead: "Henry Sweet (1882) · West Saxon Anglo-Saxon",
-      blurb: "Lessons I–V guide you through the Old English Lord’s Prayer (Fæder ūre) and West Saxon John 1:1–3 — learning æ/þ/ð, cases, and subjunctives.",
-      doneLead: "Old English Gateway complete!",
-      doneBody: "You’ve finished Lessons I–V of Old English (Fæder ūre & West Saxon John 1:1–3).",
+      blurb: "Lessons I–XII guide you through Fæder ūre, West Saxon John 1 & 3:16, Ælfric’s Genesis 1, Psalm 23, and the Beatitudes.",
+      doneLead: "Old English Unit 1 complete!",
+      doneBody: "You’ve finished all 12 lessons of Old English (Fæder ūre, John 1, Genesis 1, Psalm 23, John 3:16, and the Beatitudes).",
       units: [
-        { start: 1, title: "Unit 1 · Beginner — Fæder ūre & West Saxon John", sub: "Lessons I–V · Old English letters, cases, and the 3-language Rosetta Stone" },
+        { start: 1, title: "Unit 1 · Beginner — Fæder ūre & West Saxon John 1", sub: "Lessons I–VIII · Old English letters, cases, Middle-earth, and strong/weak verbs" },
+        { start: 9, title: "Unit 2 · Beginner+ — Genesis 1, Psalm 23, John 3:16 & Beatitudes", sub: "Lessons IX–XII · Ælfric’s Creation, Paris Psalter, subjunctives, and plurals" },
       ],
     },
   };
